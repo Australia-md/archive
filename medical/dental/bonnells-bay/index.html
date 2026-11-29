@@ -153,6 +153,8 @@
 <link href="../../../style.css" rel="stylesheet"/>
 <link href="../listing.css" rel="stylesheet"/>
 <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="/assets/analytics-consent.css" />
+  <script defer src="/dist/analytics-consent.js"></script>
 </head>
 <body class="listing-page">
 <!-- ══ NAVIGATION ══════════════════════════════════ -->
@@ -427,5 +429,14 @@
 </footer></div>
 <script src="../../../main.js"></script>
 <script src="../listing.js"></script>
+  <section id="analytics-consent" aria-labelledby="analytics-consent-title" data-nosnippet hidden>
+    <h2 id="analytics-consent-title">Analytics cookies</h2>
+    <p>With your permission, we use Google Analytics to measure how visitors use Australia.md. You can change your choice in Cookie settings.</p>
+    <div class="analytics-consent-actions">
+      <button type="button" id="analytics-reject">Reject analytics</button>
+      <button type="button" id="analytics-accept">Accept analytics</button>
+    </div>
+  </section>
+  <span data-nosnippet><button type="button" id="analytics-settings" aria-controls="analytics-consent" hidden>Cookie settings</button></span>
 </body>
 </html>
