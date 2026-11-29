@@ -19,7 +19,7 @@
 //      national "Dental costs in Australia" block rendered from data/medicare-constants.json
 //  11. Directory disclaimer (free reference, not paid, not advice, no bookings) with a mailto
 //      correction link, inside <main> straight after the clinic cards (between markers)
-//  12. Google Tag Manager installation in the head of every public page
+//  12. Analytics cookie controls and consent-gated Tag Manager on public pages
 //
 // Facts come ONLY from each page's own OKF source (docs/medical/dental/{slug}-{state}.md)
 // and from the page itself. Titles and meta descriptions are NOT touched.
@@ -100,18 +100,26 @@ ${items}
 }
 
 // ── Page transforms ──────────────────────────────────────────────────────────
-const GOOGLE_TAG_MANAGER = `  <!-- Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TZG4JWBX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
-  <!-- End Google Tag Manager -->`;
+const CONSENT_ASSETS = `  <link rel="stylesheet" href="/assets/analytics-consent.css" />
+  <script defer src="/dist/analytics-consent.js"></script>`;
+const CONSENT_CONTROLS = `  <section id="analytics-consent" aria-labelledby="analytics-consent-title" data-nosnippet hidden>
+    <h2 id="analytics-consent-title">Analytics cookies</h2>
+    <p>With your permission, we use Google Analytics to measure how visitors use Australia.md. You can change your choice in Cookie settings.</p>
+    <div class="analytics-consent-actions">
+      <button type="button" id="analytics-reject">Reject analytics</button>
+      <button type="button" id="analytics-accept">Accept analytics</button>
+    </div>
+  </section>
+  <span data-nosnippet><button type="button" id="analytics-settings" aria-controls="analytics-consent" hidden>Cookie settings</button></span>`;
 
-function addGoogleTagManager(html) {
-  if (html.includes(GOOGLE_TAG_MANAGER)) return html;
-  return html.replace(/<head(?:\s[^>]*)?>/i, (head) => `${head}\n${GOOGLE_TAG_MANAGER}`);
+function addAnalyticsConsent(html) {
+  if (!html.includes(CONSENT_ASSETS)) {
+    html = html.replace(/<\/head>/i, (head) => `${CONSENT_ASSETS}\n${head}`);
+  }
+  if (!html.includes(CONSENT_CONTROLS)) {
+    html = html.replace(/<\/body>/i, (body) => `${CONSENT_CONTROLS}\n${body}`);
+  }
+  return html;
 }
 
 const tagWith = (tag, attr) => new RegExp(`<${tag}\\b(?=[^>]*${attr})[^>]*>`);
@@ -464,7 +472,7 @@ ${footer}
 </body>
 </html>
 `;
-  return addGoogleTagManager(syncBadge(addNosnippet(html)));
+  return addAnalyticsConsent(syncBadge(addNosnippet(html)));
 }
 
 // ── Run ──────────────────────────────────────────────────────────────────────
@@ -484,7 +492,7 @@ for (const page of all) {
   let after = transformDental(before, page.slug, page, all, warnings);
   after = addNosnippet(after);
   after = syncBadge(rootRelativeLinks(after, relative(ROOT, file)));
-  after = addGoogleTagManager(after);
+  after = addAnalyticsConsent(after);
   for (const w of warnings) warnLines.push(`  ${page.slug}: ${w}`);
   if (after !== before) { changed.push(relative(ROOT, file)); if (!CHECK) writeFileSync(file, after); }
 }
@@ -512,7 +520,7 @@ function walk(dir, out = []) {
 for (const file of [...walk(ROOT), ...(existsSync(join(ROOT, '404.html')) ? [join(ROOT, '404.html')] : [])]) {
   const before = readFileSync(file, 'utf8');
   let after = syncBadge(rootRelativeLinks(addNosnippet(normalizeAhpraClaims(before)), relative(ROOT, file)));
-  after = addGoogleTagManager(after);
+  after = addAnalyticsConsent(after);
   if (after !== before) { changed.push(relative(ROOT, file)); if (!CHECK) writeFileSync(file, after); }
 }
 

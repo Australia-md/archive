@@ -1,14 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <!-- Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TZG4JWBX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
-  <!-- End Google Tag Manager -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Explore Australia's education system — from early childhood and schooling to the AQF framework and the world-leading Group of Eight research universities." />
@@ -57,6 +49,8 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/assets/analytics-consent.css" />
+  <script defer src="/dist/analytics-consent.js"></script>
 </head>
 <body class="category-page">
 
@@ -216,5 +210,14 @@
   </footer></div>
 
   <script src="../main.js" type="module"></script>
+  <section id="analytics-consent" aria-labelledby="analytics-consent-title" data-nosnippet hidden>
+    <h2 id="analytics-consent-title">Analytics cookies</h2>
+    <p>With your permission, we use Google Analytics to measure how visitors use Australia.md. You can change your choice in Cookie settings.</p>
+    <div class="analytics-consent-actions">
+      <button type="button" id="analytics-reject">Reject analytics</button>
+      <button type="button" id="analytics-accept">Accept analytics</button>
+    </div>
+  </section>
+  <span data-nosnippet><button type="button" id="analytics-settings" aria-controls="analytics-consent" hidden>Cookie settings</button></span>
 </body>
 </html>
