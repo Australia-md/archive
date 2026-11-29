@@ -19,6 +19,7 @@
 //      national "Dental costs in Australia" block rendered from data/medicare-constants.json
 //  11. Directory disclaimer (free reference, not paid, not advice, no bookings) with a mailto
 //      correction link, inside <main> straight after the clinic cards (between markers)
+//  12. Google Tag Manager installation in the head of every public page
 //
 // Facts come ONLY from each page's own OKF source (docs/medical/dental/{slug}-{state}.md)
 // and from the page itself. Titles and meta descriptions are NOT touched.
@@ -99,6 +100,20 @@ ${items}
 }
 
 // ── Page transforms ──────────────────────────────────────────────────────────
+const GOOGLE_TAG_MANAGER = `  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TZG4JWBX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- End Google Tag Manager -->`;
+
+function addGoogleTagManager(html) {
+  if (html.includes(GOOGLE_TAG_MANAGER)) return html;
+  return html.replace(/<head(?:\s[^>]*)?>/i, (head) => `${head}\n${GOOGLE_TAG_MANAGER}`);
+}
+
 const tagWith = (tag, attr) => new RegExp(`<${tag}\\b(?=[^>]*${attr})[^>]*>`);
 
 // Google honours data-nosnippet only on <span>, <div> and <section> — not on <nav>
@@ -449,7 +464,7 @@ ${footer}
 </body>
 </html>
 `;
-  return syncBadge(addNosnippet(html));
+  return addGoogleTagManager(syncBadge(addNosnippet(html)));
 }
 
 // ── Run ──────────────────────────────────────────────────────────────────────
@@ -469,6 +484,7 @@ for (const page of all) {
   let after = transformDental(before, page.slug, page, all, warnings);
   after = addNosnippet(after);
   after = syncBadge(rootRelativeLinks(after, relative(ROOT, file)));
+  after = addGoogleTagManager(after);
   for (const w of warnings) warnLines.push(`  ${page.slug}: ${w}`);
   if (after !== before) { changed.push(relative(ROOT, file)); if (!CHECK) writeFileSync(file, after); }
 }
@@ -483,7 +499,7 @@ for (const page of all) {
   }
 }
 
-// Breadcrumb snippet control on every other site page (hubs, category pages).
+// Apply shared page transforms to hubs, category pages and other public pages.
 const EXCLUDE = /^(node_modules|dist|_to_delete|australia\.md-audit|debugImage|worker|src|specs|docs|scripts|medical\/dental\/[^/]+\/)/; // suburb dirs are handled above; the hub itself is not excluded
 function walk(dir, out = []) {
   for (const n of readdirSync(dir)) {
@@ -495,7 +511,8 @@ function walk(dir, out = []) {
 }
 for (const file of [...walk(ROOT), ...(existsSync(join(ROOT, '404.html')) ? [join(ROOT, '404.html')] : [])]) {
   const before = readFileSync(file, 'utf8');
-  const after = syncBadge(rootRelativeLinks(addNosnippet(normalizeAhpraClaims(before)), relative(ROOT, file)));
+  let after = syncBadge(rootRelativeLinks(addNosnippet(normalizeAhpraClaims(before)), relative(ROOT, file)));
+  after = addGoogleTagManager(after);
   if (after !== before) { changed.push(relative(ROOT, file)); if (!CHECK) writeFileSync(file, after); }
 }
 
