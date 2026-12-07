@@ -1,0 +1,90 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Kalo Dental": {
+      "website": "https://kalodental.com/",
+      "practitioners": [
+        {
+          "name": "Dr Peter Bakouris",
+          "qualification": "BOH(USyd), BDSc(CSU)",
+          "notes": "Founding Dentist"
+        },
+        {
+          "name": "Dr Aoife Canon",
+          "qualification": null,
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Dr Nicholas Del Din (Dr Nick)",
+          "qualification": null,
+          "notes": "Named on Meet the Team page; role not read"
+        }
+      ],
+      "practitioners_source": "https://kalodental.com/about-us/meet-the-team/",
+      "hours": "Mon 9:00am-4:00pm · Tue 8:00am-5:00pm · Wed 11:00am-7:00pm · Thu 8:00am-4:00pm · Fri 8:00am-4:00pm · Sat 8:00am-12:00pm · Sun not listed",
+      "hours_source": "https://kalodental.com/contact-us/",
+      "billing": "Site menu/footer link: 'Free Children's Dental Care CDBS' (eligibility check). No other billing claims read.",
+      "billing_source": "https://kalodental.com/",
+      "email": "hello@kalodental.com",
+      "email_source": "https://kalodental.com/contact-us/ (also Healthdirect profile)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours conflict. Healthdirect profile (https://www.healthdirect.gov.au/australian-health-services/healthcare-service/carlton-2218-nsw/kalo-dental/dentists/5d39f48c-5c5e-4101-9330-03a951eb16bd) lists Tue 8am-5pm, Wed 10:30am-7pm, Thu 8am-5pm, Fri 8am-4pm, Sat 9am-2pm; Mon and Sun not listed. Clinic website used as primary."
+    },
+    "Dr Nick Papadopoulos Dental Surgery": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Nicolaos Papadopoulos",
+          "qualification": null,
+          "notes": "Listed as General Dentist on Dentist.com.au"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/dr-nick-papadopoulos-dental-surgery/A11000553",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": null
+      },
+      "notes": "Dentist.com.au profile (https://www.dentist.com.au/dentist-detail/dr-nick-papadopoulos-dental-surgery/A11000553) shows address/phone and Dr Nicolaos Papadopoulos (General Dentist) only; no hours, email, billing or website printed. No clinic website found."
+    },
+    "329 Princes Highway Dental Surgery": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": null
+      },
+      "notes": "HealthEngine profile (https://healthengine.com.au/dentist/nsw/carlton/329-princes-highway-dental-surgery/s36914) is unverified and has no hours, names, email, billing or website. No clinic website found."
+    }
+  }
+}

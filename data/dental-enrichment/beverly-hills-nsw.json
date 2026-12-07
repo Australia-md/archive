@@ -1,0 +1,64 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Beverly Hills Dental Surgery": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Amy Luong",
+          "qualification": "Graduated University of Sydney (Bachelor degree, as stated)",
+          "notes": "General Dentist; speaks Vietnamese and English; Dentist.com.au listing"
+        },
+        {
+          "name": "Dr Dean Nguyen",
+          "qualification": null,
+          "notes": "General Dentist; Dentist.com.au listing"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/beverly-hills-dental/A11004584",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 9:00am-5:00pm · Fri 9:00am-5:00pm · Sat 9:00am-2:00pm · Sun not listed",
+      "hours_source": "https://www.dentist.com.au/dentist-detail/beverly-hills-dental/A11004584",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "No official website found. Dentist.com.au lists this practice as 'Beverly Hills Dental' at 476 King Georges Road with the same phone (02) 9150 8283 (assumed same practice). Dentist.com.au also prints an after-hours emergency number and '24 hour emergency service available'. Healthdirect not readable (browser denied page reads).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": null,
+        "robots_txt": null,
+        "blocked_agents": [],
+        "llms_txt": null,
+        "bot_challenge": null,
+        "reachable": null
+      }
+    },
+    "No Gaps Dental - Beverly Hills": {
+      "website": "https://www.nogapsdental.com/location/dentist-beverly-hills/",
+      "practitioners": [
+        {
+          "name": "Dr Hussein Chamas",
+          "qualification": null,
+          "notes": "Emergency Dentist, Dental Implants; speaks English, Arabic; 15+ years surgical and restorative experience (as stated on location page)"
+        }
+      ],
+      "practitioners_source": "https://www.nogapsdental.com/location/dentist-beverly-hills/",
+      "hours": "Mon 8am-6pm · Tue 8am-6pm · Wed 8am-6pm · Thu 8am-6pm · Fri 8am-6pm · Sat 8am-6pm · Sun not listed",
+      "hours_source": "https://www.nogapsdental.com/location/dentist-beverly-hills/",
+      "billing": "No Gaps Guarantee: if you have private health insurance with dental cover, they accept your health fund's benefit as full payment for a range of preventive and general treatments (applies across their 18 Sydney locations); flexible in-clinic payment plans offered.",
+      "billing_source": "https://www.nogapsdental.com/no-gaps-dental-guarantee/ ; https://www.nogapsdental.com/payment-plans/",
+      "email": null,
+      "email_source": null,
+      "notes": "No enquiry email printed; contact is via an online support form. Location page text also contains other dentist names from the group listing; only Dr Hussein Chamas is shown as this location's dentist.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

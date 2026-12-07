@@ -1,0 +1,84 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Mint Dental Care": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Shahin Nourozi",
+          "qualification": null,
+          "notes": "Listed as Dentist on HealthEngine profile; languages English, Farsi"
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/bondi-junction/mint-dental-care/s36702",
+      "hours": "Mon 8:30am-5:30pm · Tue 8:30am-5:30pm · Wed 8:30am-5:30pm · Thu 8:30am-5:30pm · Fri 8:30am-5:30pm · Sat 9:00am-1:00pm · Sun not listed",
+      "hours_source": "https://healthengine.com.au/dentist/nsw/bondi-junction/mint-dental-care/s36702",
+      "billing": "HealthEngine profile: 'We accept all major health funds'; patients insured with BUPA, Westfund, nib and CBHS can benefit from 'premium provider service'; preferred provider for 5 health funds per HealthEngine.",
+      "billing_source": "https://healthengine.com.au/dentist/nsw/bondi-junction/mint-dental-care/s36702",
+      "email": null,
+      "email_source": null,
+      "notes": "The mintdentalcare.com.au site shows a generic parked-style page (links are Google search queries, only contact is a third-party media company address), so website recorded null and no email taken. The HealthEngine listing address is g3/568 Oxford Street, Bondi Junction NSW 2022, which differs from the Bellevue Hill address in the md; hours and practitioner may belong to that listing/branch. HealthEngine hours (Mon-Fri 8:30-5:30, Sat 9-1) differ from md (Mon-Fri 8:30-7pm). Healthdirect not read (page-read denied).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      }
+    },
+    "Bellevue Hill Dental": {
+      "website": "https://bellevuehilldental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr David Digges",
+          "qualification": "B.D.S",
+          "notes": "Listed on meet-the-team page"
+        },
+        {
+          "name": "Dr James Digges",
+          "qualification": "B.Pharm, B.Dent, Grad.Dip Clin.Dent (Oral Implants)",
+          "notes": "Listed on meet-the-team page"
+        },
+        {
+          "name": "Dr Karen Donnelly",
+          "qualification": "BDSc, BSc",
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Fran Ryan",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Jenny Chen",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Emma Noblet",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://bellevuehilldental.com.au/meet-the-team/",
+      "hours": "Mon 8:00am-6:00pm · Tue 8:00am-6:00pm · Wed 8:00am-6:00pm · Thu 8:00am-6:00pm · Fri 8:00am-6:00pm · Sat 8:30am-2:00pm · Sun not listed",
+      "hours_source": "https://bellevuehilldental.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "reception@bellevuehilldental.com.au",
+      "email_source": "https://bellevuehilldental.com.au/contact-us/",
+      "notes": "No billing or health fund statements found on home, contact or team pages. Site has a Charitable Work page (not read).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

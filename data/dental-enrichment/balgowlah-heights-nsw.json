@@ -1,0 +1,67 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Pacific Smiles Dental - Balgowlah": {
+      "website": "https://pacificsmilesdental.com.au/locations/balgowlah/",
+      "practitioners": [
+        {
+          "name": "Dr Rujuta Gyani",
+          "qualification": null,
+          "notes": "Named in a 'Meet...' news post on the clinic location page"
+        },
+        {
+          "name": "Dr Adriana Navas",
+          "qualification": null,
+          "notes": "Named in a 'Meet...' news post on the clinic location page"
+        },
+        {
+          "name": "Dr Sujatha Kulkarni",
+          "qualification": null,
+          "notes": "Named in a 'Meet...' news post on the clinic location page"
+        },
+        {
+          "name": "Dr Shanu Sandhu",
+          "qualification": null,
+          "notes": "Named in a 'Meet...' news post on the clinic location page"
+        },
+        {
+          "name": "Dr Su Min Lee",
+          "qualification": null,
+          "notes": "Named in a 'Meet...' news post on the clinic location page"
+        },
+        {
+          "name": "Dr Amrita Singh",
+          "qualification": null,
+          "notes": "Named in a 'Meet...' news post on the clinic location page"
+        },
+        {
+          "name": "Dr Camilo Rios",
+          "qualification": null,
+          "notes": "Named in a 'Meet...' news post on the clinic location page"
+        },
+        {
+          "name": "Dr Deborah Kwan",
+          "qualification": null,
+          "notes": "Named in a 'Meet...' news post on the clinic location page"
+        }
+      ],
+      "practitioners_source": "https://pacificsmilesdental.com.au/locations/balgowlah/",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 8:30am-6:00pm · Fri 8:30am-6:00pm · Sat 9:00am-5:00pm · Sun 10:00am-4:00pm (public holiday hours may differ)",
+      "hours_source": "https://pacificsmilesdental.com.au/locations/balgowlah/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "Practitioner names come from news-post headlines on the location page; no dedicated team page opened, so current rostering is unconfirmed. Page promotes '41 days to use your dental extras' (health fund promotion, not a billing claim). A balgowlah@pacificsmiles.com.au address exists in the page HTML source only (not visibly printed), so not recorded as email. Clinic is in Stockland Balgowlah (Shops 21-22); languages spoken: Spanish, Korean, Hindi, Cantonese. Clinic page says ACHS accredited.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

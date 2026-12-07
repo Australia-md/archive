@@ -1,0 +1,186 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Perfection Dental": {
+      "website": "https://perfectiondental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Charbel El Azzi",
+          "qualification": "Doctor of Dental Medicine, University of Sydney",
+          "notes": "Principal dentist and owner; site states fellowship in advanced implantology from the Australasian Implant Academy"
+        }
+      ],
+      "practitioners_source": "https://perfectiondental.com.au/about-us/",
+      "hours": "Mon-Sun 9:30am-11:00pm",
+      "hours_source": "https://perfectiondental.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@perfectiondental.com.au",
+      "email_source": "https://perfectiondental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Looks Wow Dental Clinic": {
+      "website": "https://www.lookswowdentalclinic.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Natik Sael",
+          "qualification": null,
+          "notes": "Listed as 'dental surgeon'; more than 30 years of experience (as stated on site)"
+        }
+      ],
+      "practitioners_source": "https://www.lookswowdentalclinic.com.au/",
+      "hours": "Mon 10:00am-6:00pm · Tue 10:00am-6:00pm · Wed 10:00am-6:00pm · Thu 10:00am-6:00pm · Fri 10:00am-6:00pm · Sat 10:00am-2:00pm · Sun Closed",
+      "hours_source": "https://www.lookswowdentalclinic.com.au/contact/",
+      "billing": "Homepage: 'we accept most dental insurance plans and offer financing through CareCredit'; loyalty program with discounts on certain services; a 'Health Funds info' section is linked.",
+      "billing_source": "https://www.lookswowdentalclinic.com.au/",
+      "email": "info@lookswowdentalclinic.com.au",
+      "email_source": "https://www.lookswowdentalclinic.com.au/contact/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Smile Dental Bankstown": {
+      "website": "https://www.smiledentalbankstown.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Rana",
+          "qualification": null,
+          "notes": "Described as accredited dentist with over 15 years of experience in general and paediatric dentistry (surname not printed on About page)"
+        },
+        {
+          "name": "Dr Anmar",
+          "qualification": null,
+          "notes": "Described as highly skilled dentist with more than 20 years of experience, special interest in cosmetic dentistry and root canal treatments (surname not printed on About page)"
+        }
+      ],
+      "practitioners_source": "https://www.smiledentalbankstown.com.au/about-us",
+      "hours": "Mon 9:30am-6:30pm · Tue 9:30am-8:00pm · Wed 9:30am-6:30pm · Thu 9:30am-6:30pm · Fri 9:30am-6:30pm · Sat 9:30am-3:00pm · Sun Closed",
+      "hours_source": "https://www.smiledentalbankstown.com.au/contact",
+      "billing": "Site states: free kids dental under the Child Dental Benefits Schedule (CDBS) for eligible families; 'All Major Health Funds' accepted; 'No Gap Dental' for eligible health fund members; Humm Finance and Afterpay payment plans; free check-up, clean and x-ray for health fund members (applicable cover), $149 for non health fund members (current offer).",
+      "billing_source": "https://www.smiledentalbankstown.com.au/about-us",
+      "email": "ldental2200@gmail.com",
+      "email_source": "https://www.smiledentalbankstown.com.au/contact",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "llms.txt returned 200 text/plain starting with a markdown heading; /wp-json/ 404, no generator meta"
+      },
+      "notes": "Existing md surnames Omer/Alani come from other sources; clinic site prints only 'Dr Rana' and 'Dr Anmar'."
+    },
+    "Chapel Road Dental Surgery": {
+      "website": "https://www.chapelroaddentalsurgery.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Anthony Berdoukas",
+          "qualification": null,
+          "notes": "Practising over 29 years; special interest in implants, orthodontics, cosmetic dentistry; teaches at Sydney Children's Hospital (as stated on site)"
+        },
+        {
+          "name": "Dr John Paul Habib",
+          "qualification": null,
+          "notes": "Fluent in Arabic; interest in endodontics and oral surgery (as stated on site)"
+        }
+      ],
+      "practitioners_source": "https://www.chapelroaddentalsurgery.com.au/category/our-team/",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 8:30am-6:00pm · Fri 8:30am-6:00pm · Sat 8:00am-12:00pm · Sun not listed",
+      "hours_source": "https://www.chapelroaddentalsurgery.com.au/contact/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours conflict with existing md (Mon-Fri from 8:00am); clinic contact page says 8:30am. Dr Timothy Mahony in md is from Dentist.com.au, not on clinic team page."
+    },
+    "Always Smiles Dental": {
+      "website": "https://alwayssmiles.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Donald Fam",
+          "qualification": "General Dentist; University of Sydney graduate (per Dentist.com.au)",
+          "notes": "Principal dentist; speaks Vietnamese (Dentist.com.au). Clinic website names no practitioners."
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/always-smiles-dental/A20016165",
+      "hours": "Mon-Sun 9:00am-5:00pm · Public holidays Closed",
+      "hours_source": "https://alwayssmiles.com.au/bankstown/",
+      "billing": null,
+      "billing_source": null,
+      "email": "bankstown@alwayssmiles.com.au",
+      "email_source": "https://alwayssmiles.com.au/bankstown/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "HealthEngine lists Mon-Sun 9:00am-5:00pm (agrees)."
+    },
+    "Pacific Smiles Dental Bankstown": {
+      "website": "https://pacificsmilesdental.com.au/locations/bankstown/",
+      "practitioners": [
+        {
+          "name": "Dr Tina Sadeghi",
+          "qualification": null,
+          "notes": "General Dentist (news post title)"
+        },
+        {
+          "name": "Dr Heba Ebid",
+          "qualification": null,
+          "notes": "Named in clinic news post"
+        },
+        {
+          "name": "Dr Khaleoud Mohamad",
+          "qualification": null,
+          "notes": "General Dentist (news post title)"
+        }
+      ],
+      "practitioners_source": "https://pacificsmilesdental.com.au/locations/bankstown/",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 8:30am-6:00pm · Fri 8:30am-6:00pm · Sat 8:30am-5:00pm · Sun 10:00am-4:00pm",
+      "hours_source": "https://pacificsmilesdental.com.au/locations/bankstown/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "llms.txt URL returned 200 text/html (soft 404)"
+      }
+    }
+  }
+}

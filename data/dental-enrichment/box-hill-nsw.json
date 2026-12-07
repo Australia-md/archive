@@ -1,0 +1,42 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "U Smile Dental Club": {
+      "website": "https://usmiledentalclub.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Kunal Goyal",
+          "qualification": null,
+          "notes": "Principal Dentist; interests in crowns, bridgework, root canal treatment, Invisalign and veneers (About Us page)"
+        },
+        {
+          "name": "Dr Rohit Goyal",
+          "qualification": null,
+          "notes": "Associate Dentist (About Us page)"
+        },
+        {
+          "name": "Dr Niharika Katyal",
+          "qualification": null,
+          "notes": "Described as a dentist (About Us page)"
+        }
+      ],
+      "practitioners_source": "https://usmiledentalclub.com.au/about-us/",
+      "hours": "Mon-Fri 9:00am-7:00pm \u00b7 Sat 9:00am-5:00pm \u00b7 Sun Closed",
+      "hours_source": "https://usmiledentalclub.com.au/dentist-boxhill/ (site footer)",
+      "billing": "Homepage: 'We accept all Health Funds Participating Under HICAPS'; 'We offer flexible payment plans, such as Afterpay, Smileright, Humm, and Supercare. We accept all health funds and are preferred providers for CBHS and NIB'.",
+      "billing_source": "https://usmiledentalclub.com.au/",
+      "email": "contact@usmiledentalclub.com.au",
+      "email_source": "https://usmiledentalclub.com.au/dentist-boxhill/ (site footer)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours conflict: source .md lists Sat 8:00am-5:00pm; clinic website footer lists Sat 9 AM-5 PM. The site is a multi-location group (Gables, Box Hill, Oakville, Pitt Town, Tallawong, Riverstone, Rouse Hill, Grantham Farm, North Kellyville); the About Us team page is group-wide and does not say which dentists work at Box Hill (names match the HealthEngine names in the source .md). Meta generator 'WordPress 7.1.5'. robots.txt (Yoast) has path-only disallows for User-agent *. /llms.txt is a real 200 text/plain file."
+    }
+  }
+}

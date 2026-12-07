@@ -1,0 +1,32 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Dr Graham Johnson - Beresfield": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Graham Johnson",
+          "qualification": null,
+          "notes": "Named in the practice listing title (Graham Johnson Dental Surgery); no team page or qualifications available"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/dr-graham-johnson.-dentist/A11004963",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:30am-5:00pm · Thu 8:30am-5:00pm · Fri 8:30am-5:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.dentist.com.au/dentist-detail/dr-graham-johnson.-dentist/A11004963",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "The previously cited site www.grahamjohnsondental.com.au now returns 'Site not found - not published or no domain assigned', so website is null and reachable false; no email on that domain recorded. HealthEngine profile (s88871) has no hours, practitioners or email. Healthdirect not opened. The source md states Sat/Sun Closed (from Healthdirect); dentist.com.au simply lists Mon-Fri.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": null,
+        "robots_txt": null,
+        "blocked_agents": [],
+        "llms_txt": null,
+        "bot_challenge": null,
+        "reachable": false
+      }
+    }
+  }
+}

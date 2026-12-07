@@ -1,0 +1,78 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Annandale Dental": {
+      "website": "https://annandaledental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Corbin Barry",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Emanuel Wollstein",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Maliha Pradhan",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Ms Caitlin Plunkett",
+          "qualification": null,
+          "notes": "Listed as Hygienist"
+        },
+        {
+          "name": "Damien Trimboli",
+          "qualification": null,
+          "notes": "Listed as Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://annandaledental.com.au/about-us/",
+      "hours": "Mon 9:00am-5:00pm · Tue 8:00am-6:00pm · Wed 8:00am-7:00pm · Thu 8:00am-7:00pm · Fri 8:00am-4:00pm · Sat 9:00am-1:00pm (alternate) · Sun not listed",
+      "hours_source": "https://annandaledental.com.au/ (practice hours in footer)",
+      "billing": null,
+      "billing_source": null,
+      "email": "hello@annandaledental.com.au",
+      "email_source": "https://annandaledental.com.au/ (footer, printed text)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No billing, health fund or payment text found on home, about or contact pages."
+    },
+    "Teeth Plus Clinic": {
+      "website": "https://www.teethplus.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Faris Nobari",
+          "qualification": null,
+          "notes": "Founder and Principal Dentist (About page); page says the clinic has a wider team, others not named"
+        }
+      ],
+      "practitioners_source": "https://www.teethplus.com.au/about/",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 8:30am-6:00pm · Fri 8:30am-6:00pm · Sat 8:30am-1:00pm · Sun not listed",
+      "hours_source": "https://www.teethplus.com.au/contact/ ('Mon to Fri: 8:30AM to 6PM; Saturdays: 8:30AM to 1PM')",
+      "billing": "Homepage: 'Health fund members: No gap for check up, x-rays and professional clean. Non Health fund members: Free inital consultation'. 'Preferred Providers' list printed: NIB, Australian Unity, People care, Frank, GMHBA, Smile, Health.com.au, CBHS, Westfund.",
+      "billing_source": "https://www.teethplus.com.au/",
+      "email": "teethplusclinic@gmail.com",
+      "email_source": "https://www.teethplus.com.au/ (printed text)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Simply Braces": {
+      "website": "https://simplybraces.com/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon-Tue 9:00am-6:30pm · Thu 2:00pm-7:00pm · Alternate Saturday 9:00am-1:00pm (website; footer also says 'Monday – Saturday (By Appointment Only)'); Wed, Fri, Sun not stated on website",
+      "hours_source": "https://simplybraces.com/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@simplybraces.com",
+      "email_source": "https://simplybraces.com/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Orthodontic practice. Healthdirect lists Mon 9am-6:30pm, Tue 8am-6:30pm, Wed 9am-5pm, Thu 2pm-8pm, Sat 9am-1pm (differs from website: Tue start, Wed, Thu close, Sat 'alternate'). Healthdirect profile (https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/simply-braces/dentists/bd7f4deb-a876-2659-e6c5-b4ea8acf1882) billing: 'Fees apply'. No practitioner names on About page. Website listed on Healthdirect as http://www.simplybraces.com/ (http unreachable; https works)."
+    },
+    "Clement Cheung Dental Centre - Dynamic Smile Ashfield": {
+      "website": "https://www.dentalclinicsydney.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Clement Cheung",
+          "qualification": "Principal dentist; studied Dentistry at Sydney University 1981-1985 (as stated on site)",
+          "notes": null
+        },
+        {
+          "name": "Dr Lin Chen",
+          "qualification": "Bachelor of Dental Surgery, University of Sydney",
+          "notes": null
+        },
+        {
+          "name": "Dr Wai Hung Sung",
+          "qualification": "Bachelor of Dental Surgery, University of Hong Kong",
+          "notes": null
+        },
+        {
+          "name": "Dr Sarah Ooi",
+          "qualification": "Bachelor of Dental Surgery, University of Adelaide",
+          "notes": null
+        },
+        {
+          "name": "Dr Nancy Wu",
+          "qualification": "BMedSci, BDent (USyd)",
+          "notes": null
+        },
+        {
+          "name": "Dr Erica Wong",
+          "qualification": "Faculty of Dentistry, University of Adelaide",
+          "notes": null
+        },
+        {
+          "name": "Dr Cecilia Yong",
+          "qualification": "Bachelor of Dental Surgery, University of Adelaide",
+          "notes": null
+        },
+        {
+          "name": "Dr Qiushi Zeng",
+          "qualification": "Bachelor of Pharmacy and Bachelor of Dentistry (Hons), University of Sydney",
+          "notes": null
+        },
+        {
+          "name": "Mandy Nga-Man Liu",
+          "qualification": "BMedSci MPH BDent (Hons)",
+          "notes": null
+        }
+      ],
+      "practitioners_source": "https://www.dentalclinicsydney.com.au/dentist-sydney-meet-our-team/",
+      "hours": "Mon-Fri 9:00am-6:00pm · Sat 9:00am-5:00pm · Sun 9:00am-5:00pm (open 7 days except public holidays)",
+      "hours_source": "https://www.dentalclinicsydney.com.au/dentist-sydney-meet-our-team/",
+      "billing": "Payment methods listed: HICAPS, EFTPOS, cash, American Express, MasterCard, Visa, Bankcard. No bulk billing or CDBS claim stated.",
+      "billing_source": "https://www.dentalclinicsydney.com.au/dentist-sydney-meet-our-team/",
+      "email": "info@drclementcheung.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/clement-cheung-dental-centre-dynamic-smile-ashfield/dentists/709a51c8-41b0-82ad-4e5f-9631e3318147",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Team page covers both Ashfield and Hurstville practices (13 dentists stated; 9 named on page; not all necessarily at Ashfield). Healthdirect hours match website (Mon-Fri 9-6, Sat-Sun 9-5). Site email is a contact-form link only; email address taken from Healthdirect. robots.txt is 'User-agent: * / Crawl-delay: 10' (no Disallow)."
+    },
+    "Ashfield Dental And Orthodontic Centre": {
+      "website": "https://ashfielddentalcentre.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Anita Kouba",
+          "qualification": null,
+          "notes": "Listed as a dentist on the Healthdirect profile; clinic website team pages (/meet-the-team/, /our-team/) show no readable practitioner names in page text"
+        }
+      ],
+      "practitioners_source": "https://healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/ashfield-dental-and-orthodontic-centre/dentists/b6cd7cf7-3d1d-b504-5eab-989c25bdcc0d",
+      "hours": "Mon-Fri 8:00am-6:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://ashfielddentalcentre.com.au/meet-the-team/",
+      "billing": "Accepts Mastercard/VISA, American Express and cash; 'clinicians are registered with all Australian health funds' and claims can be processed on the spot with a health card; 'All major health funds accepted'; long-term flexible payment plans offered; Child Dental Benefits Schedule page present on site.",
+      "billing_source": "https://ashfielddentalcentre.com.au/payment-options/",
+      "email": "info@ashfielddentalcentre.com.au",
+      "email_source": "https://healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/ashfield-dental-and-orthodontic-centre/dentists/b6cd7cf7-3d1d-b504-5eab-989c25bdcc0d",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Source conflict on hours: Healthdirect shows Mon-Thu 8:30am-5:30pm (Fri not seen in expanded list); clinic website shows Mon-Fri 8:00am-6:00pm, weekends closed. Website email is Cloudflare-obscured; address taken from Healthdirect. robots.txt: 'User-agent: * / Disallow:' (empty, allows all)."
+    },
+    "Divine Dental Care": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Eui-Suk Shin",
+          "qualification": null,
+          "notes": "Listed as a dentist on Healthdirect profile (per existing directory data)"
+        },
+        {
+          "name": "Dr James Shin",
+          "qualification": null,
+          "notes": "Named as a dentist at this clinic in the Dentist.com.au listing snippet (search result text); not confirmed whether same person as Dr Eui-Suk Shin"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/divine-dental-care/a11003250",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-4:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 8:00am-4:00pm · Sun not listed",
+      "hours_source": "https://www.dentist.com.au/dentist-detail/divine-dental-care/a11003250",
+      "billing": "Healthdirect: 'Mixed billing - Bulk billing available with condition'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/divine-dental-care/dentists/5ce5de18-5b44-4639-22ac-aebdc76f989d",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official clinic website found (Healthdirect profile lists none; search results show only directory listings: Healthdirect, Dentist.com.au, Healthengine, FixedDental). No email printed on pages opened. Healthdirect hours match Dentist.com.au (Mon/Tue/Thu/Fri 9-6, Wed 9-4, Sat 8-4). Existing directory notes Sun 'emergencies only' (not re-verified). Healthengine page lists no appointments. web_check not applicable (no domain)."
+    },
+    "Ashfield Family Dental": {
+      "website": "https://ashfieldfamilydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Johnson Tang",
+          "qualification": "Bachelor of Dental Surgery, University of Adelaide",
+          "notes": "Profile page on clinic website"
+        },
+        {
+          "name": "Dr Janette Ho",
+          "qualification": "Bachelor of Dental Surgery, James Cook University",
+          "notes": "Profile page on clinic website"
+        },
+        {
+          "name": "Dr Shirley Fong-Yang",
+          "qualification": null,
+          "notes": "Listed as Dentist on Healthdirect profile only; not seen on clinic website pages opened"
+        }
+      ],
+      "practitioners_source": "https://ashfieldfamilydental.com.au/about-us/",
+      "hours": "Mon-Thu 9:30am-6:00pm · Fri 9:30am-6:00pm · Sat 8:00am-4:00pm · Sun not listed (Healthdirect: 'Late appointments available on Thursday upon request')",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/ashfield-family-dental/dentists/cb20b2da-b559-8e83-0750-e122f03737d7",
+      "billing": "Healthdirect: 'Fees apply'. No bulk billing, CDBS, HICAPS or payment-plan claims seen on clinic pages opened.",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/ashfield-family-dental/dentists/cb20b2da-b559-8e83-0750-e122f03737d7",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No email printed on Healthdirect profile or website contact page (contact form only). Phone conflict: website header shows (02) 9158 6327 while website contact page and Healthdirect show (02) 9798 8839. Website generator meta is Elementor; /wp-content/ and /wp-json/ present (WordPress). Hours not published as text on website pages opened."
+    },
+    "Dr Ewa Walczak - Dentist": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Ewa Walczak",
+          "qualification": "General Dentist (as listed)",
+          "notes": "Listed on Healthdirect and Dentist.com.au"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/dr-ewa-walczak/A11004484",
+      "hours": "Mon 8:00am-4:00pm · Tue 8:00am-4:00pm · Wed not listed · Thu not listed · Fri 8:00am-4:00pm · Sat 8:00am-4:00pm · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/dr-ewa-walczak-dentist/dentists/a53f82e9-a92d-5abf-3b63-7bb20aac5dc8",
+      "billing": "Healthdirect: 'Fees apply'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/dr-ewa-walczak-dentist/dentists/a53f82e9-a92d-5abf-3b63-7bb20aac5dc8",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official website found; only directory listings (Healthdirect, Dentist.com.au, Healthengine, Chamber of Commerce). Dentist.com.au lists a second phone (02) 9488-7719 in addition to (02) 9716-7099. No email printed. web_check not applicable (no domain)."
+    },
+    "Signature Dental Sydney": {
+      "website": "https://signaturedentalsydney.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Anita Kouba",
+          "qualification": "Dentist",
+          "notes": "Practice lead; general, cosmetic, crowns and bridges; special interest in orthodontic treatment and early intervention"
+        },
+        {
+          "name": "Dr Deborah English",
+          "qualification": "Dentist",
+          "notes": "General and kids dental, cosmetic, whitening, crowns and bridges, Invisalign"
+        },
+        {
+          "name": "Dr Johanna Ramon",
+          "qualification": "Dentist",
+          "notes": "General and kids dental, cosmetic, whitening, wisdom teeth, Invisalign"
+        },
+        {
+          "name": "Dr Ingrid Tovar",
+          "qualification": "Dentist",
+          "notes": null
+        }
+      ],
+      "practitioners_source": "https://signaturedentalsydney.com.au/about-us/",
+      "hours": "Mon-Fri 9:00am-6:00pm · Sat Closed · Sun Closed (Weekends: Closed)",
+      "hours_source": "https://signaturedentalsydney.com.au/contact/",
+      "billing": "Payment Options page: private health cover claiming explained in clinic, 'claiming in-clinic' and paying in instalments (payment plans); treatment costs explained before treatment; price list downloadable. No bulk billing or CDBS claim seen.",
+      "billing_source": "https://signaturedentalsydney.com.au/payments/",
+      "email": "info@signaturedentalsydney.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/signature-dental-sydney/dentists/c76d2c18-824d-dbad-3e0d-fccf2ad3ae68",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "Google-Extended",
+          "GPTBot",
+          "anthropic-ai",
+          "Claude-Web"
+        ],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Source conflicts: Healthdirect hours Mon-Thu 8:30am-6pm (Fri today also 8:30-6) vs website Mon-Fri 9am-6pm, weekends closed. Address: website shows 178 Liverpool Rd, source list shows 185 Liverpool Road. Dr Anita Kouba (a Healthdirect-listed dentist for Ashfield Dental And Orthodontic Centre in the old directory data) is described on this clinic's website as its practice lead; Healthdirect lists Dr Deborah English for this clinic. Website email is obscured by Cloudflare; address shown is from Healthdirect profile. robots.txt also disallows / for other AI/SEO crawlers (Diffbot, omgili, cohere-ai, MistralAI-Training, meta-externalagent, GoogleOther, Baiduspider, PetalBot, KimiBot, etc.); ChatGPT-User, OAI-SearchBot, PerplexityBot not blocked. Site prints registration numbers for dentists; deliberately not recorded."
+    },
+    "Colin Leece and Associates": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Colin Leece",
+          "qualification": null,
+          "notes": "Named in Healthengine / directory listing titles for this address (practice name 'Colin Leece and Associates'); no team page seen"
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/ashfield/colin-leece-and-associates/s87563",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official website found (an Aussieweb search-result listing states 'Website: None Provided'). Healthdirect profile had no opening-hours control, website or email. Healthengine profile is unverified with no hours. A directory snippet lists phone (02) 9798 3594 (Aussieweb) vs (02) 9798 3057 (source list and others). Retry candidate."
+    },
+    "Rumianek Dental Surgery": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Beata Rumianek-Dziubinski",
+          "qualification": "Dentist (as listed)",
+          "notes": "Healthdirect: speaks Russian, Croatian, Polish, Ukrainian, Serbian, Czech and Slovak"
+        }
+      ],
+      "practitioners_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/rumianek-dental-surgery/dentists/f01793e4-967b-9677-9ebc-ee6ff76deb18",
+      "hours": "Mon-Sat 9:00am-8:00pm · Sun not listed (Healthdirect note: 'Hours vary. Appointment required.')",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/rumianek-dental-surgery/dentists/f01793e4-967b-9677-9ebc-ee6ff76deb18",
+      "billing": "Healthdirect: 'Fees apply'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/rumianek-dental-surgery/dentists/f01793e4-967b-9677-9ebc-ee6ff76deb18",
+      "email": "beata_rumianek@hotmail.com",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/rumianek-dental-surgery/dentists/f01793e4-967b-9677-9ebc-ee6ff76deb18",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No website listed on Healthdirect profile; no own site searched further. Email is a consumer (hotmail) address printed as the service email on the Healthdirect profile; consider whether to display. web_check not applicable (no domain). Retry candidate for website search."
+    },
+    "Pacific Smiles Dental - Ashfield": {
+      "website": "https://pacificsmilesdental.com.au/locations/ashfield/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 9:00am-7:00pm · Fri 8:30am-6:00pm · Sat 9:00am-5:00pm · Sun 10:00am-4:00pm (public holiday hours may differ)",
+      "hours_source": "https://pacificsmilesdental.com.au/locations/ashfield/",
+      "billing": "Healthdirect: 'Fees apply'; 'All health funds welcome'. Site banner promotes using dental extras; no bulk billing or CDBS claim seen on the location page.",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/pacific-smiles-dental-ashfield/dentists/54e679ff-055a-4964-8a7d-38364d5f6d6b",
+      "email": "Ashfield@pacificsmiles.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/ashfield-2131-nsw/pacific-smiles-dental-ashfield/dentists/54e679ff-055a-4964-8a7d-38364d5f6d6b",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No practitioner names on the clinic location page (languages spoken: Arabic, Cantonese, Mandarin, Hindi, Polish, Romanian). Web check run on pacificsmilesdental.com.au (corporate chain domain). /llms.txt returned HTTP 200 but with HTML (soft-404), so llms_txt=false. robots.txt only disallows /wp-admin/. Website URL is the clinic page on the chain site."
+    },
+    "Midway Dental Clinic Ashfield": {
+      "website": "https://midwaydentalclinic.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Rekha Halasagi",
+          "qualification": "Principal Dentist",
+          "notes": "Named on Ashfield page and Healthdirect; team page shows 'Dr. Rekha - Principal Dentist'"
+        },
+        {
+          "name": "Dr Vinay",
+          "qualification": "General Dentist",
+          "notes": "First name only as shown on team page; team page covers both Ryde and Ashfield clinics"
+        },
+        {
+          "name": "Dr Leslie",
+          "qualification": "General Dentist",
+          "notes": "First name only as shown; clinic location not stated"
+        },
+        {
+          "name": "Dr Ine",
+          "qualification": "General Dentist",
+          "notes": "First name only as shown; clinic location not stated"
+        },
+        {
+          "name": "Dr Haneet",
+          "qualification": "General Dentist",
+          "notes": "First name only as shown; clinic location not stated"
+        }
+      ],
+      "practitioners_source": "https://midwaydentalclinic.com.au/our-dentists/",
+      "hours": "Mon-Sat 7:00am-7:00pm · Sun Emergency only",
+      "hours_source": "https://midwaydentalclinic.com.au/dentist-ashfield/",
+      "billing": "Site: 'No-gap check-ups, cleans and X-rays for all health funds' for eligible members with dental extras, on-the-spot HICAPS claims; registered private dental facility with NSW Health Vouchers; participates in Medicare Child Dental Benefits Schedule (CDBS); payment plans (Afterpay, Zip Pay and Zip Money, SuperCare pages). Healthdirect: 'Mixed billing - Bulk billing available with conditions, fees may apply.'",
+      "billing_source": "https://midwaydentalclinic.com.au/dentist-ashfield/",
+      "email": "dentist@midwaydentalclinic.com.au",
+      "email_source": "https://midwaydentalclinic.com.au/dentist-ashfield/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours conflict: Healthdirect shows Mon-Sat 7am-7pm (Sun not listed); website says Mon-Sat 7am-7pm, Sundays emergency only (consistent). Real /llms.txt (200, text/plain, begins '# Midway Dental Clinic'). robots.txt (by Star Digital AI Marketing) disallows /wp-admin/ and /wp-login.php only; no agent-specific blocks found. Team page surnames not shown except Dr Rekha Halasagi (from Ashfield page)."
+    }
+  }
+}

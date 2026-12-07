@@ -1,0 +1,131 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bupa Dental - Broadway": {
+      "website": "https://www.bupadental.com.au/find-a-dentist/nsw-ultimo-2007-au/bupa-dental-broadway/",
+      "practitioners": [
+        {
+          "name": "Dr Richard Wark",
+          "qualification": "Bachelor of Dental Surgery, University of Adelaide (2008)",
+          "notes": "Interest in Invisalign, cosmetic treatments, wisdom tooth removal and implant surgery; Master Clinician in Implants (UCLA, 2014)"
+        },
+        {
+          "name": "Dr Julie Bishay",
+          "qualification": null,
+          "notes": "Associate dentist at Bupa Dental Broadway and Bupa Dental Liverpool"
+        },
+        {
+          "name": "Bryce Ko",
+          "qualification": null,
+          "notes": "Oral health therapist"
+        }
+      ],
+      "practitioners_source": "https://www.bupadental.com.au/find-a-dentist/nsw-ultimo-2007-au/bupa-dental-broadway/",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-5:00pm · Sat 9:00am-1:00pm · Sun Closed. Clinic page also states: from 10 October 2026 open on alternate Saturdays 9:00am-1:00pm.",
+      "hours_source": "https://www.bupadental.com.au/find-a-dentist/nsw-ultimo-2007-au/bupa-dental-broadway/",
+      "billing": "Members First Ultimate practice (clinic states 100% back on up to two 6-monthly check-up and cleans, select items, and on General Dental fillings up to yearly limits; waiting periods, policy and fund rules apply); 'Preferred health fund providers: All major funds welcome. Policy rules apply'; 'Payment options may be available with participating clinicians at this practice' (payment plans listed under services).",
+      "billing_source": "https://www.bupadental.com.au/find-a-dentist/nsw-ultimo-2007-au/bupa-dental-broadway/",
+      "email": null,
+      "email_source": null,
+      "notes": "No enquiry email printed on the clinic page (online enquiry form only; not used). Hours: page text says 'alternate Saturdays' from 10 Oct 2026 while the weekly table lists Sat 9:00-13:00.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "domain": "www.bupadental.com.au",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "FY Smile — Broadway Clinic": {
+      "website": "https://www.fysmile.com.au/dentist-broadway",
+      "practitioners": [
+        {
+          "name": "Dr Fadi Yassmin",
+          "qualification": null,
+          "notes": "Surgical And Restorative Aesthetic Dentist"
+        },
+        {
+          "name": "Dr Amelia Judson",
+          "qualification": null,
+          "notes": "Restorative Dentist"
+        },
+        {
+          "name": "Dr Christian Yassmin",
+          "qualification": null,
+          "notes": "Restorative Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.fysmile.com.au/our-team",
+      "hours": "Mon 9am-6pm · Tue 9am-6pm · Wed 9am-6pm · Thu 9am-6pm · Fri 9am-6pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.fysmile.com.au/dentist-broadway",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@fysmile.com.au",
+      "email_source": "https://www.fysmile.com.au/dentist-broadway",
+      "notes": "Team page is practice-wide (FY Smile also has other clinics) and does not say which dentists work at the Broadway clinic. Contact section lists Mon-Fri only. FAQ answers (health fund cover) were collapsed and not read, so billing not captured.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "domain": "www.fysmile.com.au",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Broadway Healthcare": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "No own website found. HealthEngine profile (unclaimed) has no hours or names. A web search shows Shop M107, Level 1 Broadway Shopping Centre, 1 Bay St is also listed by Healthdirect, Yelp and other directories as 'Dental Connect' (different phone numbers), so the 'Broadway Healthcare' listing may be an old or alias name; not confirmed. Not enriched.",
+      "web_check": null
+    },
+    "Floss Dental": {
+      "website": "https://flossdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Leonard Kwan",
+          "qualification": "Graduate of University of Sydney",
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Anthony Do",
+          "qualification": "Graduate of University of Sydney (Dentistry and Forensic Biology)",
+          "notes": "Dentist; interest in endodontics"
+        },
+        {
+          "name": "Dr Victoria Ito",
+          "qualification": "Graduate of University of Melbourne",
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://flossdental.com.au/our-team/",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 10:30am-7:00pm · Fri 9:00am-5:00pm · Sat 9:00am-4:00pm · Sun not listed (contact page: open 6 days a week, Monday to Saturday)",
+      "hours_source": "https://flossdental.com.au/",
+      "billing": "'We are a Medibank preferred provider, accepting all major health funds.'",
+      "billing_source": "https://flossdental.com.au/",
+      "email": "reception@flossdental.com.au",
+      "email_source": "https://flossdental.com.au/contact/location/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "domain": "flossdental.com.au",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Casino Dental": {
+      "website": "https://casinodental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Julie Lee",
+          "qualification": "Dentist",
+          "notes": "Joined Casino Dental in 2024; trained at Griffith University"
+        },
+        {
+          "name": "Dr Su Xie",
+          "qualification": "Bachelor of Dental Surgery (University of Adelaide, 2023)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Chris Xu",
+          "qualification": "Bdent MRACDS (PDS) FICCDE",
+          "notes": "Dentist; interest in implants and orthodontics incl. Invisalign"
+        }
+      ],
+      "practitioners_source": "https://casinodental.com.au/our-team/",
+      "hours": "Mon 8:00am–5:00pm · Tue–Fri 8:00am–5:30pm (Sat/Sun not stated)",
+      "hours_source": "https://casinodental.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@casinodental.com.au",
+      "email_source": "https://casinodental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Centre Street Dental": {
+      "website": "https://www.centrestreetdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Greg Normoyle",
+          "qualification": "BDSc",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Alejandra Hernandez",
+          "qualification": "DDS (University of Melbourne)",
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.centrestreetdental.com.au/about-us",
+      "hours": "Mon 8:00am–6:00pm · Tue 8:00am–6:00pm · Wed 8:00am–5:00pm · Thu 8:00am–6:00pm · Fri 8:00am–5:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.centrestreetdental.com.au/contact",
+      "billing": "Payment plan page states Afterpay (four equal fortnightly payments, subject to eligibility); payment options listed: Cash, EFTPOS, Direct Debit, ZipMoney, Afterpay.",
+      "billing_source": "https://www.centrestreetdental.com.au/financial-info",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "CCBot",
+          "Bytespider"
+        ],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "West Street Dental": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr John Handran",
+          "qualification": "General Dentist",
+          "notes": "as listed on dentist.com.au"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/nsw/casino/west-street-dental/A11003784",
+      "hours": "Mon–Fri 8:00am–6:00pm (Sat/Sun not stated)",
+      "hours_source": "https://www.dentist.com.au/dentist-detail/nsw/casino/west-street-dental/A11003784",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null
+    },
+    "Bulgarr Ngaru Medical Aboriginal Corporation — Casino Clinic": {
+      "website": "https://bnmac.com.au/clinics/casino-clinic/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": "Casino Clinic page lists 'Dental' among services offered; no fee or billing information stated.",
+      "billing_source": "https://bnmac.com.au/clinics/casino-clinic/",
+      "email": "info@bnmac.com.au",
+      "email_source": "https://bnmac.com.au/clinics/casino-clinic/"
+    },
+    "Casino Public Dental Clinic": {
+      "website": "https://nnswlhd.health.nsw.gov.au/community-health/casino-community-health/dental-services",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon–Fri 8:00am–4:30pm (Sat/Sun not stated)",
+      "hours_source": "https://nnswlhd.health.nsw.gov.au/community-health/casino-community-health/dental-services",
+      "billing": "NNSWLHD states: 'provides free dental care for children aged up to 18 years, and adults who hold a Health Care Card or Pensioner Concession card and permanently reside in the Northern NSW Local Health District.' Appointments via Oral Health 1800 679 336.",
+      "billing_source": "https://nnswlhd.health.nsw.gov.au/community-health/casino-community-health/dental-services",
+      "email": null,
+      "email_source": null
+    },
+    "Pearl Denture Studio — Casino Clinic": {
+      "website": "https://pearldenturestudio.com.au/casino-denture-clinic/",
+      "practitioners": [
+        {
+          "name": "David Smith",
+          "qualification": "Dental prosthetist (site also styles him 'Dr. David Smith')",
+          "notes": "Leads the clinic; 31+ years' experience per site"
+        }
+      ],
+      "practitioners_source": "https://pearldenturestudio.com.au/casino-denture-clinic/",
+      "hours": "Casino clinic Wed & Fri by appointment only; phone Mon–Fri 9:00am–5:00pm",
+      "hours_source": "https://pearldenturestudio.com.au/casino-denture-clinic/",
+      "billing": "Site states 'various treatment options available no matter your financial situation' and 'a Denticare payment plan solution available'.",
+      "billing_source": "https://pearldenturestudio.com.au/casino-denture-clinic/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

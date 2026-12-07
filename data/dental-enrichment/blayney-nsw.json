@@ -1,0 +1,26 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Blayney Dental Surgery": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official website found. HealthEngine profile is unverified/unclaimed (no hours); Pink Pages lists phone 02 6368 2553 and address only; Book of Australia listing was under maintenance. Retry candidates: Healthdirect, Yelp, MapQuest listings (not opened)."
+    }
+  }
+}

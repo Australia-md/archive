@@ -1,0 +1,26 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Golden Smile Denture Clinic": {
+      "website": "https://www.goldensmiledentureclinic.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9am-6pm \u00b7 Tue 9am-6pm \u00b7 Wed 9am-6pm \u00b7 Thu 9am-6pm \u00b7 Fri 9am-6pm \u00b7 Sat not listed \u00b7 Sun not listed",
+      "hours_source": "https://healthdirect.gov.au/australian-health-services/healthcare-service/cabramatta-west-2166-nsw/golden-smile-denture-clinic/dentists/aff38456-4cf1-947d-d71c-cb6526028996",
+      "billing": "Healthdirect: 'Fees apply for this service'. Clinic site offers 'Get a free quote!' and describes dentures 'suitable for any budget'; no health fund, CDBS or payment plan claims stated.",
+      "billing_source": "https://healthdirect.gov.au/australian-health-services/healthcare-service/cabramatta-west-2166-nsw/golden-smile-denture-clinic/dentists/aff38456-4cf1-947d-d71c-cb6526028996 and https://www.goldensmiledentureclinic.com.au/",
+      "email": "wrst_n1ghtmar3@hotmail.com",
+      "email_source": "https://www.goldensmiledentureclinic.com.au/contact (mailto link, printed on page)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Duda",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Clinic describes itself as 'dental prosthetists' (denture clinic); no practitioner names on homepage or contact page and none on Healthdirect profile. Email is a hotmail address as printed on the site (unusual, flagged for owner review). CMS inferred from Duda markers in page (d-service-worker, dm: meta tags); no meta generator. llms.txt is a real 200 text/plain file. robots.txt has only 'User-agent: *' with no Disallow rules. Today Friday per Healthdirect; Sat/Sun not listed."
+    }
+  }
+}

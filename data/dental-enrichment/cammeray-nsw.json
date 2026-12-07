@@ -1,0 +1,158 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Advanced Dental": {
+      "website": "https://www.advanceddental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Edwin Wijaya",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Vanessa Burns",
+          "qualification": null,
+          "notes": "General Dentist"
+        },
+        {
+          "name": "Cindy Tran",
+          "qualification": "OHT",
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://www.advanceddental.com.au/meet-our-team/",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-5:00pm · Fri 8:00am-5:00pm · Sat 9:00am-3:00pm · Sun Closed",
+      "hours_source": "https://www.advanceddental.com.au/contact-us/",
+      "billing": "Homepage and About: 'Promotion NO GAP or Only $299'; 'NO GAP initial dental check up for kids under 6 years old with Healthfund'; Medicare Child Dental Benefit Schedule (CDBS) and Veteran Affairs patients listed; new patient promotions.",
+      "billing_source": "https://www.advanceddental.com.au/",
+      "email": "smile@advanceddental.com.au",
+      "email_source": "https://www.advanceddental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "domain": "www.advanceddental.com.au",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Dental Implants on Miller": {
+      "website": "https://www.dentalimplantsonmiller.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Daniel Adamo",
+          "qualification": "BDS, Dip.Clin Dent (Oral Implants), University of Sydney",
+          "notes": "Founder; All-on-4 implant dentistry"
+        },
+        {
+          "name": "Dr Edward Cruickshank",
+          "qualification": "BOH (D.Sci), G.Dip.Dent, Griffith University",
+          "notes": "Dental implants and full mouth reconstruction"
+        },
+        {
+          "name": "Dr Simon Furber",
+          "qualification": null,
+          "notes": "Sedationist (described as a qualified medical practitioner monitoring IV sedation)"
+        },
+        {
+          "name": "Kirrana Bell",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://www.dentalimplantsonmiller.com.au/",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 9:00am-5:00pm · Fri 9:00am-12:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.dentalimplantsonmiller.com.au/",
+      "billing": "'All major health funds accepted'; 'Flexible finance options available'; 'a range of flexible payment plans'; free consultation; prices start from $6,500 single implant, $14,500 implant bridge, $19,500 All-on-4 (as stated).",
+      "billing_source": "https://www.dentalimplantsonmiller.com.au/",
+      "email": "smile@dentalimplantsonmiller.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/cammeray-2062-nsw/dental-implants-on-miller/dentists/286f7482-2ad9-4ff9-bd1b-67a20bb4e876",
+      "notes": "Phone conflict: clinic website shows 02 9068 1400, Healthdirect shows 02 9000 1904 (md uses Healthdirect number). Hours on Healthdirect (Mon-Thu 9-5, Friday 9am-12 noon) agree with the website. Site robots.txt uses 'Disallow: /*' for User-agent * (a wildcard that blocks all paths, not only path-only rules); recorded as blocking '*'. Site is hosted on Webflow.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "domain": "www.dentalimplantsonmiller.com.au",
+        "cms": "Webflow",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "*"
+        ],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Miller Street Dental": {
+      "website": "https://www.millerstreetdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Roderic Le Thanh",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Ellen Kaganer",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Michael Hui",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Maria Tran",
+          "qualification": "Graduated with Honours, Sydney University School of Dentistry; Master of Education",
+          "notes": "Dentist (own profile page; not shown on the main team list)"
+        }
+      ],
+      "practitioners_source": "https://www.millerstreetdental.com.au/TeamList.aspx",
+      "hours": "Mon 9:00am-5:00pm · Tue 8:30am-5:30pm · Wed 8:30am-5:30pm · Thu 9:00am-5:00pm · Fri 8:30am-5:30pm · Sat 8:30am-12:30pm · Sun Closed",
+      "hours_source": "https://www.millerstreetdental.com.au/ContactUs.aspx",
+      "billing": "Partners page: 'Health fund only preventative check-up and clean for family members under 18'; 'Custom-made mouthguards health fund only'; 10% off general dentistry for Cammeray Square residents/local businesses and North Sydney Leagues Club members; Special Offers: new patient promotion $285.",
+      "billing_source": "https://www.millerstreetdental.com.au/Partners.aspx",
+      "email": "info@millerstreetdental.com.au",
+      "email_source": "https://www.millerstreetdental.com.au/ContactUs.aspx",
+      "notes": "Conflict: Special Offers page header says 'Mon - Sat 8:00 - 6:30, Sunday - CLOSED' while the Contact page lists the per-day hours recorded above. Contact-page hours match the source md.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "domain": "www.millerstreetdental.com.au",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "1300SMILES Dentists Cammeray": {
+      "website": "https://www.1300smiles.com.au/locations/cammeray/",
+      "practitioners": [
+        {
+          "name": "Dr Maria Caciulatu",
+          "qualification": "B.D.S.",
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.1300smiles.com.au/locations/cammeray/",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-5:30pm · Thu 8:30am-6:00pm · Fri 8:30am-6:00pm · Sat 9:00am-1:00pm · Sun Closed",
+      "hours_source": "https://www.1300smiles.com.au/locations/cammeray/",
+      "billing": "'We accept all health funds, but are preferred by:' (fund logos not readable as text); payments via Afterpay, ZIP and Humm; Medicare CDBS 'Upto $1,158 Free Kids Dental' (terms apply); National Seniors cardholders 10% discount; $249 new patient check-up, clean and x-rays offer.",
+      "billing_source": "https://www.1300smiles.com.au/locations/cammeray/",
+      "email": "cammeray@1300smiles.com.au",
+      "email_source": "https://www.1300smiles.com.au/locations/cammeray/",
+      "notes": "Website is the corporate 1300SMILES location page for this clinic. Page says dental emergencies outside hours: Sydney Emergency Dentist 0426 651 885.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "domain": "www.1300smiles.com.au",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

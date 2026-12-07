@@ -1,0 +1,77 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Budgewoi Dental": {
+      "website": "https://www.budgewoidental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Sanjeev Mishra",
+          "qualification": "BDS, MS (Medical Imaging)",
+          "notes": "Principal dentist; also lists Diploma in Advanced Maxillofacial Implantology; Member of ADA"
+        },
+        {
+          "name": "Dr Hooman Atai",
+          "qualification": "Bachelor of Oral Health in Dental Science; Grad Diploma in Dentistry (Griffith Univ.); Postgrad Cert in Prosthodontics",
+          "notes": "Member of ADA"
+        },
+        {
+          "name": "Dr Sonam Mishra",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.budgewoidental.com.au/about-us",
+      "hours": "Mon 9:00am-5:30pm · Tue 9:00am-5:30pm · Wed 9:00am-5:30pm · Thu 9:00am-5:30pm · Fri 9:00am-5:30pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.budgewoidental.com.au/contact",
+      "billing": "Financial Info page: payment in full on the day of treatment; payment plans available; HICAPS on-the-spot health fund claims ('you only pay the gap fee'); 'We welcome all health funds'; Child Dental Benefits Schedule information; cash, EFTPOS, Mastercard/Visa/Amex (credit card surcharge may apply; Amex stated as no surcharge); Afterpay, DentiCare, SuperCare listed as third-party payment options.",
+      "billing_source": "https://www.budgewoidental.com.au/financial-info",
+      "email": null,
+      "email_source": null,
+      "notes": "Hours conflict: contact page lists Mon-Fri 9:00am-5:30pm and Sat/Sun Closed; homepage text says 9am-6pm Mon-Fri and Saturday 9am-1pm. Contact page used as primary. Site has an enquiry form only; no email address printed on pages read. Site platform is a proprietary dental-site system (assets under /thedentalsitecontent), not identified as a named CMS.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "CCBot",
+          "Bytespider"
+        ],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Budgewoi Dental Centre": {
+      "website": "https://gentledentalbb.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Manish Taneja",
+          "qualification": "Bachelor of Dental Surgery (1997); MBA in healthcare",
+          "notes": "Special interest in prosthodontics"
+        },
+        {
+          "name": "Dr Shveta Taneja",
+          "qualification": "Bachelor of Dental Surgery (2000); passed Australian Dental Council certification examination",
+          "notes": "General dentistry and orthodontics"
+        }
+      ],
+      "practitioners_source": "https://gentledentalbb.com.au/",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 9:00am-5:00pm · Fri 9:00am-5:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://gentledentalbb.com.au/",
+      "billing": "Gap-free preventive services for eligible members of HCF Extras, RT Health and CBHS; interest-free payment plans via Humm (T&Cs apply); Afterpay for eligible treatments; Medicare bulk billing for eligible children under 18 through CDBS; cash, EFTPOS, Visa and Mastercard; DVA patients welcome.",
+      "billing_source": "https://gentledentalbb.com.au/",
+      "email": "info@gentledentalbb.com.au",
+      "email_source": "https://gentledentalbb.com.au/ (Gentle Dental Budgewoi contact block)",
+      "notes": "Clinic at 56 Tenth Ave with phone 02 4390 0445 now appears on its own website as 'Gentle Dental Budgewoi' (3/56 Tenth Ave; shared site with Gentle Dental Bateau Bay). The source heading 'Budgewoi Dental Centre' (Suite 2) matches the same phone number; search results (not opened) also showed a Healthdirect listing under the old name with the same email. Address unit differs (Suite 2 vs 3/56).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

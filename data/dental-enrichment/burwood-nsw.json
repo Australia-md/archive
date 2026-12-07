@@ -1,0 +1,607 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Maven Dental Burwood": {
+      "website": "https://mavendental.com.au/dentists/maven-dental-burwood/",
+      "practitioners": [
+        {
+          "name": "Dr Celso Cardona",
+          "qualification": "Dentist",
+          "notes": "Lead Dentist; BDS (UFRGS) 2006 per site"
+        },
+        {
+          "name": "Dr Achilles Constantinidis",
+          "qualification": "Dentist",
+          "notes": "B.D.S (Hons), Graduate Diploma in Clinical Dentistry (Oral Implants), Sydney University"
+        },
+        {
+          "name": "Dr Kanishko Das",
+          "qualification": "Dentist",
+          "notes": "Doctor of Dental Medicine (2016) per site"
+        },
+        {
+          "name": "Dr Antonio Najdovski",
+          "qualification": "Associate Dentist",
+          "notes": ""
+        },
+        {
+          "name": "Dr Peter Park",
+          "qualification": "Associate Dentist",
+          "notes": "Doctor of Dental Medicine, University of Sydney"
+        }
+      ],
+      "practitioners_source": "https://mavendental.com.au/dentists/maven-dental-burwood/meet-the-team/",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Healthdirect: 'Fees apply for this service.' Site header shows '$199 New Patient Offer - Includes Check-Up, Clean & X-rays' and an 'Offers & Payments' menu with Afterpay, humm, Zip and health funds pages (not opened).",
+      "billing_source": "https://mavendental.com.au/dentists/maven-dental-burwood/",
+      "email": "innerwestsydney@mavendental.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/maven-dental-burwood/dentists/027a4123-1bb9-6de2-6885-7e065aa21101",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "robots.txt 200 with no Disallow: / rules; llms.txt 404; /wp-json/ 404; no generator meta; no wp-content"
+      }
+    },
+    "Dr Bernard Zayour Dental Surgeon": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Bernard Zayour",
+          "qualification": "Dentist",
+          "notes": "Healthdirect lists 'Dentist, Male'"
+        }
+      ],
+      "practitioners_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/dr-bernard-zayour-dental-surgeon/dentists/249a884d-df9a-c18f-513a-cac8379f1606",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Healthdirect: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/dr-bernard-zayour-dental-surgeon/dentists/249a884d-df9a-c18f-513a-cac8379f1606",
+      "email": "bernardzayour@hotmail.com",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/dr-bernard-zayour-dental-surgeon/dentists/249a884d-df9a-c18f-513a-cac8379f1606",
+      "web_check": null,
+      "notes": "No own website found in Healthdirect or Google result titles (dentist.com.au profile exists, not opened)."
+    },
+    "Western Sydney Dental Group Pty Ltd": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "Healthdirect profile URL returns 'Service not found'. Google for the 115 Burwood Rd address surfaced 'The W Clinic' (thewclinic.au) but identity with this clinic not confirmed; not recorded."
+    },
+    "Dr Michael Piras Surgery": {
+      "website": "https://www.michaelpirasdental.com/",
+      "practitioners": [
+        {
+          "name": "Dr Michael Piras",
+          "qualification": "BDS (Sydney University, 1981)",
+          "notes": "Site lists as Dr Michael Piras; Healthdirect lists 'Mr Michael Piras'"
+        }
+      ],
+      "practitioners_source": "https://www.michaelpirasdental.com/about-us",
+      "hours": "Mon 8am–6pm; Tue 8am–6pm; Wed 8am–6pm; Thu 8am–6pm; Fri 8am–6pm; Sat 8am–12pm (noon); Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/dr-michael-piras-surgery/dentists/d44297ea-b395-0f87-bd65-1a6968dc3fcf",
+      "billing": "Healthdirect: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/dr-michael-piras-surgery/dentists/d44297ea-b395-0f87-bd65-1a6968dc3fcf",
+      "email": "michaeljpiras@bigpond.com",
+      "email_source": "https://www.michaelpirasdental.com/contact",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "Squarespace markers in page source; robots.txt 200 no Disallow: / rules; llms.txt 404 (text/plain, not a real file); /wp-json/ 404. Hours taken from Healthdirect (not on clinic site)."
+      },
+      "notes": "Hours/billing from Healthdirect."
+    },
+    "Inner West Endodontics": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8:30am–4pm; Tue 8:30am–5pm; Wed not listed; Thu 8:30am–5pm; Fri 8:30am–4:30pm; Sat and Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/inner-west-endodontics/dentists/7342556f-8197-d17d-f028-4aea1d1d933e",
+      "billing": "Healthdirect: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/inner-west-endodontics/dentists/7342556f-8197-d17d-f028-4aea1d1d933e",
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No website on Healthdirect profile; search results suggest possible link to Harlamb Endodontics at Burwood but not confirmed so not recorded."
+    },
+    "Dental 266": {
+      "website": "https://www.dental266.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Kenneth Wong",
+          "qualification": "Dentist",
+          "notes": "Listed on clinic team page; site shows 'type: General'"
+        },
+        {
+          "name": "Dr Daphne Kao",
+          "qualification": "Dentist",
+          "notes": "Listed on clinic team page; site shows 'type: General'"
+        },
+        {
+          "name": "Dr Karen Lee",
+          "qualification": "Dentist",
+          "notes": "Listed on clinic team page; site shows 'type: General'"
+        },
+        {
+          "name": "Dr Anna Li",
+          "qualification": "Dentist",
+          "notes": "Listed on clinic team page; site shows 'type: General'"
+        },
+        {
+          "name": "Dr Louisa Li",
+          "qualification": "Dentist",
+          "notes": "Listed on clinic team page; site shows 'type: General'"
+        },
+        {
+          "name": "Dr Clinton Choy",
+          "qualification": "Dentist",
+          "notes": "Listed on clinic team page; site shows 'type: General'"
+        },
+        {
+          "name": "Dr Carmen Chung",
+          "qualification": "Dentist",
+          "notes": "Listed on clinic team page; site shows 'type: General'"
+        },
+        {
+          "name": "Dr Laurence Doan",
+          "qualification": "Dentist",
+          "notes": "Listed on clinic team page; site shows 'type: General'"
+        },
+        {
+          "name": "Dr Xiao Zhang",
+          "qualification": "Dentist",
+          "notes": "Listed on clinic team page; site shows 'type: General'"
+        },
+        {
+          "name": "Dr Cathleen Li",
+          "qualification": "Dentist",
+          "notes": "Listed on clinic team page; site shows 'type: General'"
+        }
+      ],
+      "practitioners_source": "https://www.dental266.com.au/our-team/",
+      "hours": "Mon–Fri 9:00am–6:00pm; Sat–Sun 9:00am–5:00pm (site: 'Clinic Hours'; two Burwood locations; after-hours emergency consultation support line printed on homepage)",
+      "hours_source": "https://www.dental266.com.au/contact-us/",
+      "billing": "Homepage: 'We accept most health funds for eligible patients and can process claims on the spot'; Medicare CDBS vouchers for child dental care described. Healthdirect: 'Fees apply'.",
+      "billing_source": "https://www.dental266.com.au/",
+      "email": "dental266@outlook.com",
+      "email_source": "https://www.dental266.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "Divi child theme generator meta; wp-content present; /wp-json/ 200 JSON; llms.txt returned HTML (soft 404); robots.txt has no Disallow: / for listed agents"
+      }
+    },
+    "Wong and Kao Dental Surgery": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Daphne Kao",
+          "qualification": "Dentist",
+          "notes": "Healthdirect"
+        },
+        {
+          "name": "Dr Kenneth Wong",
+          "qualification": "Dentist",
+          "notes": "Healthdirect; same names appear on Dental 266 team page (183 Burwood Rd shared address)"
+        }
+      ],
+      "practitioners_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/wong-and-kao-dental-surgery/dentists/9bd0d773-0621-74af-ea15-b19feba8c8a8",
+      "hours": "Mon 9am–6pm; Tue 9am–6pm; Wed 9am–6pm; Thu 9am–6pm; Fri 9am–6pm; Sat 9am–5pm; Sun 9am–5pm",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/wong-and-kao-dental-surgery/dentists/9bd0d773-0621-74af-ea15-b19feba8c8a8",
+      "billing": "Healthdirect: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/wong-and-kao-dental-surgery/dentists/9bd0d773-0621-74af-ea15-b19feba8c8a8",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false,
+        "notes": "Healthdirect lists http://www.wongandkaodental.com/ but it does not resolve (DNS_PROBE_FINISHED_NXDOMAIN on 2026-11-20)"
+      }
+    },
+    "Tailored Teeth Dental & Cosmetics": {
+      "website": "https://tailoredteeth.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Philip Tsang",
+          "qualification": "BSci (SFU Canada), DMD (USYD)",
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Racheal Hua",
+          "qualification": "BSci (Adv) (USYD), DMD (USYD)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Ryan Leung",
+          "qualification": "DMD (WA), MM (British Columbia), BSc (British Columbia)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Hussien Mourad",
+          "qualification": "Dental Prosthetist",
+          "notes": "Listed as registered Dental Prosthetist and Dental Technician"
+        }
+      ],
+      "practitioners_source": "https://tailoredteeth.com.au/aboutus/meet-the-team/",
+      "hours": "Mon not listed; Tue 12pm (noon)–8pm; Wed 9am–6pm; Thu 12pm (noon)–8pm; Fri 9am–4pm; Sat 9am–4pm; Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/tailored-teeth-dental-cosmetics/dentists/7861c7d8-b82c-e263-004f-dc9de1d3a3d5",
+      "billing": "Billing & Finance page: payment plans (e.g. Teeth on Implants from $100/week, Invisalign from $50/week); 'Some of our options include CDBS, Zip Pay, Open Pay, Payright, humm and more.'",
+      "billing_source": "https://tailoredteeth.com.au/billing-finance/",
+      "email": "info@tailoredteeth.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/tailored-teeth-dental-cosmetics/dentists/7861c7d8-b82c-e263-004f-dc9de1d3a3d5",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "generator meta WordPress; /wp-json/ 200 JSON; llms.txt 404 HTML; robots.txt no Disallow: / rules"
+      }
+    },
+    "Blossom Burwood Dental Care": {
+      "website": "https://www.blossomdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jenny X. Wang",
+          "qualification": "Dentist",
+          "notes": "Principal; Bachelor of Dental Science (Shanghai Jiao Tong Univ.) per site"
+        },
+        {
+          "name": "Dr Sabrina F. Liu",
+          "qualification": "Dentist",
+          "notes": ""
+        },
+        {
+          "name": "Dr Jenny J. Song",
+          "qualification": "Dentist",
+          "notes": ""
+        },
+        {
+          "name": "Dr Stephen Z. Huang",
+          "qualification": "Dentist",
+          "notes": ""
+        },
+        {
+          "name": "Dr Lisa Yip",
+          "qualification": "Dentist",
+          "notes": ""
+        }
+      ],
+      "practitioners_source": "https://www.blossomdental.com.au/our-dentists.php",
+      "hours": "Mon–Sat 9am–6pm; Sunday and public holidays closed",
+      "hours_source": "https://www.blossomdental.com.au/contact-us.php",
+      "billing": "Medicare page: 'we accept Medicare Teen Vouchers and Referrals for the Medicare Enhanced Primary Care programme. Both these programmes are bulk billed and allow eligible patients to access Medicare rebates'. Healthdirect: 'Fees apply'.",
+      "billing_source": "https://www.blossomdental.com.au/medicare.php",
+      "email": "blossomdentists@gmail.com",
+      "email_source": "https://www.blossomdental.com.au/contact-us.php",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "static .php site; robots.txt 404, llms.txt 404, /wp-json/ 404, no generator meta, no wp-content. Site footer dated 2012. Source conflict: Healthdirect practitioner list (Dr Jie Song, Dr Fuhaiyan Liu, Dr Xiao Wang, Dr John Lee) differs from clinic site list; clinic site used."
+      }
+    },
+    "Burwood Dental Centre": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Zoe Demosthenous",
+          "qualification": "Dentist",
+          "notes": "Healthdirect"
+        },
+        {
+          "name": "Dr Natalie Dumer",
+          "qualification": "Dentist",
+          "notes": "Healthdirect"
+        },
+        {
+          "name": "Dr Eli Gold",
+          "qualification": "Dentist",
+          "notes": "Healthdirect"
+        }
+      ],
+      "practitioners_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/burwood-dental-centre/dentists/1a5a1044-6a2b-894f-7a97-e812e83cd8e1",
+      "hours": "Mon 8am–6pm; Tue 8am–5pm; Wed 8am–5pm; Thu 7am–5pm; Fri 7am–5pm; Sat 8am–1pm; Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/burwood-dental-centre/dentists/1a5a1044-6a2b-894f-7a97-e812e83cd8e1",
+      "billing": "Healthdirect: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/burwood-dental-centre/dentists/1a5a1044-6a2b-894f-7a97-e812e83cd8e1",
+      "email": "reception@bwdental.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/burwood-dental-centre/dentists/1a5a1044-6a2b-894f-7a97-e812e83cd8e1",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false,
+        "notes": "Healthdirect lists http://www.bwdental.com.au/ but it now shows a parked Limecube 'THIS SITE IS CURRENTLY UNAVAILABLE' page (2026-11-20); no clinic content. Healthdirect phone 02 9747 4322 (fax 02 9744 0831); source md lists 9744 0831 as phone."
+      }
+    },
+    "Burwood Family Dentist": {
+      "website": "https://www.burwoodfamilydentist.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Michael Tu",
+          "qualification": "B.D.S (Sydney University)",
+          "notes": "Established the practice (2005 per site)"
+        },
+        {
+          "name": "Dr Judy (Shuo-Ting) Ke",
+          "qualification": "Grad.Dip.Dent (Griffith Uni)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Alexander Wu",
+          "qualification": "B.D.S (James Cook Uni)",
+          "notes": ""
+        }
+      ],
+      "practitioners_source": "https://www.burwoodfamilydentist.com.au/aboutus",
+      "hours": "Mon–Fri 9:30am–6:30pm; Sat 9:00am–5:30pm; Sun closed; public holidays closed (clinic site). Healthdirect shows Sat 9am–6pm.",
+      "hours_source": "https://www.burwoodfamilydentist.com.au/opening-hours",
+      "billing": "Homepage: CDBS - 'may bulk bill for dental services under the CDBS'; 'we accept all major private health insurance funds and more through HICAPS'. Healthdirect: 'Fees apply'.",
+      "billing_source": "https://www.burwoodfamilydentist.com.au/",
+      "email": "info@burwoodfamilydentist.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/burwood-family-dentist/dentists/8b7abe3f-e8b8-aea0-b78e-42c49d62cf8f",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "generator meta 'Wix.com Website Builder'; llms.txt 200 text/plain (Wix-generated summary); robots.txt 200 no Disallow: / rules; /wp-json/ 404. Email not printed on clinic site contact page as loaded; taken from Healthdirect."
+      }
+    },
+    "Sydney Smile Care - Burwood": {
+      "website": "https://sydneysmilecare.com.au/sydney-smile-care-burwood/",
+      "practitioners": [
+        {
+          "name": "Mr David Mai",
+          "qualification": "Dentist",
+          "notes": "Healthdirect"
+        },
+        {
+          "name": "Dr Joan Tang",
+          "qualification": "Dentist",
+          "notes": "Healthdirect"
+        },
+        {
+          "name": "Dr Julia Chung",
+          "qualification": "General Dentist",
+          "notes": "Healthdirect; also on group dentists page"
+        },
+        {
+          "name": "Dr James Ngo",
+          "qualification": "Founder - Principle Dentist",
+          "notes": "Healthdirect; group dentists page lists him as founder"
+        }
+      ],
+      "practitioners_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/sydney-smile-care-burwood/dentists/717c52cc-668c-f97e-b32a-0a02fc3aedac",
+      "hours": "Mon 9am–6pm; Tue 9am–6pm; Wed 9am–6pm; Thu 9am–6pm; Fri 9am–6pm; Sat 8:30am–3pm; Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/sydney-smile-care-burwood/dentists/717c52cc-668c-f97e-b32a-0a02fc3aedac",
+      "billing": "Burwood page: 'Payment options include HICAPS, major health funds, and superannuation for urgent treatments.' Healthdirect: 'Fees apply'.",
+      "billing_source": "https://sydneysmilecare.com.au/sydney-smile-care-burwood/",
+      "email": "info@sydneysmilecare.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/sydney-smile-care-burwood/dentists/717c52cc-668c-f97e-b32a-0a02fc3aedac",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "Elementor generator meta; wp-content present; /wp-json/ 200 JSON; llms.txt 404 HTML; robots.txt no Disallow: / rules. https://sydneysmilecare.com.au/dentists-burwood/ lists 16 dentists group-wide without per-clinic labels, so Healthdirect Burwood roster used."
+      }
+    },
+    "Dr Roger Gomez Dental Surgery": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9am–6pm; Tue 9am–6pm; Wed 9am–6pm; Thu not listed; Fri not listed; Sat 9am–2pm; Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/dr-roger-gomez-dental-surgery/dentists/b7a45cb4-07e9-072b-8d1c-9deca9a27d68",
+      "billing": "Healthdirect: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/dr-roger-gomez-dental-surgery/dentists/b7a45cb4-07e9-072b-8d1c-9deca9a27d68",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false,
+        "notes": "Healthdirect lists https://www.rogergomezdentist.com.au/ but it does not resolve (DNS_PROBE_FINISHED_NXDOMAIN on 2026-11-20)"
+      }
+    },
+    "The Dental Practice": {
+      "website": "https://thedentalpractice.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Samuel Gidaro",
+          "qualification": "Dentist",
+          "notes": "Practice owner/operator per site llms.txt; listed first on team page"
+        },
+        {
+          "name": "Dr Pelin Montero",
+          "qualification": "Associate Dentist",
+          "notes": ""
+        },
+        {
+          "name": "Dr Hadeel Ibrahim",
+          "qualification": "Dentist",
+          "notes": ""
+        }
+      ],
+      "practitioners_source": "https://thedentalpractice.com.au/meet-the-team/",
+      "hours": "Mon 7:30am–6pm; Tue 7:30am–6pm; Wed 7:30am–5:30pm; Thu 7:30am–6pm; Fri 7:30am–5:30pm; Sat 7:30am–2pm; Sun closed (clinic site). Healthdirect differs: Mon 8:10am–6pm, Tue 8:10am–6pm, Wed 8:10am–5:30pm, Thu 7:30am–6pm, Fri 7:30am–5:30pm, Sat 7:30am–2pm.",
+      "hours_source": "https://thedentalpractice.com.au/contact-us/",
+      "billing": "Payment Plans page: in-house orthodontic payment plan (eligible treatment incl. Invisalign, clear aligners, braces); third-party finance providers; early release of superannuation; Medicare scheme for eligible children (CDBS). Healthdirect: 'Fees apply'.",
+      "billing_source": "https://thedentalpractice.com.au/payment-plans/",
+      "email": "reception@thedentalpractice.com.au",
+      "email_source": "https://thedentalpractice.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "generator meta WordPress; /wp-json/ 200 JSON; llms.txt 200 text/plain (real summary file); robots.txt 200 no Disallow: / rules. Site phone (02) 9739 1400 (md says phone not confirmed). www host redirects to apex and /zh-CN/ language path."
+      }
+    },
+    "Bupa Dental - Burwood": {
+      "website": "https://www.bupadental.com.au/find-a-dentist/nsw-burwood-2134-au/bupa-dental-burwood",
+      "practitioners": [
+        {
+          "name": "Dr Sarah Moon",
+          "qualification": "Dentist",
+          "notes": "Master's and bachelor's degrees in dentistry (La Trobe University) per site"
+        },
+        {
+          "name": "Dr Dean Giang",
+          "qualification": "Dentist",
+          "notes": "Bilingual (English/Vietnamese) per site"
+        },
+        {
+          "name": "Dr Sandy Lai",
+          "qualification": "Dentist",
+          "notes": "Focus on clear aligners and cosmetic dentistry per site"
+        },
+        {
+          "name": "Dr Thomas Nguyen",
+          "qualification": "Associate Dentist",
+          "notes": "Oral surgery focus per site"
+        },
+        {
+          "name": "Dr Yi Xing Liew",
+          "qualification": "Dentist",
+          "notes": "10 years' experience per site"
+        }
+      ],
+      "practitioners_source": "https://www.bupadental.com.au/find-a-dentist/nsw-burwood-2134-au/bupa-dental-burwood",
+      "hours": "Mon 8:00am–5:30pm; Tue 8:00am–5:30pm; Wed 8:00am–5:00pm; Thu 8:00am–5:30pm; Fri 8:00am–5:00pm; Sat 8:00am–4:30pm; Sun closed",
+      "hours_source": "https://www.bupadental.com.au/find-a-dentist/nsw-burwood-2134-au/bupa-dental-burwood",
+      "billing": "Clinic page: 'Preferred health fund providers: All major funds welcome. Policy rules apply'; Members First Ultimate practice (100% back on up to two 6-monthly check-up and cleans, select items, per Bupa); a 'Payment plans' section lists payment options 'with participating clinicians'. Healthdirect: 'Fees apply'.",
+      "billing_source": "https://www.bupadental.com.au/find-a-dentist/nsw-burwood-2134-au/bupa-dental-burwood",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "Bupa corporate site; robots.txt 200 no Disallow: / rules; llms.txt 404 HTML; /wp-json/ 404; no generator meta. Clinic page is shared Bupa template."
+      }
+    },
+    "Focus Orthodontics": {
+      "website": "https://www.focusorthodontics.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Mun Jong",
+          "qualification": "Orthodontist",
+          "notes": "Orthodontist at the practice since 2012; studied at University of Sydney per site"
+        },
+        {
+          "name": "Dr Denice",
+          "qualification": "Specialist orthodontist",
+          "notes": "Surname not shown in text read; described as one of 'two highly skilled specialist orthodontists'"
+        }
+      ],
+      "practitioners_source": "https://www.focusorthodontics.com.au/about-us/",
+      "hours": "Mon 9:00am–5:00pm; Tue 9:00am–5:00pm; Wed 10:00am–6:00pm; Thu 9:00am–5:00pm; Fri 9:00am–5:00pm; Sat by appointment only (currently in trial phase); Sun not stated",
+      "hours_source": "https://www.focusorthodontics.com.au/contact-us/",
+      "billing": "New Patients page: 'we are happy to offer no-interest payment plans. Only a one-off set-up fee is involved'; discount offered for paying upfront. No bulk billing/CDBS/HICAPS claim read.",
+      "billing_source": "https://www.focusorthodontics.com.au/new-patients/",
+      "email": "info@focusorthodontics.com.au",
+      "email_source": "https://www.focusorthodontics.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "wp-content present; /wp-json/ 200 JSON; generator meta All in One SEO; llms.txt 404 HTML; robots.txt no Disallow: / rules. Address conflict: site contact page shows 24a Burleigh St, Burwood NSW 2134 whereas Healthdirect/source md show 2 Boronia Avenue. Site also says 'currently in trial phase' for Saturdays."
+      }
+    },
+    "Dr Sri Thamby": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Sri Thamby",
+          "qualification": "Dentist",
+          "notes": "Healthdirect lists 'Dentist, Male'; search-result titles elsewhere describe him as an oral and maxillofacial surgeon (not opened)"
+        }
+      ],
+      "practitioners_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/dr-sri-thamby/dentists/a3e4302a-e816-cf25-75fc-39223e0a71db",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Healthdirect: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/dr-sri-thamby/dentists/a3e4302a-e816-cf25-75fc-39223e0a71db",
+      "email": null,
+      "email_source": null,
+      "web_check": null
+    },
+    "The Dentist At Burwood": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr David Issa",
+          "qualification": "Dentist",
+          "notes": "Healthdirect (md spelling 'Issa')"
+        }
+      ],
+      "practitioners_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/the-dentist-at-burwood/dentists/2fca5138-0956-c79e-dd01-08b6935e2727",
+      "hours": "Mon 9:30am–5:30pm; Tue 9:30am–5:30pm; Wed 9:30am–2:30pm; Thu 10:30am–6:30pm; Fri 9:30am–5:30pm; Sat 8am–2:30pm; Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/the-dentist-at-burwood/dentists/2fca5138-0956-c79e-dd01-08b6935e2727",
+      "billing": "Healthdirect: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/the-dentist-at-burwood/dentists/2fca5138-0956-c79e-dd01-08b6935e2727",
+      "email": "info@thedentistatburwood.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burwood-2134-nsw/the-dentist-at-burwood/dentists/2fca5138-0956-c79e-dd01-08b6935e2727",
+      "web_check": null
+    }
+  }
+}

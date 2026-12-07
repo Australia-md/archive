@@ -1,0 +1,22 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Cecil Hills Medical Centre": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Luis Arguedas",
+          "qualification": "General Dentist",
+          "notes": "Listed on Dentist.com.au profile as dentist at Cecil Hills Medical Centre"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/cecil-hills-medical-centre/A11000826",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null
+    }
+  }
+}

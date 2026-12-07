@@ -1,0 +1,57 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "The Caddens Dental Bar": {
+      "website": "https://www.thecaddensdentalbar.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jari Abbas",
+          "qualification": "BDS",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Jafar Hussain",
+          "qualification": "DMD, University of Sydney",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Raghad Matti",
+          "qualification": "BDentH, MDent, Griffith University (with distinction)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Britteney Soltani",
+          "qualification": "BOH, Charles Sturt University",
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Steven Lee",
+          "qualification": "BOH, University of Sydney",
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Shreya Bhaskar",
+          "qualification": "BOH, University of Sydney",
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://www.thecaddensdentalbar.com.au/",
+      "hours": "Mon 9:00am-9:00pm \u00b7 Tue 9:00am-9:00pm \u00b7 Wed 9:00am-9:00pm \u00b7 Thu 9:00am-9:00pm \u00b7 Fri 9:00am-9:00pm \u00b7 Sat 9:00am-5:00pm \u00b7 Sun Closed",
+      "hours_source": "https://www.thecaddensdentalbar.com.au/contact",
+      "billing": "Footer: 'HICAPS Available'. Homepage: 'Free Kids Dental' government scheme, $1,000 per eligible child aged 2-17 (limitations apply, excludes orthodontics and cosmetic); Clean & Polish $129 per patient; 'Emergency: No emergency surcharge'. Payment plans page: DentiCare SmileNow up to $2,000 over 12 to 20 weeks, no interest, no deposit; DentiCare Plus up to $12,000 over up to 24 months interest-free ('not a credit or finance product'). FAQ lists 'Do you accept health funds' (answer not expanded on page).",
+      "billing_source": "https://www.thecaddensdentalbar.com.au/ and https://www.thecaddensdentalbar.com.au/payment-plans",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No enquiry email printed on homepage, contact or payment-plans pages (contact form only); Healthdirect/HealthEngine not opened. Site is Next.js (framework, no CMS meta generator; /wp-json/ 403, no /wp-content/). llms.txt is a real 200 text/plain markdown file. robots.txt: Allow / with Disallow /studio/ and /api/ (path-only). Team page lists a Dr James Sternhell only in a patient review, not on team list; not recorded."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Cabarita Beach Dental Care": {
+      "website": "https://coastaldentalcare.com.au/practices/cabarita-beach-dental-care/",
+      "practitioners": [
+        {
+          "name": "Dr Lachlan Barlow",
+          "qualification": "Graduate of Griffith University (Bachelor, as shown in team excerpt)",
+          "notes": "Listed on practice page team"
+        },
+        {
+          "name": "Dr Avni Gadhiya",
+          "qualification": "Bachelor of Dental Surgery (as shown in team excerpt)",
+          "notes": "Listed on practice page team"
+        },
+        {
+          "name": "Dr Karlie Mead",
+          "qualification": null,
+          "notes": "Listed on practice page team"
+        },
+        {
+          "name": "Nazariy Novak",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Chloe Smith",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://coastaldentalcare.com.au/practices/cabarita-beach-dental-care/",
+      "hours": "Mon 8:00am-5:00pm \u00b7 Tue 8:00am-5:00pm \u00b7 Wed 8:00am-5:00pm \u00b7 Thu 8:00am-5:00pm \u00b7 Fri 8:00am-5:00pm \u00b7 Sat 8:00am-2:00pm \u00b7 Sun Closed",
+      "hours_source": "https://coastaldentalcare.com.au/practices/cabarita-beach-dental-care/",
+      "billing": "Practice page: 'Preferred provider for major health funds like Bupa, CBHS Health Fund, Medibank Private, NIB First Choice, Westfund, HCF, and hif Choice Network'; lists Child Dental Benefits Schedule treatment page; '$200 Check-up & Clean' offer listed.",
+      "billing_source": "https://coastaldentalcare.com.au/practices/cabarita-beach-dental-care/",
+      "email": "cbdc@coastaldentalcare.com.au",
+      "email_source": "https://coastaldentalcare.com.au/practices/cabarita-beach-dental-care/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Clinic is a location of the Coastal Dental Care group (domain coastaldentalcare.com.au). Existing source md says Healthdirect lists different hours; Healthdirect not opened in this run. Team qualifications truncated on page ('Read More'); individual bio pages not opened."
+    }
+  }
+}

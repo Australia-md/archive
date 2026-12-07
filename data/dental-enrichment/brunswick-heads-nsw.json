@@ -1,0 +1,26 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Brunswick Holistic Dental Centre": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8:30am-5:30pm \u00b7 Tue 8:30am-6:30pm \u00b7 Wed 8:30am-6:30pm \u00b7 Thu 8:30am-5:30pm \u00b7 Fri 8:30am-4:30pm \u00b7 Sat 8:30am-4:00pm \u00b7 Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/brunswick-heads-2483-nsw/brunswick-holistic-dental-centre/dentists/978ce31c-609f-92ee-4ef6-14702c785bb5",
+      "billing": "Healthdirect: 'Fees apply for this service' (no appointment needed per listing; no other billing claims found)",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/brunswick-heads-2483-nsw/brunswick-holistic-dental-centre/dentists/978ce31c-609f-92ee-4ef6-14702c785bb5",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "Healthdirect lists website http://www.brunswickdental.net/ and email admin@brunswickdental.net, but that domain now serves an unrelated forex-broker affiliate page (fxtrade-nigeria.com, FxPro in Nigeria), so the domain is treated as dead/spam: website null, reachable false, and the email on that domain recorded as null. The Healthdirect Friday hours (8:30am-4:30pm) were read as 'Today' on 2026-11-20 (a Friday). A Google result headline 'Bruns Holistic Dental Centre closed' (The Echo, April 2024) may indicate the clinic closed or changed; the Echo page sat behind a bot-verification screen and was not opened, so this is unconfirmed. Do not confuse with Holistic Dental Brunswick (holisticdentalbrunswick.com.au), which is in Brunswick West, VIC, a different business. No practitioner names found. Healthdirect still lists the service as open."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Canada Bay Dental": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Yo-Han Choi",
+          "qualification": "General Dentist",
+          "notes": "Dentist.com.au profile (as 'Canada Bay Dental and Dermal'): studied at the University of Queensland; speaks Korean and English"
+        },
+        {
+          "name": "Dr David Jang",
+          "qualification": "General Dentist",
+          "notes": "Dentist.com.au profile (as 'Canada Bay Dental and Dermal'): speaks Korean and English"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/canada-bay-dental-and-dermal/A11004839",
+      "hours": "Mon 8:00am-6:00pm \u00b7 Tue 8:00am-6:00pm \u00b7 Wed 8:00am-6:00pm \u00b7 Thu 10:00am-8:00pm \u00b7 Fri 8:00am-6:00pm \u00b7 Sat 9:00am-5:00pm \u00b7 Sun not listed",
+      "hours_source": "https://www.dentist.com.au/dentist-detail/canada-bay-dental-and-dermal/A11004839",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official clinic website found: the Dentist.com.au WEBSITE button has no href and the EMAIL button opens an enquiry form only. Dentist.com.au lists the same address (Suite 3-4, 10-20 Market Street) as 'Canada Bay Dental and Dermal', phone (02) 9743-5744 and (02) 9743-5722. SOURCE CONFLICTS: the source .md (Healthdirect) names Mr Frank Nguyen and Dr Melissa Licenblat and hours Mon-Wed 9-5, Thu 9-8, Fri-Sat 9-5, Sun closed, whereas Dentist.com.au names Dr Yo-Han Choi and Dr David Jang and the hours shown here (Sat 9-5, Thu 10-8). The practice may have changed name/ownership; confirm before publishing. Healthdirect and HealthEngine not re-opened."
+    }
+  }
+}

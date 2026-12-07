@@ -1,0 +1,152 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Dr W M Cheng Dental Surgery": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9am-6pm · Tue 9am-6pm · Wed 9am-6pm · Thu 9am-6pm · Fri not listed · Sat 9am-6pm · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/campsie-2194-nsw/dr-w-m-cheng-dental-surgery/dentists/2b464bbc-3a3d-1f1a-0df6-89ab34d886e7",
+      "billing": "Healthdirect: 'Fees apply for this service.' No appointment needed.",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/campsie-2194-nsw/dr-w-m-cheng-dental-surgery/dentists/2b464bbc-3a3d-1f1a-0df6-89ab34d886e7",
+      "email": null,
+      "email_source": null,
+      "notes": "Healthdirect profile only: no website, email or practitioner names listed. Healthdirect expanded hours omit Friday and Sunday (source md says Mon-Sat 9am-6pm, which also assumes Friday). Only the Healthdirect profile was opened.",
+      "web_check": null
+    },
+    "Campsie Family Dental": {
+      "website": "https://www.campsiedental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Philip Tsang",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Kevin Lee",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Jenny Ta",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Ted Son",
+          "qualification": null,
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.campsiedental.com.au/meet-our-dentists/",
+      "hours": "Mon 9:00am-5:30pm · Tue 9:00am-1:00pm · Wed 9:00am-5:30pm · Thu 9:00am-5:30pm · Fri 9:00am-5:30pm · Sat 9:00am-5:00pm · Sun 9:00am-2:30pm (extended hours on alternate Sundays 9:00am-5:00pm); closed public holidays",
+      "hours_source": "https://www.campsiedental.com.au/contact-us/",
+      "billing": "'We accept all major health funds, and if you do not have dental cover, our team will work with you to help make treatment accessible'; 'Yes, We Accept All Health Funds And We'll Process Your Refunds Immediately'; offer: Comprehensive Check-Up & Clean only $165; health fund patients Check-Up & Clean up to $120 with rebate applied (terms apply).",
+      "billing_source": "https://www.campsiedental.com.au/",
+      "email": "info@campsiedental.com.au",
+      "email_source": "https://www.campsiedental.com.au/contact-us/",
+      "notes": "Contact page also prints an emergency mobile 0422 307 117. Alternate-Sunday hours are 9:00am-5:00pm on the website (source md said 5:30pm).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "domain": "www.campsiedental.com.au",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Campsie Dental Spa": {
+      "website": "https://www.campsiedentalspa.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Anthony Chung",
+          "qualification": null,
+          "notes": "Senior Dentist"
+        },
+        {
+          "name": "Dr James (Jim) Sternhell",
+          "qualification": null,
+          "notes": "Senior Dentist"
+        },
+        {
+          "name": "Loren Phung",
+          "qualification": null,
+          "notes": "Oral Health Therapist (listed as 'Mr Loren Phung')"
+        }
+      ],
+      "practitioners_source": "https://www.campsiedentalspa.com.au/about",
+      "hours": "Mon 9:00am-9:00pm · Tue 9:00am-9:00pm · Wed 9:00am-9:00pm · Thu 9:00am-9:00pm · Fri 9:00am-9:00pm · Sat 9:00am-4:00pm · Sun Closed · Public holidays 9:00am-5:00pm",
+      "hours_source": "https://www.campsiedentalspa.com.au/contact",
+      "billing": "'HICAPS Available'; Health Funds page: 'Campsie Dental Spa are HBF Members PLUS, HCF Members and BUPA Members First and other health funds providers' (confirm cover with fund); About page: 'work with all health funds to maximise your benefits'.",
+      "billing_source": "https://www.campsiedentalspa.com.au/health-funds",
+      "email": null,
+      "email_source": null,
+      "notes": "No enquiry email printed on pages opened (contact form only). Site generator meta tag reads 'v0.app'.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "domain": "www.campsiedentalspa.com.au",
+        "cms": "v0.app (generator meta tag)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Dr Sam Oh & Associates Dental Clinic": {
+      "website": "https://dentalforyou.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Sang Won Oh",
+          "qualification": "BDS (Syd. Uni.)",
+          "notes": "Principal Dentist; site states 40 years clinical experience (listed as 'Dr. Sang Won Oh')"
+        },
+        {
+          "name": "Dr Dong Eun Kim",
+          "qualification": "BDent (Syd. Uni.)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Terry Hong",
+          "qualification": "BDentSc (UQ)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Josh Soo Yong Park",
+          "qualification": "DMD (Syd)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Ha Young Park",
+          "qualification": "BDS (JCU)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Jun Kang",
+          "qualification": "BDSc/MDent (Griffith)",
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://dentalforyou.com.au/about-us/",
+      "hours": null,
+      "hours_source": null,
+      "billing": "About page: 'No gap guarantee on general dental' ('No gap cover means your insurer will pay a certain amount more than the Medicare Benefits Schedule fee for a service'); 'Book now with No Gaps Guarantee on general dental'.",
+      "billing_source": "https://dentalforyou.com.au/about-us/",
+      "email": "dent4u@hotmail.com",
+      "email_source": "https://dentalforyou.com.au/ (mailto link on homepage)",
+      "notes": "Practice has two branches (Campsie 1/8 London St and Eastwood); the team list is practice-wide and not split by branch. Contact page prints Campsie phones 02 9718 3450 and 0411 552 987 (source md had phone not confirmed). No opening hours printed on pages opened. Email is a hotmail address printed in a mailto link.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "domain": "dentalforyou.com.au",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

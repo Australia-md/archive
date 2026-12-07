@@ -1,0 +1,94 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bexley Dental": {
+      "website": "https://bexleydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Theo Spyrakis",
+          "qualification": "Dental Surgeon B.D.S (Hons) Syd Uni F.A.C.B.S",
+          "notes": "Implant and All-on-4 expert"
+        },
+        {
+          "name": "Dr Kenny Wong",
+          "qualification": "Dental Surgeon B.D.S (Hons) Syd Uni",
+          "notes": null
+        },
+        {
+          "name": "Dr Joseph Kazzi",
+          "qualification": "Dental Surgeon B.D.Sc. CSU",
+          "notes": null
+        },
+        {
+          "name": "Dr Mark Psillakis",
+          "qualification": "Dental Surgeon B.D.S Syd Uni",
+          "notes": null
+        },
+        {
+          "name": "Laura Righetto",
+          "qualification": "Oral Health Therapist",
+          "notes": null
+        },
+        {
+          "name": "Hazel De Felice",
+          "qualification": "Dental Hygienist",
+          "notes": null
+        },
+        {
+          "name": "Jorge",
+          "qualification": "Oral Health Therapist (Adult Scope)",
+          "notes": "Surname not shown"
+        }
+      ],
+      "practitioners_source": "https://bexleydental.com.au/about-us/",
+      "hours": "Mon 8:30am-7pm · Tue 8:30am-6pm · Wed 8:30am-6pm · Thu 8:30am-7pm · Fri 8:30am-5pm · Sat not listed · Sun not listed",
+      "hours_source": "https://bexleydental.com.au/contact-us/",
+      "billing": "Homepage lists 'Flexible Payment Plans' (no further detail found).",
+      "billing_source": "https://bexleydental.com.au/",
+      "email": "reception@bexleydental.com.au",
+      "email_source": "https://bexleydental.com.au/contact-us/ (mailto link)",
+      "notes": "Existing directory entry shows Sat 8am-1pm (from a prior source); the clinic contact page lists Monday-Friday only.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Aelite Dental - Bexley Dental Care": {
+      "website": "https://aelitedental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Paul Murr",
+          "qualification": "Graduated Sydney University 1992; 2 year postgraduate course in orthodontics 1999 (as stated); member of the Australian Dental Association",
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr John Tabba",
+          "qualification": null,
+          "notes": "Listed on team page; role not retrieved"
+        }
+      ],
+      "practitioners_source": "https://aelitedental.com.au/our-team/",
+      "hours": "Mon 8:30am-6:30pm · Tue 8:30am-6:30pm · Wed 8:30am-6:30pm · Thu 8:30am-6:30pm · Fri 8:30am-6:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://aelitedental.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "admin@aelitedental.com.au",
+      "email_source": "https://aelitedental.com.au/contact-us/",
+      "notes": "Team page also lists Bianka Kotevski, Melissa Jones, Felicity Miller, Leanne Aitken (roles not retrieved; not recorded as practitioners). No billing/health fund text found on the homepage.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bingara Dental Clinic": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": "Yellow Pages listing: 'Payment plans available to help you with your budget.' Localsearch listing (as Bingara Smiles Dental Clinic): ways to pay Cash, EFT, HICAPS.",
+      "billing_source": "https://www.yellowpages.com.au/bingara-nsw/bpp/bingara-dental-clinic-580872721 ; https://www.localsearch.com.au/profile/bingara-smiles-dental-clinic/bingara-nsw/dqKM",
+      "email": "smilesdentalsurgery@outlook.com",
+      "email_source": "https://www.yellowpages.com.au/bingara-nsw/bpp/bingara-dental-clinic-580872721 (Email Business mailto link on directory listing)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official website found. Localsearch lists the same address (30A Maitland St) as 'Bingara Smiles Dental Clinic' (unclaimed profile); email local-part suggests the same trading name. No practitioner names or hours found on opened pages."
+    }
+  }
+}

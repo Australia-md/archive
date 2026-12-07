@@ -1,0 +1,177 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bytes Of Byron Dental Pty Ltd": {
+      "website": "https://www.bytesofbyron.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jonathan Jeff",
+          "qualification": null,
+          "notes": "Listed under Meet The Staff"
+        },
+        {
+          "name": "Dr Alan Sfeir",
+          "qualification": "Graduated University of Sydney 1996",
+          "notes": "Listed under Meet The Staff"
+        },
+        {
+          "name": "Dr Amin Kol",
+          "qualification": null,
+          "notes": "Listed under Meet The Staff"
+        },
+        {
+          "name": "Dr Walter Piccoluaz",
+          "qualification": "Bachelor of Dental Surgery, University of Sydney 1991",
+          "notes": "Listed under Meet The Staff; surname spelled Piccolruaz in his own bio text"
+        }
+      ],
+      "practitioners_source": "https://www.bytesofbyron.com.au/about",
+      "hours": "Mon 8:00am-8:00pm · Tue 8:00am-8:00pm · Wed 8:00am-8:00pm · Thu 8:00am-8:00pm · Fri 8:00am-8:00pm · Sat 10:00am-4:00pm · Sun Closed",
+      "hours_source": "https://www.bytesofbyron.com.au/about",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site trading hours (Mon-Fri 8am-8pm, Sat 10am-4pm) differ from source md (Mon-Fri 9am-8pm, Sat Closed). Staff page does not say which of the Byron Bay / Lennox Head clinics each dentist works at. Site is a bio-holistic practice with clinics in Byron Bay and Lennox Head; unit 140 Jonson St. llms.txt is a real 200 text/plain file. No page-load-visible CMS signature (not WordPress, Wix, Squarespace or Webflow). bytesdental.com.au (listed in source md) is Bytes Dental in Ballina/Lismore, a related group site, not used. No email printed on pages viewed."
+    },
+    "Byron Family Dental": {
+      "website": "https://byronfamilydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Josh Boag",
+          "qualification": "Degrees in pharmacy and dentistry, Griffith University (per About page)",
+          "notes": "Dentist; took over the practice from Dr Terry Potts in 2018"
+        }
+      ],
+      "practitioners_source": "https://byronfamilydental.com.au/about-us/",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 9:00am-6:30pm · Fri Closed · Sat Closed · Sun not listed",
+      "hours_source": "https://byronfamilydental.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "byronfamilydentalcare@gmail.com",
+      "email_source": "https://byronfamilydental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site hours differ from source md (md: Thu 8am-6pm, Fri 8am-5pm; site: Thu 9am-6:30pm, Fri Closed). About page links a guide to private health insurance, Medicare and private practice (not opened); no billing claims printed on pages viewed."
+    },
+    "National Dental Care": {
+      "website": "https://www.nationaldentalcare.com.au/byron-bay",
+      "practitioners": [
+        {
+          "name": "Dr Jan Safranek",
+          "qualification": null,
+          "notes": "Lead Dentist"
+        },
+        {
+          "name": "Dr Annie Pellatt",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Helen Safranek",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Marc Smethurst",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Peter Suresh",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Michelle Dunnett",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://www.nationaldentalcare.com.au/byron-bay",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:30pm · Wed 8:30am-5:00pm · Thu 8:30am-5:30pm · Fri 8:30am-4:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.nationaldentalcare.com.au/byron-bay/contact",
+      "billing": "Site states: 'We accept all major health funds and are preferred providers for:' (list not captured); new patient 'No gap or $199* dental check-up' (terms apply); 'We offer a variety of payment plans'.",
+      "billing_source": "https://www.nationaldentalcare.com.au/byron-bay",
+      "email": "reception.byronbay@nationaldentalcare.com.au",
+      "email_source": "https://www.nationaldentalcare.com.au/byron-bay/contact",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site hours differ from source md (md: Mon-Thu 8am-5:30pm, Fri 8am-1pm; site: Fri 8:30am-4pm etc). Address on site: 6 Lawson St, Shop 2. Site is built with Next.js (framework, not a CMS identification). robots.txt only disallows /api/*. A search snippet (dentist.com.au, not opened) also names Dr Ben Jonas, Dr Meritxell Jimenez Puertolas, Dr Bethany Mylchreest; not on the clinic page, not recorded. Languages spoken: English, Czech, French, Spanish; paid parking; wheelchair accessible (per site)."
+    },
+    "Dr John Patterson Dental Surgery": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr John Patterson",
+          "qualification": null,
+          "notes": "Named in the clinic name on the Healthdirect listing; a HealthEngine search result titled 'Dr John Patterson, Dentist' (page not opened)"
+        }
+      ],
+      "practitioners_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/byron-bay-2481-nsw/dr-john-patterson-dental-surgery/dentists/0dc0f052-fef0-0d0d-52e2-f86de5c67360",
+      "hours": "Mon 9am-5pm · Tue 9am-5pm · Wed 9am-5pm · Thu 9am-5pm · Fri not listed · Sat not listed · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/byron-bay-2481-nsw/dr-john-patterson-dental-surgery/dentists/0dc0f052-fef0-0d0d-52e2-f86de5c67360",
+      "billing": "Healthdirect: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/byron-bay-2481-nsw/dr-john-patterson-dental-surgery/dentists/0dc0f052-fef0-0d0d-52e2-f86de5c67360",
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official clinic website found; Healthdirect profile lists none. Source md says Mon-Fri 9am-5pm; Healthdirect lists Mon-Thu only. Healthdirect shows fax 02 6680 8270 and 'No appointment needed'."
+    },
+    "Byron Bay Dental": {
+      "website": "https://www.byronbaydental.com/",
+      "practitioners": [
+        {
+          "name": "Dr John Amsden",
+          "qualification": "BDS (Otago), graduated 1994",
+          "notes": "Established Byron Bay Dental in 2011"
+        },
+        {
+          "name": "Dr Mark McGrory",
+          "qualification": "BDentSt, BDSc (QLD)",
+          "notes": "Dentist at Byron Bay since 2002"
+        }
+      ],
+      "practitioners_source": "https://www.byronbaydental.com/about",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-5:00pm · Fri 8:00am-5:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.byronbaydental.com/",
+      "billing": null,
+      "billing_source": null,
+      "email": "office@byronbaydental.com",
+      "email_source": "https://www.byronbaydental.com/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Same site platform as bytesofbyron.com.au (real llms.txt 200 text/plain; not WordPress). About page lists John and Mark leading the team; further team members past Mark's bio were not read. No billing claims found on pages viewed."
+    }
+  }
+}

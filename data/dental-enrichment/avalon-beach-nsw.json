@@ -1,0 +1,74 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Maven Dental Avalon Beach": {
+      "website": "https://mavendental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Sherry Mousavi",
+          "qualification": null,
+          "notes": "Listed as Dentist on HealthEngine profile"
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/avalon-beach/maven-dental-avalon-beach/s83806",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 9:00am-6:00pm · Fri 8:00am-5:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://healthengine.com.au/dentist/nsw/avalon-beach/maven-dental-avalon-beach/s83806",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "Maven's own practice page for Avalon Beach redirected to the generic Find a Practice page and the clinic was not linked there, so official-site data not found. Healthdirect profile: browser denied page-read on healthdirect.gov.au, not used. HealthEngine hours (Thu 9-6, Mon-Fri only) differ from the existing md hours (Mon-Wed 8-6, Thu 10-7, Fri 8-5).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Avalon Beach Family Dental": {
+      "website": "https://www.avalonbeachfamilydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jayne Temple",
+          "qualification": null,
+          "notes": "Named in team photo caption on homepage"
+        },
+        {
+          "name": "Dr Astrid Kylstra",
+          "qualification": null,
+          "notes": "Named in team photo caption on homepage"
+        },
+        {
+          "name": "Dr Mary Clayton",
+          "qualification": null,
+          "notes": "Named in team photo caption on homepage"
+        },
+        {
+          "name": "Dr Linda Roberts",
+          "qualification": null,
+          "notes": "Named in team photo caption on homepage"
+        }
+      ],
+      "practitioners_source": "https://www.avalonbeachfamilydental.com.au/",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:30am-5:00pm · Thu 8:30am-5:00pm · Fri 8:30am-5:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.avalonbeachfamilydental.com.au/",
+      "billing": "Homepage: bulk billing for children eligible for the Medicare Child Dental Benefits Schedule and for Veteran Affairs patients; 'gap-free' check-ups for children under 7 if in a private health fund for dental, discounted rate up to age 25; HICAPS on-site for health fund claiming.",
+      "billing_source": "https://www.avalonbeachfamilydental.com.au/",
+      "email": "astrid@avalonbeachfamilydental.com.au",
+      "email_source": "https://www.avalonbeachfamilydental.com.au/ (printed in footer contact line)",
+      "notes": "Site hours (Mon-Fri 8:30-5) differ from existing md hours (Tue 9-7:30, Thu 8:30-7:30 etc.); site is the more direct source.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

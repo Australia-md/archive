@@ -1,0 +1,227 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Teeth and Gums": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-5:00pm · Fri not listed · Sat not listed · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/beecroft-2119-nsw/teeth-and-gums/dentists/25fac9d7-348a-4c18-bc79-05cdf77bd007",
+      "billing": "Healthdirect: 'Fees apply' (no further billing claims stated).",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/beecroft-2119-nsw/teeth-and-gums/dentists/25fac9d7-348a-4c18-bc79-05cdf77bd007",
+      "email": "admin@teethandgums.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/beecroft-2119-nsw/teeth-and-gums/dentists/25fac9d7-348a-4c18-bc79-05cdf77bd007",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "Healthdirect links a website (teethandgums.com.au) but both the bare and www hosts returned a browser error page on 2026-11-20, so website recorded as null and reachable=false. Healthdirect lists Mon-Thu only; Friday/Sat/Sun are 'not listed', not 'Closed' (existing md says Mon-Fri 8-5). HealthEngine profile has no hours, names or billing. Retry candidate for practitioners."
+    },
+    "Beecroft Elegant Dental Clinic": {
+      "website": "https://beecroftelegantdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ameen (Al) Yousef",
+          "qualification": "Graduate Diploma in Implantology (James Cook University); Graduate Diploma in Orthodontics (with credit)",
+          "notes": "Dentist; faculty member at Brener Implant Institute (as stated on About page)"
+        }
+      ],
+      "practitioners_source": "https://beecroftelegantdental.com.au/dental-clinic-beecroft/",
+      "hours": "Mon 7:30am-10:00pm · Tue 7:30am-10:00pm · Wed 7:30am-10:00pm · Thu 7:30am-10:00pm · Fri 7:30am-10:00pm · Sat 7:30am-10:00pm · Sun 9:00am-10:00pm",
+      "hours_source": "https://beecroftelegantdental.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "Info@beecroftelegantdental.com.au",
+      "email_source": "https://beecroftelegantdental.com.au/contact-us/ (mailto link, printed with capital I)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "About page says two dentists work at the clinic but names only Dr Al Yousef. Site contact page prints address 89 Beecroft Road (existing md: Beecroft Place, Shop T2-4, 18-24 Hannah Street) and an additional mobile 0478 745 350. A search-result snippet (not an opened page) mentions health insurances accepted; no billing claim was seen on pages opened."
+    },
+    "Beecroft Smiles Dental Surgery": {
+      "website": "https://www.beecroftsmiles.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Sharmila Wazir",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Janice Kwon",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Khushy Athwal",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Tejas Vather",
+          "qualification": null,
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.beecroftsmiles.com.au/meet-the-dentists/",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 9:00am-4:00pm · Sun Closed",
+      "hours_source": "https://www.beecroftsmiles.com.au/contact-us/",
+      "billing": "Homepage: 'We accept almost all of the health funds for your ease'; 'nib No Gap check-ups – eligibility and conditions'; Medicare Child Dental Benefits Schedule offered (child can access up to $1,052 in basic dental services every two years); 'New Patient Payment Plan' page linked.",
+      "billing_source": "https://www.beecroftsmiles.com.au/",
+      "email": "info@beecroftsmiles.com.au",
+      "email_source": "https://www.beecroftsmiles.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site hours: Tue 9am-6pm (existing md said Tue 9am-7pm). /llms.txt is a real Rank Math generated file."
+    },
+    "Dentistry For Life": {
+      "website": "https://www.dentistryforlife.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jack Su",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Stephanie Nguyen",
+          "qualification": null,
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.dentistryforlife.com.au/about-us",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-7:00pm · Wed 8:00am-5:00pm · Thu 8:00am-5:00pm · Fri 8:00am-5:00pm · Sat 8:30am-1:00pm · Sun not listed",
+      "hours_source": "https://www.dentistryforlife.com.au/make-enquiry-or-appointment",
+      "billing": "HICAPS facilities available for on-the-spot health insurance claims; independent practice 'not contracted to a large health fund'; 'welcome patients eligible for Veteran's Affairs and Medicare Child Dental Benefits Schedule'.",
+      "billing_source": "https://www.dentistryforlife.com.au/article/health-insurance-dental",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours printed as 'Monday to Friday 8:00am-5:00pm, Tuesday evenings until 7:00pm, Saturday mornings 8:30am-1:00pm'. No enquiry email printed (form only). /wp-json/ unavailable and no CMS signal found."
+    },
+    "McConnell Dental": {
+      "website": "https://mcconnelldental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Olivia McConnell",
+          "qualification": "Graduate Diploma of Clinical Dentistry (Oral Implants), University of Sydney",
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Adam Roach",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Cheryl McConnell",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Josephine Lee",
+          "qualification": null,
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://mcconnelldental.com.au/team/",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-5:00pm · Fri 8:00am-5:00pm · Sat 8:00am-12:00pm · Sun Closed (Public Holidays Closed)",
+      "hours_source": "https://mcconnelldental.com.au/contact/",
+      "billing": null,
+      "billing_source": null,
+      "email": "reception@mcconnelldental.com.au",
+      "email_source": "https://mcconnelldental.com.au/contact/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Existing md says Tue 8:30am-5:50pm, Wed 8:30am-5:30pm and 'All health funds accepted'; the site pages opened list 8am-5pm Mon-Fri and no billing statement (new-patients page showed no funds/payment text)."
+    },
+    "Beecroft Dental Centre": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-12:00pm · Thu 8:00am-5:00pm · Fri not listed · Sat not listed · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/beecroft-2119-nsw/beecroft-dental-centre/dentists/2a76b5b1-b56b-a3d9-6353-39550f7a5ce7",
+      "billing": "Healthdirect: 'Fees apply' (no further billing claims stated).",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/beecroft-2119-nsw/beecroft-dental-centre/dentists/2a76b5b1-b56b-a3d9-6353-39550f7a5ce7",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official clinic website found (search results were directories only; Healthdirect lists no website or email). Healthdirect lists Mon-Thu only; Fri/Sat/Sun 'not listed' (existing md says Thu-Fri 8-5). web_check not applicable (no clinic domain); reachable=false recorded. Retry candidate for practitioners."
+    },
+    "Orchard Dental": {
+      "website": "https://orchard-dental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Isidoro Ferlito",
+          "qualification": "B. Sci (Syd), B. Dent (Syd)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Ellen Tsang",
+          "qualification": null,
+          "notes": "Dentist (as listed on About page)"
+        },
+        {
+          "name": "Dr Keertana Ventkateshwar",
+          "qualification": "BHSc (Dent) M/DENT",
+          "notes": "Dentist (name spelled as printed on site)"
+        }
+      ],
+      "practitioners_source": "https://orchard-dental.com.au/about/dental-clinic-carlingford-nsw/",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-5:00pm · Fri 8:00am-5:00pm · Sat 9:00am-1:30pm (alternate weeks) · Sun not listed",
+      "hours_source": "https://orchard-dental.com.au/contact-dentist-carlingford-nsw/",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@orchard-dental.com.au",
+      "email_source": "https://orchard-dental.com.au/contact-dentist-carlingford-nsw/ (mailto link)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours printed as 'M - F: 8 - 5, Sat (alternate): 9 - 1:30'. Site is branded around Carlingford/Parramatta SEO but prints the same phone (02) 9871 8566 and the 73 Orchard Rd, Beecroft address. No billing text seen on pages opened."
+    }
+  }
+}

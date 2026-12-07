@@ -1,0 +1,668 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "All Cosmetic Dental": {
+      "website": "https://allcosmeticdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ankita Sahu",
+          "qualification": "BDS",
+          "notes": "Listed as 'DENTIST (BDS)'"
+        },
+        {
+          "name": "Dr Azher Abedi",
+          "qualification": "DDS",
+          "notes": "Listed as 'DENTIST (DDS)'"
+        },
+        {
+          "name": "Dr Jacky Li",
+          "qualification": "BDS",
+          "notes": "Listed as 'DENTIST (BDS)'"
+        }
+      ],
+      "practitioners_source": "https://allcosmeticdental.com.au/about-us/",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Homepage lists payment plans: Smile Right financing, humm (buy now pay later), and paying with superannuation. About page FAQ: 'We are primarily an out-of-network or \"fee-for-service\" dental-care provider' and 'We welcome both insured and uninsured patients.'",
+      "billing_source": "https://allcosmeticdental.com.au/",
+      "email": "info@allcosmeticdental.com.au",
+      "email_source": "https://allcosmeticdental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Castle Hill Children’s Dentistry": {
+      "website": "https://childrensdentist.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Lara Yates",
+          "qualification": "Bdent (hons) (USyd.), BSc",
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Judith Anne Fenton",
+          "qualification": "B.D.S (USyd.)",
+          "notes": "Dentist (Castle Hill)"
+        },
+        {
+          "name": "Dr Robyn N. Thomson",
+          "qualification": "B.D.S (USyd.)(hons.)",
+          "notes": "Dentist (Castle Hill)"
+        },
+        {
+          "name": "Dr Tegan Ryan",
+          "qualification": "BMedSci (Hons), DMD (USyd)",
+          "notes": "Dentist (location not stated)"
+        },
+        {
+          "name": "Dr Astrid Zids",
+          "qualification": "B.D.S. (USyd)",
+          "notes": "Dentist (Castle Hill)"
+        },
+        {
+          "name": "Dr Sarah Sutton",
+          "qualification": "B.D.S. (Birm.)",
+          "notes": "Dentist (Castle Hill)"
+        },
+        {
+          "name": "Dr Peta Coulter",
+          "qualification": "B.D.S. (Hons)(USyd)",
+          "notes": "Dentist (Castle Hill)"
+        },
+        {
+          "name": "Dr Santosh Bassi",
+          "qualification": "B.D.S. (Sing)",
+          "notes": "Dentist (Castle Hill)"
+        },
+        {
+          "name": "Dr Kerri Donaghue",
+          "qualification": "B.D.S. (USyd)",
+          "notes": "Dentist (Castle Hill)"
+        },
+        {
+          "name": "Dr Anna Marek",
+          "qualification": "B.D.S (USyd)",
+          "notes": "Dentist (location not stated)"
+        },
+        {
+          "name": "Dr Ozasvita Sabharwal Tuteja",
+          "qualification": "",
+          "notes": "Dentist (Gables)"
+        },
+        {
+          "name": "Dr Marcelle Girgis",
+          "qualification": "",
+          "notes": "Dentist (Gables)"
+        },
+        {
+          "name": "Dr Indira Pamireddy",
+          "qualification": "",
+          "notes": "Dentist (Gables)"
+        },
+        {
+          "name": "Dr Samantha Tang",
+          "qualification": "",
+          "notes": "Dentist (Gables)"
+        },
+        {
+          "name": "Dr Alexandra MacDermontt",
+          "qualification": "",
+          "notes": "Dentist (location not stated)"
+        }
+      ],
+      "practitioners_source": "https://childrensdentist.com.au/about-children-dentistry-castle-hill",
+      "hours": "Mon–Fri 8:00am–6:00pm · Sat 8:00am–5:00pm · Sun Closed (contact page lists one set of hours under both the Castle Hill and Gables addresses)",
+      "hours_source": "https://childrensdentist.com.au/contact",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Castle Hill Dental Care": {
+      "website": "https://castlehilldentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr. Jaafar",
+          "qualification": "",
+          "notes": "Only 'Dr. Jaafar' shown on homepage text (University of Sydney School of Dentistry graduate, 2005; opened the practice in 2012); full name not shown"
+        }
+      ],
+      "practitioners_source": "https://castlehilldentalcare.com.au/",
+      "hours": "Mon 8:30am–5:30pm · Tue 8:30am–5:30pm · Wed 8:30am–5:30pm · Thu 8:30am–5:30pm · Fri 8:30am–5:30pm · Sat 9:00am–4:00pm (Fortnightly) · Sun Closed",
+      "hours_source": "https://castlehilldentalcare.com.au/ (footer)",
+      "billing": "Site text: '0% interest payment plans for 2 years.' and 'Smile now, pay later: No deposite required'",
+      "billing_source": "https://castlehilldentalcare.com.au/",
+      "email": "info@castlehilldentalcare.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/castle-hill-2154-nsw/castle-hill-dental-care/dentists/8f451e7b-081d-955e-2a91-a6a6bd4eb65a",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Castle Hill Family Dental Practice": {
+      "website": "https://castlehilldentist.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr. Michael Kim",
+          "qualification": "",
+          "notes": "Shown as 'The Dentist - Dr. Michael Kim'; 'practicing dentistry for over more than 25 years'"
+        }
+      ],
+      "practitioners_source": "https://castlehilldentist.com.au/",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Castle Hill Smiles": {
+      "website": "https://castlehillsmiles.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr. Nancy Chu",
+          "qualification": "",
+          "notes": "GENERAL DENTAL SURGEON"
+        },
+        {
+          "name": "Dr Marcelle Girgis",
+          "qualification": "",
+          "notes": "GENERAL DENTAL SURGEON"
+        },
+        {
+          "name": "Dr. Ranjana Giri",
+          "qualification": "",
+          "notes": "GENERAL DENTAL SURGEON"
+        },
+        {
+          "name": "Dr. Shravan Kumar",
+          "qualification": "",
+          "notes": "GENERAL DENTAL SURGEON"
+        }
+      ],
+      "practitioners_source": "https://castlehillsmiles.com.au/",
+      "hours": "Mon–Fri 9am–5pm · Sat 9am–4pm · Sun Closed",
+      "hours_source": "https://castlehillsmiles.com.au/",
+      "billing": "Site states: 'Partnered with Medibank Members Choice and Bupa Members First'; 'No hidden fees. Clear, itemised treatment plans and real-time private-health fund rebates via HICAPS.'; 'We Accept All Health fund Providers'; 'We are a Preferred Provider For' (logos not readable as text).",
+      "billing_source": "https://castlehillsmiles.com.au/",
+      "email": "castlehillsmiles@gmail.com",
+      "email_source": "https://castlehillsmiles.com.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Clear Dental Castle Hill": {
+      "website": "https://www.cleardental.com.au/castle-hill-dentist.html",
+      "practitioners": [
+        {
+          "name": "Dr Annie Zhang",
+          "qualification": "",
+          "notes": "Castle Hill"
+        },
+        {
+          "name": "Dr Johnson Huang",
+          "qualification": "",
+          "notes": "All Branches"
+        },
+        {
+          "name": "Dr Jenny Song",
+          "qualification": "",
+          "notes": "Castle Hill"
+        },
+        {
+          "name": "Dr Mary Jiang",
+          "qualification": "",
+          "notes": "Castle Hill"
+        },
+        {
+          "name": "Dr Andy Hsiau",
+          "qualification": "",
+          "notes": "Castle Hill"
+        },
+        {
+          "name": "Dr Caitlin Teh",
+          "qualification": "",
+          "notes": "Castle Hill & Rouse Hill"
+        },
+        {
+          "name": "Tiffany Yue",
+          "qualification": "Oral health therapist",
+          "notes": "Listed as 'Therapist'; Chatswood, Wentworth Point, Castle Hill & Berowra Heights"
+        },
+        {
+          "name": "Angela Alcala",
+          "qualification": "Oral health therapist",
+          "notes": "Listed as 'Therapist'; Castle Hill"
+        }
+      ],
+      "practitioners_source": "https://www.cleardental.com.au/castle-hill-dentist.html",
+      "hours": "Mon–Sat 9am–6pm · Sun not stated · Closed public holidays",
+      "hours_source": "https://www.cleardental.com.au/castle-hill-dentist.html",
+      "billing": "Site states: 'You can claim on the spot with your health fund card, and we’re a preferred provider for Bupa, nib and CBHS members.' 'Before larger treatments, your dentist explains your options and gives you a written estimate, and payment plans are available for treatments such as implants and Invisalign.'",
+      "billing_source": "https://www.cleardental.com.au/castle-hill-dentist.html",
+      "email": "info@cleardental.com.au",
+      "email_source": "https://www.cleardental.com.au/contact-us.html",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Dental Excellence / Maven Dental Castle Hill": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": "castlehill@mavendental.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/castle-hill-2154-nsw/dental-excellence/dentists/e9d68d16-1c0d-f4c7-1871-89402c5bebfc"
+    },
+    "Dr Steven Lee Orthodontics Castle Hill": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 1pm–5pm · Tue 8:30am–5pm · Wed 1pm–5pm · Thu 8:30am–5pm (Fri–Sun not shown in the profile section read)",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/castle-hill-2154-nsw/dr-steven-lee-orthodonitcs-castle-hill/dentists/1c7e609b-78e0-57b3-5b60-626811f6711a",
+      "billing": "Healthdirect profile: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/castle-hill-2154-nsw/dr-steven-lee-orthodonitcs-castle-hill/dentists/1c7e609b-78e0-57b3-5b60-626811f6711a",
+      "email": null,
+      "email_source": null
+    },
+    "Hills Dental & Implant Centre": {
+      "website": "https://www.hillsdentalcentre.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ahmed Wahba",
+          "qualification": "Degree in oral and dental surgery (graduated 2007)",
+          "notes": "Qualification as described in bio text"
+        },
+        {
+          "name": "Dr Essraa Mahmoud",
+          "qualification": "",
+          "notes": "Name listed in site footer only"
+        },
+        {
+          "name": "Dr. Anthony McGirr",
+          "qualification": "",
+          "notes": "Name listed in site footer only"
+        }
+      ],
+      "practitioners_source": "https://www.hillsdentalcentre.com.au/",
+      "hours": "Mon–Fri 9AM–6PM · Sat Closed · Sun Closed",
+      "hours_source": "https://www.hillsdentalcentre.com.au/",
+      "billing": "Site states: 'We offer Afterpay Financing'; 'No Gap Payment for check-ups and cleans during your first visit, provided you’re covered by a health fund' (new patient offer); '$199 for check-ups and cleans if you’re not affiliated with any health fund'.",
+      "billing_source": "https://www.hillsdentalcentre.com.au/",
+      "email": "reception@hillsdentalcentre.com.au",
+      "email_source": "https://www.hillsdentalcentre.com.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Hills Dental Care": {
+      "website": "http://www.hillsdentalcare.com.au",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": "info@hillsdentalcare.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/castle-hill-2154-nsw/hills-dental-care/dentists/78caa96f-f465-738c-51d8-f38496b1a808",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Hills Dentistry": {
+      "website": "https://www.hillsdentistry.com/",
+      "practitioners": [
+        {
+          "name": "Dr Peter Palesy",
+          "qualification": "B.D.S. (Syd),M.D.Sc.(Syd.)",
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Sibel Erel",
+          "qualification": "B.D.S. (Lond.), L.D.S.R.C.S. (Eng.)",
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Trevor Lee",
+          "qualification": "B.D.Sc (Hons) (UQ)",
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Dr Lani Palesy",
+          "qualification": "B.D.S (JCU) B.Med.Sc (Syd.) B.L.A.S. (Syd.)",
+          "notes": "Associate Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.hillsdentistry.com/the-practice",
+      "hours": "Mon 8:00am–6:00pm · Tue 8:00am–6:00pm · Wed 8:00am–6:00pm · Thu 8:00am–6:00pm · Fri 8:00am–5:00pm · Sat 8:00am–12:00pm · Sun CLOSED",
+      "hours_source": "https://www.hillsdentistry.com/",
+      "billing": "Site states: 'Hicaps claim facilities for all available health funds'; 'Bulk Bill Child Dental Benefits Scheme Medicare Claims'; 'Department of Veterans’ Affairs Billing'; 'Senior Discounts'.",
+      "billing_source": "https://www.hillsdentistry.com/",
+      "email": "hillsdentistry@bigpond.com",
+      "email_source": "https://www.hillsdentistry.com/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Hills Family Dental Practice": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": "hfdp.frontdesk@gmail.com",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/castle-hill-2154-nsw/hills-family-dental-practice/dentists/dcb6d46d-4254-414d-f2eb-6fb23edfeb30"
+    },
+    "Hills Smile Care": {
+      "website": "https://hillssmilecare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr. Jay Kim",
+          "qualification": "Dentistry degree, University of Sydney",
+          "notes": "Principal Dentist; bio lists interests in orthodontics, implants, oral surgery, periodontics, prosthodontics"
+        }
+      ],
+      "practitioners_source": "https://hillssmilecare.com.au/",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Site states: 'Fast Hicaps Claim On the spot'; 'Installment payment plan available'; 'Flexible Payment Plans: ... we offer installment payment plans to fit your budget.'",
+      "billing_source": "https://hillssmilecare.com.au/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Indental Castle Hill": {
+      "website": "https://indentalcastlehill.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": "contact@indentalcastlehill.com.au",
+      "email_source": "https://indentalcastlehill.com.au/contact/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "JG Dental Surgery": {
+      "website": "https://www.jgdentalsurgery.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jayant Gokani",
+          "qualification": "B.D.S. (BOM.), A.D.E.C",
+          "notes": ""
+        },
+        {
+          "name": "Dr Katienka Hu",
+          "qualification": "B.App.Science, B.Dent Hons (SYD)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Mathini Waran",
+          "qualification": "B.D.S. (SYD), FRACDS, Grad. Dip. Clin. Dent (Oral Implants)",
+          "notes": "Also named 'Mathini Wigneswaran' in bio"
+        },
+        {
+          "name": "Dr King Wong",
+          "qualification": "B.D.Sc. (QLD)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Mark Teoh",
+          "qualification": "B.D.S. (ADL)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Dipesh Jagad",
+          "qualification": "B.D.S. (SYD)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Rainbow Chan",
+          "qualification": "B.D.S. (SYD)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Joan Liu",
+          "qualification": "",
+          "notes": "Qualification not shown"
+        },
+        {
+          "name": "Dr Jie Jiang",
+          "qualification": "BDSc Hons (Melb)",
+          "notes": ""
+        },
+        {
+          "name": "Jenine Bradburn",
+          "qualification": "",
+          "notes": "Listed as Dental Prosthetist"
+        },
+        {
+          "name": "Zi",
+          "qualification": "",
+          "notes": "Listed as Dental Hygienist (hygienist, not a dentist)"
+        }
+      ],
+      "practitioners_source": "https://www.jgdentalsurgery.com.au/team",
+      "hours": "Mon–Fri 9 am–9 pm · Sat 9 am–2 pm · Sun & Public Holidays closed",
+      "hours_source": "https://www.jgdentalsurgery.com.au/contact",
+      "billing": "Site states: 'We bulk bill for the Medicare Child Dental Benefits Scheme for children aged 2 – 17 years old.'",
+      "billing_source": "https://www.jgdentalsurgery.com.au/patient-info",
+      "email": "info@jgdental.com.au",
+      "email_source": "https://www.jgdentalsurgery.com.au/contact",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Oakhill Dental": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null
+    },
+    "One Dental": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null
+    },
+    "Showground Dental Care": {
+      "website": "https://showgrounddentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Pinky Singh",
+          "qualification": "BDS (Adelaide)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Archana Pradhan",
+          "qualification": "BDS(Hons), PhD, DClinDent (Special Needs Dentistry) (The University of Adelaide)",
+          "notes": "Visiting consultant; Fellow of Special Care Dentistry (USA)"
+        },
+        {
+          "name": "Dr Tejas Vather",
+          "qualification": "Bachelor of Dental Science (Charles Sturt University)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Priya",
+          "qualification": "",
+          "notes": "Surname not shown"
+        },
+        {
+          "name": "Dr Geetanjali (Gee) Mamutil",
+          "qualification": "Bachelor of Dental Surgery (University of Adelaide)",
+          "notes": ""
+        }
+      ],
+      "practitioners_source": "https://showgrounddentalcare.com.au/about-us/",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "The Village Dentist": {
+      "website": "https://www.thevillagedentist.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Nader Malik",
+          "qualification": "",
+          "notes": "Listed as 'Dentist, Male' on HealthEngine"
+        },
+        {
+          "name": "Dr Oliver Cvekus",
+          "qualification": "",
+          "notes": "Listed as 'Dentist, Male' on HealthEngine"
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/castle-hill/the-village-dentist/s81718",
+      "hours": "Mon 9:00am–3:00pm · Tue 8:00am–6:00pm · Wed 8:00am–6:00pm · Thu 8:00am–6:00pm · Fri 8:00am–2:00pm (Sat/Sun not listed)",
+      "hours_source": "https://healthengine.com.au/dentist/nsw/castle-hill/the-village-dentist/s81718",
+      "billing": "HealthEngine profile lists payment methods including HICAPS and supported government schemes: Child Dental Benefits Schedule; Department of Veterans Affairs Card Holders.",
+      "billing_source": "https://healthengine.com.au/dentist/nsw/castle-hill/the-village-dentist/s81718",
+      "email": "reception@thevillagedentist.com.au",
+      "email_source": "https://www.thevillagedentist.com.au/contact/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Timeless Smiles Castle Hill": {
+      "website": "https://www.timelesssmiles.com.au/castle-hill-dentist/",
+      "practitioners": [
+        {
+          "name": "Dr Nimesh Patel",
+          "qualification": "",
+          "notes": "Described as leading the team, 15+ years experience; qualification not shown"
+        }
+      ],
+      "practitioners_source": "https://www.timelesssmiles.com.au/castle-hill-dentist/",
+      "hours": "Open Monday to Friday and alternate Saturdays 9am to 2pm (weekday hours not otherwise specified; evening appointments on selected weekdays)",
+      "hours_source": "https://www.timelesssmiles.com.au/castle-hill-dentist/",
+      "billing": "Site states: 'works with HICAPS, Medibank, CBHS and most major health funds'; 'offer AfterPay, Humm, Zip Pay and in-house payment plans'; 'CDBS eligible: We treat children under the Medicare Child Dental Benefit Schedule'; 'Bulk-billed CDBS treatments were eligible'.",
+      "billing_source": "https://www.timelesssmiles.com.au/castle-hill-dentist/",
+      "email": "castlehill.timelesssmiles@gmail.com",
+      "email_source": "https://www.timelesssmiles.com.au/castle-hill-dentist/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

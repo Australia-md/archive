@@ -1,0 +1,93 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Cardiff Dental": {
+      "website": "https://cardiffdentistry.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Sumanth Reddy Bagapalli (Sam Reddy)",
+          "qualification": null,
+          "notes": "Presented as comprehensive cosmetic, implant and family dentist on the clinic homepage"
+        }
+      ],
+      "practitioners_source": "https://cardiffdentistry.com.au/",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 9:00am-5:00pm · Fri 9:00am-5:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://cardiffdentistry.com.au/ (site footer, Opening Hours: Monday - Friday 9:00AM - 5:00PM, Saturday & Sunday CLOSED)",
+      "billing": "FAQ: eligible children may receive bulk-billed treatment under the Child Dental Benefits Schedule. Site footer/menu shows 'Preferred Providers' and 'Payment Plans' sections (specific funds not read on pages opened).",
+      "billing_source": "https://cardiffdentistry.com.au/dental-faq/",
+      "email": "info@cardiffdentistry.com.au",
+      "email_source": "https://cardiffdentistry.com.au/ (footer Contact Info, printed text)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress (Divi theme)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "MS Dental Cardiff": {
+      "website": "https://www.msdental.com.au/cardiff/",
+      "practitioners": [
+        {
+          "name": "Dr Monika Shah",
+          "qualification": "Bachelor of Dental Surgery (2006)",
+          "notes": "Principal Dentist and Founder, leads clinical team"
+        },
+        {
+          "name": "Dr Michael Ell",
+          "qualification": "BDS, University of Sydney (1981)",
+          "notes": "Cardiff dentist"
+        },
+        {
+          "name": "Dr Arti Patel",
+          "qualification": null,
+          "notes": "Named on Cardiff page"
+        },
+        {
+          "name": "Dr Nikhil Kapoor",
+          "qualification": null,
+          "notes": "Named on Cardiff page"
+        }
+      ],
+      "practitioners_source": "https://www.msdental.com.au/cardiff/",
+      "hours": "Mon 9:00am-5:30pm · Tue 9:00am-5:30pm · Wed 9:00am-5:30pm · Thu 9:00am-5:30pm · Fri 9:00am-5:30pm · Sat 9:00am-4:00pm · Sun not listed",
+      "hours_source": "https://www.msdental.com.au/cardiff/ (Cardiff clinic: Mon-Fri 9:00 AM - 5:30 PM, Saturday 9:00 AM - 4:00 PM)",
+      "billing": "'We take every private health fund, we bulk bill eligible kids, and we're a preferred provider for HCF, Westfund, CBHS and SMILE'; 'CDBS bulk billed children'; '$295 new-patient check-up'; 'All private health funds welcome'.",
+      "billing_source": "https://www.msdental.com.au/cardiff/",
+      "email": "cardiff@msdental.com.au",
+      "email_source": "https://www.msdental.com.au/cardiff/ (header, Cardiff clinic address)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Word of Mouth Denture Clinic": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "Listed domain wordofmouthdentures.com.au failed DNS (DNS_PROBE_FINISHED_NXDOMAIN) on 2026-11-20; no alternative source opened."
+    }
+  }
+}

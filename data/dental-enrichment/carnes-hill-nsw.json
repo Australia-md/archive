@@ -1,0 +1,32 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Optim Dental": {
+      "website": "https://www.optimdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Raed Said",
+          "qualification": "MBBS; Master's Degree in Orthodontics (as stated)",
+          "notes": "Sr. Dentist and practice lead; site content is Fairfield-focused, Carnes Hill roster not stated"
+        }
+      ],
+      "practitioners_source": "https://www.optimdental.com.au/",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": "info@optimdental.com.au",
+      "email_source": "https://www.optimdental.com.au/ and https://www.optimdental.com.au/contact-us/ (shared address; site content is Fairfield-focused)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Contact page footer lists a Carnes Hill location (Shop 19 Market Place, Kurrajing Rd, Carnes Hill 2171, phone (02) 9753 2467). Published hours (Mon-Fri 9:00am-7:00pm, Sat 9:00am-3:00pm, Sun Closed) are on the Fairfield-focused homepage/contact content and are not explicitly attributed to Carnes Hill, so hours left null (Fairfield: 376 Horsley Drive, phone (02) 9726 6262). Email and practitioner are shared/group-level. No billing claims found on pages opened. WordPress 6.3.2 per meta generator. robots.txt: User-agent * with empty Disallow (no block). llms.txt 404 HTML. Source md also references a different HealthEngine listing Carnes Hill Dental Centre (Horningsea Park); not opened."
+    }
+  }
+}

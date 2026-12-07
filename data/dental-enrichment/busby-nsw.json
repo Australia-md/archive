@@ -1,0 +1,37 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Supreme Dental Busby": {
+      "website": "https://supreme-dental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Anjali Chaudhari",
+          "qualification": "Bachelor of Dental Surgery (BDS), University of Bombay",
+          "notes": "Principal Dentist & Founder; site says 'Australian Dental Council Certified'. Named on shared Busby and Coogee About page (clinic assignment not specified)"
+        },
+        {
+          "name": "Dr Neha Mehta",
+          "qualification": "Bachelor of Dental Surgery (BDS)",
+          "notes": "General Dentist; named on shared Busby and Coogee About page (clinic assignment not specified)"
+        }
+      ],
+      "practitioners_source": "https://supreme-dental.com.au/about",
+      "hours": "Mon 10:00am-6:00pm \u00b7 Tue 10:00am-6:00pm \u00b7 Wed 10:00am-6:00pm \u00b7 Thu 10:00am-6:00pm \u00b7 Fri 10:00am-6:00pm \u00b7 Sat 10:00am-2:00pm \u00b7 Sun Closed",
+      "hours_source": "https://supreme-dental.com.au/contact",
+      "billing": "About page: 'HICAPS on-site claiming'; 'All major health funds accepted'; 'Child Dental Benefits Schedule'; 'Medicare bulk billing for eligible children'; 'OHFFSS vouchers accepted for eligible patients'; written quote with costs discussed before treatment.",
+      "billing_source": "https://supreme-dental.com.au/about",
+      "email": "supremebusby@gmail.com",
+      "email_source": "https://supreme-dental.com.au/contact",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site appears built with Next.js (framework, not a CMS); no meta generator, no /wp-content/, /wp-json/ 404. robots.txt: User-Agent * Allow / with Disallow /staff/ and /api/ (path-only). Practitioner list is shared with sister Coogee clinic."
+    }
+  }
+}

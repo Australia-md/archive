@@ -1,0 +1,1095 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "About Smiles Chatswood": {
+      "website": "https://aboutsmiles.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr David Argent",
+          "qualification": "Dentist",
+          "notes": ""
+        },
+        {
+          "name": "Dr David Young",
+          "qualification": "Dentist",
+          "notes": ""
+        },
+        {
+          "name": "Dr Eugene Foo",
+          "qualification": "Dentist",
+          "notes": ""
+        },
+        {
+          "name": "Dr Paul Gaisford",
+          "qualification": "Dentist",
+          "notes": "Also Zetland"
+        },
+        {
+          "name": "William Bui",
+          "qualification": "Oral Health Therapist",
+          "notes": "Also Crows Nest"
+        },
+        {
+          "name": "Nicole Brierley",
+          "qualification": "Oral Health Therapist",
+          "notes": ""
+        },
+        {
+          "name": "Dr Mark Mingjie Lu",
+          "qualification": "Dentist",
+          "notes": "Also Crows Nest"
+        },
+        {
+          "name": "Dr Caroline Chung",
+          "qualification": "Specialist Paediatric Dentist",
+          "notes": ""
+        },
+        {
+          "name": "Dr Gregory Nguyen",
+          "qualification": "Dentist",
+          "notes": "Also Circular Quay"
+        }
+      ],
+      "practitioners_source": "https://aboutsmiles.com.au/location/chatswood/",
+      "hours": "Mon 8:00am–5:00pm · Tue 8:00am–5:00pm · Wed 8:00am–5:00pm · Thu 8:00am–6:00pm · Fri 8:00am–4:00pm · Sat 8:00am–4:00pm · Sun Closed (public holiday hours may differ)",
+      "hours_source": "https://aboutsmiles.com.au/location/chatswood/",
+      "billing": null,
+      "billing_source": null,
+      "email": "chatswood@aboutsmiles.com.au",
+      "email_source": "https://aboutsmiles.com.au/location/chatswood/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Advance Dental Care": {
+      "website": "https://advancedentalcare.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      }
+    },
+    "Bupa Dental – Chatswood": {
+      "website": "https://www.bupadental.com.au/find-a-dentist/nsw-chatswood-nsw-au/bupa-dental-chatswood",
+      "practitioners": [
+        {
+          "name": "Dr Kasey",
+          "qualification": "Bachelor of Dental Science (Charles Sturt University)",
+          "notes": "Surname not printed in text"
+        },
+        {
+          "name": "Dr Richa Singh",
+          "qualification": null,
+          "notes": ""
+        },
+        {
+          "name": "Dr Dhivya Vikneson",
+          "qualification": null,
+          "notes": ""
+        },
+        {
+          "name": "Dr Ellis Vakirtzis",
+          "qualification": null,
+          "notes": ""
+        },
+        {
+          "name": "Dr Elly Kim",
+          "qualification": null,
+          "notes": ""
+        },
+        {
+          "name": "Dr Bhansali",
+          "qualification": null,
+          "notes": "Given name not printed in text"
+        },
+        {
+          "name": "Dr Liew",
+          "qualification": null,
+          "notes": "Text also refers to 'Dr Yi Xing'; full name unclear"
+        },
+        {
+          "name": "Dr Joo Yoo",
+          "qualification": null,
+          "notes": "Text refers to 'Joo Yoo' and 'Dr. Yoo'"
+        },
+        {
+          "name": "Luximi Sivabalan",
+          "qualification": "Oral Health Therapist",
+          "notes": ""
+        },
+        {
+          "name": "Samantha Peach",
+          "qualification": "Oral Health Therapist",
+          "notes": ""
+        },
+        {
+          "name": "Clare Cheng",
+          "qualification": null,
+          "notes": "Role not captured"
+        }
+      ],
+      "practitioners_source": "https://www.bupadental.com.au/find-a-dentist/nsw-chatswood-nsw-au/bupa-dental-chatswood",
+      "hours": "Mon 7:30am–5:00pm · Tue 7:30am–5:00pm · Wed 7:30am–4:00pm · Thu 8:00am–5:00pm · Fri 7:30am–5:00pm · Sat 8:00am–2:00pm (page notes Saturdays are by appointment only) · Sun Closed",
+      "hours_source": "https://www.bupadental.com.au/find-a-dentist/nsw-chatswood-nsw-au/bupa-dental-chatswood",
+      "billing": "Members First Ultimate practice (Bupa); 'Preferred health fund providers: Bupa Australia Pty Ltd'; 'Payment options may be available with participating clinicians at this practice. We recommend confirming with our team before booking.'",
+      "billing_source": "https://www.bupadental.com.au/find-a-dentist/nsw-chatswood-nsw-au/bupa-dental-chatswood",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Boutique Dental Care": {
+      "website": "https://www.boutiquedentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ruta Bhalerao",
+          "qualification": "General dentist",
+          "notes": "15+ years private practice per site"
+        },
+        {
+          "name": "Dr Meng Quah-Shepherd",
+          "qualification": "Dentist",
+          "notes": "Graduated London 1984 per site"
+        }
+      ],
+      "practitioners_source": "https://www.boutiquedentalcare.com.au/",
+      "hours": "Mon 8:30am–6:00pm · Tue 8:00am–7:30pm · Wed 9:00am–7:00pm · Thu 8:00am–7:30pm · Fri 9:00am–5:00pm · Sat 9:00am–5:00pm · Sun Closed",
+      "hours_source": "https://www.boutiquedentalcare.com.au/",
+      "billing": "'We Accept All Major Health Funds.' Flexible payment plans via Denticare, Fund My Dental, Humm and AfterPay.",
+      "billing_source": "https://www.boutiquedentalcare.com.au/",
+      "email": "info@boutiquedentalcare.com.au",
+      "email_source": "https://www.boutiquedentalcare.com.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Chatswood Dental Associates": {
+      "website": "https://www.chatswooddentalassociates.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Poe Lim",
+          "qualification": null,
+          "notes": "Listed '(Dentist)'"
+        },
+        {
+          "name": "Dr Gautam Sridhar",
+          "qualification": null,
+          "notes": "Listed '(Dentist)'"
+        }
+      ],
+      "practitioners_source": "https://www.chatswooddentalassociates.com.au/dentists/",
+      "hours": "Mon 7:30am–5:00pm · Tue 7:30am–5:00pm · Wed 7:30am–5:00pm · Thu 7:30am–5:00pm · Fri 7:30am–4:00pm · Sat/Sun not listed",
+      "hours_source": "https://www.chatswooddentalassociates.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Chatswood Dental Care": {
+      "website": "https://www.chatswooddentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Tim Hart",
+          "qualification": "BDS, Cert. Implant (UCLA)",
+          "notes": "Led by"
+        },
+        {
+          "name": "Dr Fei Qiu",
+          "qualification": "Doctor of Dental Medicine (Syd), BSc Mol. Bio. & Genetics (Hons)",
+          "notes": "Owner and Principal Dentist"
+        },
+        {
+          "name": "Dr Kylie Lam",
+          "qualification": "Doctor of Dental Medicine (Griffith University)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Rachael Chung",
+          "qualification": "BDS (USyd)",
+          "notes": ""
+        }
+      ],
+      "practitioners_source": "https://www.chatswooddentalcare.com.au/our-team/",
+      "hours": "Mon–Fri 8am–5pm · Thu 8am–7pm (late appointments subject to availability) · Sat 9am–3pm by appointment · Sun not listed",
+      "hours_source": "https://www.chatswooddentalcare.com.au/contact/",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@chatswooddentalcare.com.au",
+      "email_source": "https://www.chatswooddentalcare.com.au/contact/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Chatswood Dental Centre": {
+      "website": "https://chatswooddentalcentresydney.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      }
+    },
+    "Chatswood Family Dental Care": {
+      "website": "https://dentistchatswood.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Richard D. Mumford",
+          "qualification": "BDS (Sydney)",
+          "notes": "Owner and principal dentist; 'Dental Surgeon'"
+        }
+      ],
+      "practitioners_source": "https://dentistchatswood.com.au/aboutus/",
+      "hours": "Open Monday to Friday (no daily times published on site); 'available 24 hours a day for emergency treatment to regular patients'. Saturday/Sunday not stated.",
+      "hours_source": "https://dentistchatswood.com.au/our-location/",
+      "billing": "Accepts cash, cheque, EFTPOS, MasterCard, Visa and American Express (no surcharge). 'HICAPS to claim directly from all the major health funds'. 'We Bulk Bill all eligible patients under the Medicare Child Benefits Scheme and Veterans Affairs.'",
+      "billing_source": "https://dentistchatswood.com.au/payment/",
+      "email": "info@dentistchatswood.com.au",
+      "email_source": "https://dentistchatswood.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Chatswood Smiles (One Family Dental)": {
+      "website": "https://onefamilydental.com.au/locations/chatswood-smiles/",
+      "practitioners": [
+        {
+          "name": "Dr Linh Pham",
+          "qualification": "Bachelor of Dental Science (Charles Sturt University), Advanced Diploma in Dental Technology, Advanced Diploma in Dental Prosthetics",
+          "notes": "Listed as 'Dentist & Dental Prosthetist' under Chatswood Smiles on group team page"
+        },
+        {
+          "name": "Dr Kasey Qiu",
+          "qualification": "Bachelor of Dental Science (Hons) The University of Queensland",
+          "notes": "Listed as 'Dentist'; appears in the Chatswood Smiles section of the group team page and also elsewhere on the page, so clinic assignment is not certain"
+        }
+      ],
+      "practitioners_source": "https://onefamilydental.com.au/our-teams",
+      "hours": "Mon–Sat 9am–5pm (Sunday not stated)",
+      "hours_source": "https://onefamilydental.com.au/locations/chatswood-smiles/",
+      "billing": "'We cooperate with all health insurance companies'; on-the-spot HICAPS claims; Veterans Affairs HICAPS; accepts cash and all credit cards except American Express; location page: 'Child Dental Benefits Schedule (CDBS) support for eligible kids – often with little or no out-of-pocket cost'.",
+      "billing_source": "https://onefamilydental.com.au/payment-options",
+      "email": "chatswoodsmiles@gmail.com",
+      "email_source": "https://onefamilydental.com.au/locations/chatswood-smiles/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Chatswood Implant & Dental Centre": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9am–7pm · Tue 9am–7pm · Wed 9am–7pm · Thu 9am–7pm · Fri 9am–7pm (shown as 'Today' on 2026-11-20) · Sat 9am–4pm · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/chatswood-implant-dental-centre/endodontics/576f56ee-98b9-9128-480d-02ee48508000",
+      "billing": "Healthdirect: 'Fees apply'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/chatswood-implant-dental-centre/endodontics/576f56ee-98b9-9128-480d-02ee48508000",
+      "email": null,
+      "email_source": null,
+      "web_check": null
+    },
+    "Clear Dental Chatswood": {
+      "website": "https://www.cleardental.com.au/chatswood-dentist.html",
+      "practitioners": [
+        {
+          "name": "Dr Louisa Li",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood"
+        },
+        {
+          "name": "Dr Fiona Lo",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood & Berowra Heights"
+        },
+        {
+          "name": "Dr Alvin Kwan",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood"
+        },
+        {
+          "name": "Dr Philip Mak",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood & Berowra Heights"
+        },
+        {
+          "name": "Dr Melissa Qiu",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood"
+        },
+        {
+          "name": "Dr Olivia Gao",
+          "qualification": null,
+          "notes": "Location label on team page: Berowra Heights & Chatswood"
+        },
+        {
+          "name": "Dr Sara Chu",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood"
+        },
+        {
+          "name": "Dr Sherry Guo",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood"
+        },
+        {
+          "name": "Tiffany Yue",
+          "qualification": null,
+          "notes": "Listed as Therapist; Location label on team page: Chatswood, Wentworth Point, Castle Hill & Berowra Heights"
+        },
+        {
+          "name": "Dr Ruby Xie",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood"
+        },
+        {
+          "name": "Dr Charles Ma",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood"
+        },
+        {
+          "name": "Dr Rainbow Yang",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood & Parramatta"
+        },
+        {
+          "name": "Dr Amy Zhang",
+          "qualification": null,
+          "notes": "Location label on team page: Chatswood"
+        }
+      ],
+      "practitioners_source": "https://www.cleardental.com.au/about/team.html",
+      "hours": "Mon–Sun 9am–6pm; closed public holidays",
+      "hours_source": "https://www.cleardental.com.au/chatswood-dentist.html",
+      "billing": "'PREFERRED PROVIDER'; 'Claim on the spot with any health fund card'; 'Payment plans for larger treatments'",
+      "billing_source": "https://www.cleardental.com.au/chatswood-dentist.html",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Dental Boutique Chatswood": {
+      "website": "https://dentalboutique.com.au/chatswood/",
+      "practitioners": [
+        {
+          "name": "Dr Cigdem Kipel",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Director & Principal Dentist of DB NSW"
+        },
+        {
+          "name": "Dr Ben Hargreave",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Director & Principal Dentist of DB NSW"
+        },
+        {
+          "name": "Dr Jackie Ngo",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Dental Boutique Dentist"
+        },
+        {
+          "name": "Dr Colin Sar",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Dental Boutique Dentist"
+        },
+        {
+          "name": "Dr Jono Michael",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Dental Boutique Dentist"
+        },
+        {
+          "name": "Dr John Breeze",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Dental Boutique Dentist"
+        },
+        {
+          "name": "Dr Garo Mazmanian",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Dental Boutique Dentist"
+        },
+        {
+          "name": "Dr Christopher Nou",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Dental Boutique Dentist"
+        },
+        {
+          "name": "Dr Daren Vujovic",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Dental Boutique Dentist"
+        },
+        {
+          "name": "Dr Bianca Milosavljevic",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Dental Boutique Dentist"
+        },
+        {
+          "name": "Dr Brandon Wong",
+          "qualification": "Registered Dentist, General Registration (as stated by clinic)",
+          "notes": "Dental Boutique Dentist"
+        }
+      ],
+      "practitioners_source": "https://dentalboutique.com.au/chatswood/",
+      "hours": "Mon–Fri 8:00am–5:30pm · Sat Closed · Sun Closed",
+      "hours_source": "https://dentalboutique.com.au/chatswood/",
+      "billing": "'Multiple payment options'; 'Up To 60 Months Interest Free Payment Plans Available'; price list download offered (not opened)",
+      "billing_source": "https://dentalboutique.com.au/chatswood/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Evergreen Dental Clinic": {
+      "website": "https://evergreendental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ryan Chou",
+          "qualification": "Bachelor of Biomedical Science; dentistry degree University of Queensland; Fellowship in Implant Dentistry (University of Miami); Graduate Diploma of Dental Implantology (Charles Sturt University)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Steven You",
+          "qualification": "Bachelor of Dentistry, University of Sydney",
+          "notes": ""
+        },
+        {
+          "name": "Dr Helen Wang",
+          "qualification": "Bachelor of Dental Science, University of Queensland",
+          "notes": ""
+        },
+        {
+          "name": "Dr Vicky Lin",
+          "qualification": "Bachelor of Dentistry, University of Sydney",
+          "notes": "Text also mentions Gosford"
+        },
+        {
+          "name": "Dr James Chiu",
+          "qualification": "Bachelor of Dental Science (Hons), University of Queensland",
+          "notes": ""
+        }
+      ],
+      "practitioners_source": "https://evergreendental.com.au/about-us/",
+      "hours": "Mon–Sat 9:30am–5:30pm (Sunday not stated)",
+      "hours_source": "https://evergreendental.com.au/contact-us/",
+      "billing": "'flexible payment plan options' and 'Gap Free Check-ups for new patients with private health insurance' (homepage)",
+      "billing_source": "https://evergreendental.com.au/",
+      "email": "info@evergreendental.com.au",
+      "email_source": "https://evergreendental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "amazonbot",
+          "applebot-extended",
+          "bytespider",
+          "ccbot",
+          "claudebot",
+          "google-extended",
+          "gptbot",
+          "anthropic-ai",
+          "claude-web"
+        ],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Experteeth Dental Group Chatswood": {
+      "website": "https://www.experteeth.com.au/locations-chatswood/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon–Sat 9:30am–5:30pm, Sun Closed (contact block). Conflicting table on same page: Mon–Sat 9:00am–5:00pm, Sun CLOSED.",
+      "hours_source": "https://www.experteeth.com.au/locations-chatswood/",
+      "billing": null,
+      "billing_source": null,
+      "email": "chatswood@experteeth.com.au",
+      "email_source": "https://www.experteeth.com.au/locations-chatswood/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "JACO Dental": {
+      "website": "https://www.jacodental.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false,
+        "note": "Domain shows a GoDaddy parked 'lander' page on 2026-11-20, no clinic site. /llms.txt returned a robots-style text file, not an llms.txt."
+      }
+    },
+    "Paediatric Dental Practice (Kids Chompers)": {
+      "website": "https://www.kidschompers.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Kareen Mekertichian",
+          "qualification": null,
+          "notes": "Named on contact page ('Get in touch with Dr Kareen'); qualification not printed"
+        }
+      ],
+      "practitioners_source": "https://www.kidschompers.com.au/contact-us/",
+      "hours": "Mon 7:30am–4:30pm · Tue 7:30am–5pm · Wed 7:30am–12:30pm · Thu 7:30am–12:30pm · Fri 7:30am–4pm (shown as 'Today') · Sat/Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/paediatric-dental-practice/dentists/310ffc60-3097-9f4d-4f53-86e02f397e05",
+      "billing": "Healthdirect: 'Fees apply'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/paediatric-dental-practice/dentists/310ffc60-3097-9f4d-4f53-86e02f397e05",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Dr Albert Ho Dental Surgery – Chatswood": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9am–5pm · Tue 9am–5pm · Wed 9am–3:30pm · Thu 9am–5pm · Fri 9am–5pm (shown as 'Today') · Sat 9am–1pm · Sun not listed; 'By appointment only'",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/dr-albert-ho-dental-surgery-chatswood/dentists/77289f8b-62b8-20ab-664c-ed080aefe11b",
+      "billing": "Healthdirect: 'Fees apply'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/dr-albert-ho-dental-surgery-chatswood/dentists/77289f8b-62b8-20ab-664c-ed080aefe11b",
+      "email": null,
+      "email_source": null,
+      "web_check": null
+    },
+    "HCF Dental Centre Chatswood": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8am–7pm · Tue 8am–7pm · Wed 8am–7pm · Thu 8am–7pm · Fri 8am–7pm (shown as 'Today') · Sat/Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/hcf-dental-centre-chatswood/dentists/5cc4c342-9aec-0c36-4cb4-03e75ced8536",
+      "billing": "Healthdirect: 'Mixed billing' – 'Bulk billing available with conditions, fees may apply.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/hcf-dental-centre-chatswood/dentists/5cc4c342-9aec-0c36-4cb4-03e75ced8536",
+      "email": null,
+      "email_source": null,
+      "web_check": null
+    },
+    "nib Dental Care Centre – Chatswood": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Chunyan Cui",
+          "qualification": "Dentist",
+          "notes": "Listed on Healthdirect as 'Miss Chunyan Cui, Dentist, Female'"
+        },
+        {
+          "name": "Dr Thomas Radge",
+          "qualification": "Dentist",
+          "notes": "Listed on Healthdirect as 'Dentist, Male'"
+        }
+      ],
+      "practitioners_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/nib-dental-care-centre-chatswood/dentists/59b8b92e-e591-b919-9845-446b9a43f525",
+      "hours": "Mon 8am–6pm · Tue 8am–6pm · Wed 8am–6:30pm · Thu 8am–7pm · Fri 8am–6pm (shown as 'Today') · Sat 8:30am–5:30pm · Sun 9:30am–4:30pm",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/nib-dental-care-centre-chatswood/dentists/59b8b92e-e591-b919-9845-446b9a43f525",
+      "billing": "Healthdirect: 'Fees apply'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/nib-dental-care-centre-chatswood/dentists/59b8b92e-e591-b919-9845-446b9a43f525",
+      "email": null,
+      "email_source": null,
+      "web_check": null
+    },
+    "No Gaps Dental – Chatswood": {
+      "website": "https://www.nogapsdental.com/location/dentist-chatswood/",
+      "practitioners": [
+        {
+          "name": "Dr Marcia Okada",
+          "qualification": null,
+          "notes": "Listed on Chatswood location page"
+        },
+        {
+          "name": "Dr Tina (Thuy) Nguyen",
+          "qualification": null,
+          "notes": "Listed on Chatswood location page"
+        },
+        {
+          "name": "Dr Alisha Jason",
+          "qualification": null,
+          "notes": "Listed on Chatswood location page"
+        },
+        {
+          "name": "Dr William Machida",
+          "qualification": null,
+          "notes": "Listed on Chatswood location page"
+        },
+        {
+          "name": "Dr Pavithra Shetty",
+          "qualification": null,
+          "notes": "Listed on Chatswood location page"
+        },
+        {
+          "name": "Dr Nina Zhang",
+          "qualification": null,
+          "notes": "Listed on Chatswood location page"
+        },
+        {
+          "name": "Dr Shagun Gandhi Prajapati",
+          "qualification": null,
+          "notes": "Listed on Chatswood location page"
+        }
+      ],
+      "practitioners_source": "https://www.nogapsdental.com/location/dentist-chatswood/",
+      "hours": "Mon–Fri 8am–6pm · Sat 8am–6pm (as stated: 'Monday to Friday 8am – 6pm, Saturday 8am – 6pm'); Sunday not stated on page (md notes closed Sunday)",
+      "hours_source": "https://www.nogapsdental.com/location/dentist-chatswood/",
+      "billing": "'No Gaps Guarantee'; 'ALL Australian Private Health Funds'; FAQ: 'If you have health fund your most general treatment like consultation, cleaning, x-rays, filling are all no gaps and there is no out of pocket charge.'; 'Payment Plans' listed; children: 'if they come under CDBS Medicare scheme, their general dental treatment cost nothing and bulk billed.'",
+      "billing_source": "https://www.nogapsdental.com/location/dentist-chatswood/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Primary Dental Chatswood": {
+      "website": "https://www.primarydental.com.au/dental-centre/chatswood/",
+      "practitioners": [
+        {
+          "name": "Dr Ian Shee",
+          "qualification": null,
+          "notes": "Listed under 'Meet the Dentists at Chatswood'"
+        },
+        {
+          "name": "Dr Neville Segall",
+          "qualification": null,
+          "notes": "Listed under 'Meet the Dentists at Chatswood'"
+        },
+        {
+          "name": "Dr Rogerio Miranda",
+          "qualification": null,
+          "notes": "Listed under 'Meet the Dentists at Chatswood'"
+        },
+        {
+          "name": "Dr Suman Deshpande",
+          "qualification": null,
+          "notes": "Listed under 'Meet the Dentists at Chatswood'"
+        }
+      ],
+      "practitioners_source": "https://www.primarydental.com.au/dental-centre/chatswood/",
+      "hours": "Mon 8:30am–5:00pm · Tue 8:30am–5:00pm · Wed 8:00am–6:00pm · Thu 8:30am–5:00pm · Fri 8:00am–6:00pm · Sat 8:00am–6:00pm · Sun Closed · Public holidays Closed",
+      "hours_source": "https://www.primarydental.com.au/dental-centre/chatswood/",
+      "billing": "'Payment plans available with afterpay'; page has a 'Health funds' section (fund names not captured); new patient check & clean offer $249*",
+      "billing_source": "https://www.primarydental.com.au/dental-centre/chatswood/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Sydney Oral & Facial Surgery": {
+      "website": "https://www.sydneyoralfacialsurgery.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Lydia Lim",
+          "qualification": null,
+          "notes": "Listed on 'Our Doctors' page"
+        },
+        {
+          "name": "Dr Margaret Kim",
+          "qualification": null,
+          "notes": "Listed on 'Our Doctors' page"
+        },
+        {
+          "name": "Dr Pearl Sirichai",
+          "qualification": null,
+          "notes": "Listed on 'Our Doctors' page"
+        },
+        {
+          "name": "Dr Suma Sukumar",
+          "qualification": null,
+          "notes": "Listed on 'Our Doctors' page"
+        }
+      ],
+      "practitioners_source": "https://www.sydneyoralfacialsurgery.com.au/about-us/our-doctors/",
+      "hours": "Mon–Thu 8:30am–5:00pm · Fri 8:30am–4:00pm · Sat/Sun not stated",
+      "hours_source": "https://www.sydneyoralfacialsurgery.com.au/contact/",
+      "billing": "Fees page: fee estimate given at initial consultation; medical procedures (e.g. jaw surgery, bone grafting, cyst removal) 'attract a Medicare rebate and are also claimable through private health insurance'; 'Dental procedures are not claimable under Medicare'; wisdom tooth extraction or implant placement 'can instead be claimed through \"Dental Extras\" cover'; separate anaesthetist fee estimate.",
+      "billing_source": "https://www.sydneyoralfacialsurgery.com.au/info/fees/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Sydney Smiles Dental": {
+      "website": "https://sydneysmilesdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Marcel Lee",
+          "qualification": null,
+          "notes": "Listed on Our Team page"
+        },
+        {
+          "name": "Dr Isabelle Ahn",
+          "qualification": null,
+          "notes": "Listed on Our Team page"
+        },
+        {
+          "name": "Dr Andrew Ryu",
+          "qualification": null,
+          "notes": "Listed on Our Team page"
+        }
+      ],
+      "practitioners_source": "https://sydneysmilesdental.com.au/about-us/our-team/",
+      "hours": "Mon 8:00am–5:00pm · Tue 8:00am–5:00pm · Wed 8:00am–1:00pm · Thu 8:00am–7:00pm · Fri 8:00am–5:00pm · Sat 9:00am–4:00pm · Sun Closed",
+      "hours_source": "https://sydneysmilesdental.com.au/contact-us/",
+      "billing": "Payment options page: Child Dental Benefits Scheme information; Smile.com.au group savings (via Dr Marcel Lee); Zip Pay buy-now-pay-later; 'Hicaps Private Insurance Available'",
+      "billing_source": "https://sydneysmilesdental.com.au/payment-options/",
+      "email": "reception@ssdental.com.au",
+      "email_source": "https://sydneysmilesdental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Sunrise Dental Chatswood": {
+      "website": "https://www.sunrisedentalchatswood.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr William",
+          "qualification": null,
+          "notes": "Principal Dentist; surname not printed"
+        },
+        {
+          "name": "Dr Sandra",
+          "qualification": null,
+          "notes": "Associate Dentist; surname not printed"
+        },
+        {
+          "name": "Dr Vivian",
+          "qualification": null,
+          "notes": "Associate Dentist; surname not printed"
+        },
+        {
+          "name": "Dr Hugo",
+          "qualification": null,
+          "notes": "Oral Health Therapist; surname not printed"
+        }
+      ],
+      "practitioners_source": "https://www.sunrisedentalchatswood.com.au/",
+      "hours": "Mon–Fri 9:00am–5:30pm · Sat 9:00am–5:00pm · Sun emergency by appointment only",
+      "hours_source": "https://www.sunrisedentalchatswood.com.au/",
+      "billing": "'We accept all Australian private health funds'; HICAPS on-the-spot claiming; 'We Accept All Dental Health Funds and Child Dental Benefits Schedule (CDBS)'; New Patient Welcome package 'gap free with Healthfunds' (promo valid 1-30 Sept); 5% price beat guarantee",
+      "billing_source": "https://www.sunrisedentalchatswood.com.au/",
+      "email": "info@sunrisedentalchatswood.com.au",
+      "email_source": "https://www.sunrisedentalchatswood.com.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "So Dental Surgery Chatswood": {
+      "website": "https://www.sodental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Samson Yuen-To So",
+          "qualification": "BDS (Bristol) IADFE (New York)",
+          "notes": "Listed under 'SO Dental Dentists' (group has two Chatswood clinics: Lemon Grove Centre and Chatswood Place; per-clinic assignment not stated)"
+        },
+        {
+          "name": "Dr Yo Han Choi",
+          "qualification": "BDent (Hons.) (USyd) MBiomedE (Hons.) (UNSW)",
+          "notes": "Listed under 'SO Dental Dentists' (group has two Chatswood clinics: Lemon Grove Centre and Chatswood Place; per-clinic assignment not stated)"
+        },
+        {
+          "name": "Dr Andrew Chu",
+          "qualification": "B Dent (Hons.) (Uni.Syd) B Commerce (UNSW)",
+          "notes": "Listed under 'SO Dental Dentists' (group has two Chatswood clinics: Lemon Grove Centre and Chatswood Place; per-clinic assignment not stated)"
+        },
+        {
+          "name": "Dr William Huang",
+          "qualification": "BDSc (Melb), Grad Dip Clin Dent (Oral Implants) (Syd) MRACDS",
+          "notes": "Listed under 'SO Dental Dentists' (group has two Chatswood clinics: Lemon Grove Centre and Chatswood Place; per-clinic assignment not stated)"
+        },
+        {
+          "name": "Dr Jamie Lam",
+          "qualification": "BPharm, DMD (Uni.Syd), GradDipClinDent (Clear Aligner)",
+          "notes": "Listed under 'SO Dental Dentists' (group has two Chatswood clinics: Lemon Grove Centre and Chatswood Place; per-clinic assignment not stated)"
+        },
+        {
+          "name": "Dr Neo Kwan",
+          "qualification": "BDSc. Hons (Uni. Melb)",
+          "notes": "Listed under 'SO Dental Dentists' (group has two Chatswood clinics: Lemon Grove Centre and Chatswood Place; per-clinic assignment not stated)"
+        },
+        {
+          "name": "Dr Zilvia Cheng",
+          "qualification": "BSc. MND. DMD. (Uni. Sydney)",
+          "notes": "Listed under 'SO Dental Dentists' (group has two Chatswood clinics: Lemon Grove Centre and Chatswood Place; per-clinic assignment not stated)"
+        },
+        {
+          "name": "Dr Aaron Lo",
+          "qualification": "BDS (James Cook Uni)",
+          "notes": "Listed under 'SO Dental Dentists' (group has two Chatswood clinics: Lemon Grove Centre and Chatswood Place; per-clinic assignment not stated)"
+        },
+        {
+          "name": "Dr Jenny Hong",
+          "qualification": "DMD (Uni.Syd), GradDipClinDent (Clear Aligner)",
+          "notes": "Listed under 'SO Dental Dentists' (group has two Chatswood clinics: Lemon Grove Centre and Chatswood Place; per-clinic assignment not stated)"
+        },
+        {
+          "name": "Dr Grace Zhang",
+          "qualification": "DMD (Uni. Syd) BSc (Uni. Syd)",
+          "notes": "Listed under 'SO Dental Dentists' (group has two Chatswood clinics: Lemon Grove Centre and Chatswood Place; per-clinic assignment not stated)"
+        },
+        {
+          "name": "Eva Kuo",
+          "qualification": "BOH (Uni. Newcastle)",
+          "notes": "Oral Health Therapist ('OHT')"
+        }
+      ],
+      "practitioners_source": "https://www.sodental.com.au/about",
+      "hours": "Lemon Grove clinic per Healthdirect: Mon 8:30am–6pm · Tue 8:30am–6pm · Wed 8:30am–6pm · Thu 8:30am–7pm · Fri 8:30am–6pm (shown as 'Today') · Sat 8:30am–5pm · Sun 8:30am–5pm",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/so-dental-surgery-chatswood/general-dental-practice-service/9b937355-8364-d8c8-b3a3-7a5bcd3b3c78",
+      "billing": "Healthdirect: 'Fees apply'; practice site: 'transparent fees' (no payment methods listed on pages opened)",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/so-dental-surgery-chatswood/general-dental-practice-service/9b937355-8364-d8c8-b3a3-7a5bcd3b3c78",
+      "email": "info@sodental.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/chatswood-2067-nsw/so-dental-surgery-chatswood/general-dental-practice-service/9b937355-8364-d8c8-b3a3-7a5bcd3b3c78",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "TranscenDental Chatswood": {
+      "website": "https://transcendentalchatswood.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Josephine Ahn",
+          "qualification": "BDS (Otago), FRACDS (GDP), PGradDip (Orthodontics) (CoL)",
+          "notes": ""
+        },
+        {
+          "name": "Dr Linbei",
+          "qualification": "BDS (Hons) Otago, MRACDS (PDS)",
+          "notes": "Surname not printed in text captured"
+        }
+      ],
+      "practitioners_source": "https://transcendentalchatswood.com.au/meet-the-team/",
+      "hours": "Mon 9:00am–7:00pm · Tue 9:00am–5:00pm · Wed 9:00am–7:00pm · Thu 9:00am–7:00pm · Fri 9:00am–5:00pm · Sat 9:30am–4:30pm · Sun By Appointment",
+      "hours_source": "https://transcendentalchatswood.com.au/faqs/",
+      "billing": "'accepts all major health funds'; HICAPS on-the-spot claims ('you only pay the gap (if any)'); FAQ lists Afterpay, superannuation and gap-free questions (answers not expanded)",
+      "billing_source": "https://transcendentalchatswood.com.au/faqs/",
+      "email": "tdc.chatswood@gmail.com",
+      "email_source": "https://transcendentalchatswood.com.au/faqs/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "White Dental Clinic Chatswood": {
+      "website": "https://whitedentalclinic.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Brandon Kim",
+          "qualification": "B.D.S. - University of Sydney",
+          "notes": "Principal dentist per site; team page is shared with the group's Gordon clinic, per-clinic assignment not stated"
+        },
+        {
+          "name": "Dr Angel Halim",
+          "qualification": "B.Sc, B.Dent - University of Sydney",
+          "notes": "Team page shared with Gordon clinic"
+        },
+        {
+          "name": "Dr Erica Kim",
+          "qualification": "B.D.S. - University of Adelaide",
+          "notes": "Team page shared with Gordon clinic"
+        }
+      ],
+      "practitioners_source": "https://whitedentalclinic.com.au/meet-the-team/",
+      "hours": "Mon–Fri 9:30am–5:00pm · Sat 9:30am–4:00pm · Sun not stated (Chatswood clinic block)",
+      "hours_source": "https://whitedentalclinic.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "K Family Dental": {
+      "website": "https://kfamilydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Klein Chen",
+          "qualification": "BHSc DDS PGdip(UK) Digital Orthodontics; doctoral degree in Dental Surgery - University of Melbourne",
+          "notes": "Languages: English, Mandarin, Japanese. Interests per site: cosmetic, restorative and implant dentistry. Certified Invisalign provider; member of the Australian Prosthodontic Society, Australian Society of Endodontology, International Team for Implantology and Progressive Orthodontic Seminars (per site)"
+        },
+        {
+          "name": "Dr Kate Lee",
+          "qualification": "Doctor of Dentistry (with distinction) - University of Sydney",
+          "notes": "Languages: English, Korean. Interests per site: endodontic and restorative dentistry; further training in oral surgery and clear aligner orthodontics"
+        },
+        {
+          "name": "Dr Veronica Lee",
+          "qualification": "Dental degree - University of Melbourne (degree title not stated on site)",
+          "notes": "Languages: English, Korean. Member of the Australian Dental Association; certified nitrous sedation practitioner (per site). Treats children and anxious patients"
+        },
+        {
+          "name": "Dr Jason Chuang",
+          "qualification": "BSc - University of Alberta (dental degree not stated on site)",
+          "notes": "Languages: English, Mandarin. Interest per site: orthodontics"
+        },
+        {
+          "name": "Dr Jimmy Chan",
+          "qualification": "Clinical training - University of Adelaide (graduated 2013); specialist training completed 2020",
+          "notes": "Languages: English, Mandarin, Cantonese, Malay. Described on the clinic website as an Australian-trained Endodontist (root canal treatment)"
+        }
+      ],
+      "practitioners_source": "https://kfamilydental.com.au/about-us/",
+      "hours": "Mon 10AM–6PM · Tue 10AM–6PM · Wed Closed · Thu 10AM–5PM · Fri 10AM–6PM · Sat 9AM–6PM · Sun Closed",
+      "hours_source": "https://kfamilydental.com.au/",
+      "billing": null,
+      "billing_source": null,
+      "email": "enquiries@kfamilydental.com.au",
+      "email_source": "https://kfamilydental.com.au/about-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

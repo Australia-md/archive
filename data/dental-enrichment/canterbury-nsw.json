@@ -1,0 +1,123 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Ausbridge Dental": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 9:00am-5:00pm · Fri 9:00am-5:00pm · Sat 9:00am-5:00pm · Sun not listed",
+      "hours_source": "https://healthengine.com.au/dentist/nsw/canterbury/ausbridge-dental/s66726",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": null,
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false,
+        "notes": "HealthEngine lists www.abdentists.com.au but it does not resolve (DNS NXDOMAIN)"
+      },
+      "notes": "Website null because listed domain is dead; no other official site found."
+    },
+    "Canterbury Dental Smiles": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official website found; HealthEngine profile (353 Canterbury Road) lists no hours, practitioners or email. canterburydental.com.au is a different clinic (Canterbury Dental Centre, Campsie) and was not used."
+    },
+    "Canterbury Denture Clinic": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "Only directory listings found (Yellow Pages shows phone and address, no hours, website, email or names)."
+    },
+    "MHM Medical & Dental Centre": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Mahmoud Bacher",
+          "qualification": null,
+          "notes": "Named on Dentist.com.au profile"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/mhm-medical-_-dental/A16013838",
+      "hours": "Mon 10:00am-4:00pm · Tue not listed · Wed not listed · Thu not listed · Fri 10:00am-4:00pm · Sat 10:00am-4:00pm · Sun not listed",
+      "hours_source": "https://www.dentist.com.au/dentist-detail/mhm-medical-_-dental/A16013838",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "Hours conflict: Dentist.com.au says Mon, Fri, Sat 10am-4pm; existing md (HealthEngine) says Mon-Tue 10-6, Thu 1-6, Fri 10-6. Dentist.com.au phone (02) 9427-8567. Both directories show a website/email button but no URL was resolved; no clinic site found."
+    },
+    "Miracle Dental Care": {
+      "website": "https://www.miracledentalfamily.com/",
+      "practitioners": [
+        {
+          "name": "Dr Lisa Kim",
+          "qualification": "BDentSc, GradDipDent (Griffith University)",
+          "notes": "Principal Dentist; ADA member (as stated)"
+        },
+        {
+          "name": "Dr Sylvia Park",
+          "qualification": "BDS (Hons)",
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.miracledentalfamily.com/meet-the-team",
+      "hours": "Mon 9:00am-5:30pm · Tue 9:30am-5:00pm · Wed 9:30am-5:00pm · Thu 9:00am-5:30pm · Fri 9:30am-5:00pm · Sat 9:00am-3:00pm (by appointment or online booking only) · Sun Closed (also closed public holidays)",
+      "hours_source": "https://www.miracledentalfamily.com/contact-us",
+      "billing": "Homepage: Child Dental Benefit Schedule (CDBS) available for eligible children aged 0-17 (call to check eligibility). No other billing claims located.",
+      "billing_source": "https://www.miracledentalfamily.com/",
+      "email": "info@miracledentalfamily.com",
+      "email_source": "https://www.miracledentalfamily.com/contact-us",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "robots.txt only disallows PetalBot (not in AI list); llms.txt 200 text/plain"
+      }
+    },
+    "Pearl Dental Clinic": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Hany Kammoun",
+          "qualification": "General Dentist",
+          "notes": "Speaks Arabic and French (as stated on Dentist.com.au)"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/pearl-dental-clinic/A14012515",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-4:30pm · Fri not listed · Sat 8:00am-2:00pm · Sun not listed",
+      "hours_source": "https://www.dentist.com.au/dentist-detail/pearl-dental-clinic/A14012515",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "HealthEngine profile lists no hours. No official website found; Dentist.com.au shows an email button but no address printed."
+    }
+  }
+}

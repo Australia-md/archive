@@ -1,0 +1,99 @@
+{
+ "researched_at": "2026-11-20",
+ "clinics": {
+  "The Dental Centre": {
+   "website": "https://thedentalcentre.com.au/",
+   "practitioners": [
+    {
+     "name": "Dr Jayneen Orwa",
+     "qualification": null,
+     "notes": "Associate Dentist"
+    },
+    {
+     "name": "Hannah Pryor",
+     "qualification": null,
+     "notes": "Oral Health Therapist"
+    },
+    {
+     "name": "Corinne Wilkins",
+     "qualification": null,
+     "notes": "Dental Hygienist"
+    }
+   ],
+   "practitioners_source": "https://thedentalcentre.com.au/about/team/",
+   "hours": "Mon 8:30am-1:00pm and 2:00pm-5:00pm · Tue 8:30am-1:00pm and 2:00pm-5:00pm · Wed 8:30am-1:00pm and 2:00pm-5:00pm · Thu 8:30am-1:00pm and 2:00pm-5:00pm · Fri Closed · Sat Closed · Sun Closed",
+   "hours_source": "https://thedentalcentre.com.au/",
+   "billing": "'We accept most health funds to assist in delivering treatments for your oral needs'; 'We offer a variety of different payment methods - please contact us here if you'd like to discuss your options.' Healthdirect: fees apply.",
+   "billing_source": "https://thedentalcentre.com.au/",
+   "email": "admin@thedentalcentre.com.au",
+   "email_source": "https://thedentalcentre.com.au/ (mailto link)",
+   "notes": "Clinic homepage lists phone 08 8087 4404 whereas source md has (08) 8087 3576. Healthdirect listing hours were not opened this run (md says Healthdirect differs from clinic site). Team page lists only one named dentist (associate).",
+   "web_check": {
+    "checked_at": "2026-11-20",
+    "domain": "thedentalcentre.com.au",
+    "cms": "WordPress",
+    "robots_txt": "found",
+    "blocked_agents": [],
+    "llms_txt": false,
+    "bot_challenge": false,
+    "reachable": true
+   }
+  },
+  "Barrier Dental Clinic": {
+   "website": null,
+   "practitioners": [],
+   "practitioners_source": null,
+   "hours": "Mon 9am-5pm · Tue 9am-5pm · Wed 9am-5pm · Thu 9am-5pm · Fri not listed · Sat not listed · Sun not listed",
+   "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/broken-hill-2880-nsw/barrier-dental-clinic/dentists/dc4f42ff-9df9-0f3b-592c-51bceeb89f74",
+   "billing": "Healthdirect: 'Fees apply for this service.' Appointment needed.",
+   "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/broken-hill-2880-nsw/barrier-dental-clinic/dentists/dc4f42ff-9df9-0f3b-592c-51bceeb89f74",
+   "email": null,
+   "email_source": null,
+   "notes": "WARNING: Healthdirect links the website as barrierdental.com.au, but on 2026-11-20 that domain serves an unrelated online-casino/pokies spam page (apparent hijack or lapsed domain), so website is set to null and no web_check was run. The email address is printed on Healthdirect but is on that same domain, so treat it as unreliable/possibly dead; consider not displaying it. Source md hours say Mon-Fri 9-5, Sat-Sun Closed; Healthdirect (via View other days) lists only Mon-Thu. Email withheld: its domain currently serves unrelated spam content.",
+   "web_check": {
+    "checked_at": "2026-11-20",
+    "reachable": false,
+    "cms": "Not identified",
+    "robots_txt": "not checked",
+    "blocked_agents": [],
+    "llms_txt": false,
+    "bot_challenge": false
+   }
+  },
+  "Maari Ma Health Aboriginal Corporation — Adult and Child Dental Service": {
+   "website": "https://www.maarima.com.au/",
+   "practitioners": [],
+   "practitioners_source": null,
+   "hours": "Mon 9am-5pm · Tue 9am-5pm · Wed 9am-5pm · Thu 9am-5pm · Fri not listed · Sat not listed · Sun not listed",
+   "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/broken-hill-2880-nsw/maari-ma-health-aboriginal-corporation/dentists/0dabeb7c-93a6-4c51-9437-2d0de42fdfcc",
+   "billing": "Healthdirect: 'Bulk billing - No fee for eligible services with a Medicare card presented.' Appointment needed. Adult and Child dental.",
+   "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/broken-hill-2880-nsw/maari-ma-health-aboriginal-corporation/dentists/0dabeb7c-93a6-4c51-9437-2d0de42fdfcc",
+   "email": "info@maarima.com.au",
+   "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/broken-hill-2880-nsw/maari-ma-health-aboriginal-corporation/dentists/0dabeb7c-93a6-4c51-9437-2d0de42fdfcc (also printed on https://www.maarima.com.au/services)",
+   "notes": "Email and website are the organisation's general ones (Healthdirect lists them for this dental service; no dental-specific page found on maarima.com.au services page). Healthdirect lists address 439-443 Argent St; source md matches. Hours lists Mon-Thu only; md says Fri 9-5 and Sat-Sun Closed (not supported by Healthdirect expanded list).",
+   "web_check": {
+    "checked_at": "2026-11-20",
+    "domain": "www.maarima.com.au",
+    "cms": "Squarespace",
+    "robots_txt": "found",
+    "blocked_agents": [],
+    "llms_txt": false,
+    "bot_challenge": false,
+    "reachable": true
+   }
+  },
+  "Go Dental": {
+   "website": null,
+   "practitioners": [],
+   "practitioners_source": null,
+   "hours": "Mon 8:45am-5:15pm · Tue 7:30am-5:15pm · Wed 8:45am-7:15pm · Thu 8:45am-5:15pm · Fri not listed · Sat not listed · Sun not listed",
+   "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/broken-hill-2880-nsw/go-dental/dentists/3320cacf-52ea-2e7d-ee7c-f2a42baccb2f",
+   "billing": "Healthdirect: 'Fees apply for this service.' No appointment needed.",
+   "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/broken-hill-2880-nsw/go-dental/dentists/3320cacf-52ea-2e7d-ee7c-f2a42baccb2f",
+   "email": null,
+   "email_source": null,
+   "notes": "Healthdirect profile has no website or email. Healthdirect lists Mon-Thu only; md says Thu-Fri 8:45-5:15 and Sat-Sun Closed.",
+   "web_check": null
+  }
+ }
+}

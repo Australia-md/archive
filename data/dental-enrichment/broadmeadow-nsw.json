@@ -1,0 +1,139 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "KidsSmile Paediatric Dental": {
+      "website": "https://www.kidssmile.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Helen Cornwell",
+          "qualification": "Bachelor of Dental Surgery (Adelaide); specialist training University of Melbourne; Fellow of the Royal Australasian College of Dental Surgeons",
+          "notes": "Paediatric Specialist"
+        },
+        {
+          "name": "Dr William Tang",
+          "qualification": null,
+          "notes": "Paediatric Specialist"
+        },
+        {
+          "name": "Dr Nivethanan Kamalendran",
+          "qualification": null,
+          "notes": "Paediatric Specialist"
+        },
+        {
+          "name": "Jennifer Mankelow",
+          "qualification": null,
+          "notes": "Hygienist"
+        },
+        {
+          "name": "Stoker",
+          "qualification": null,
+          "notes": "Dental Hygienist (surname only as shown)"
+        },
+        {
+          "name": "Netluch",
+          "qualification": null,
+          "notes": "Dental Hygienist (surname only as shown)"
+        }
+      ],
+      "practitioners_source": "https://www.kidssmile.com.au/about-us",
+      "hours": "Mon 9:00AM-5:00PM · Tue 9:00AM-5:00PM · Wed 9:00AM-5:00PM · Thu 9:00AM-5:00PM · Fri 9:00AM-5:00PM · Sat Closed · Sun Closed",
+      "hours_source": "https://www.kidssmile.com.au/location/broadmeadow/3891",
+      "billing": "Booking deposit of $150 for new patient and treatment appointments ($100 for active maintenance appointments); accepts Child Dental Benefit Scheme (CDBS); site says it accepts various payment and insurance options.",
+      "billing_source": "https://www.kidssmile.com.au/financial-info",
+      "email": null,
+      "email_source": null,
+      "notes": "The team page covers both the Maitland and Broadmeadow locations; it does not state which practitioners work at Broadmeadow. No enquiry email printed (contact form only).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "CCBot",
+          "Bytespider"
+        ],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "ABC Orthodontics - Broadmeadow": {
+      "website": "https://abcorthodontics.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ed Kosy",
+          "qualification": "BDSc (Sydney Uni), DClinDent (Ortho) (Adelaide Uni), M.RACDS, M.Orth RCS (Edin/HK)",
+          "notes": "Specialist Orthodontist (as titled on clinic site)"
+        },
+        {
+          "name": "Dr Johnathan Grove",
+          "qualification": "BDSc (WA), DClinDent (Orth, SYD), MRACDS (Orth)",
+          "notes": "Specialist Orthodontist (as titled on clinic site)"
+        }
+      ],
+      "practitioners_source": "https://abcorthodontics.com.au/our-orthodontists/",
+      "hours": "Mon 8.30am-5.00pm · Tue 8.30am-5.00pm · Wed 8.30am-5.00pm · Thu 8.30am-5.00pm · Fri 8.30am-5.00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://abcorthodontics.com.au/contact/",
+      "billing": "Flexible payment plans via DentiCare (interest-free, weekly/fortnightly/monthly debits); accepts Visa, MasterCard, American Express, direct deposit.",
+      "billing_source": "https://abcorthodontics.com.au/finance/",
+      "email": null,
+      "email_source": null,
+      "notes": "Contact page shows an Email line but the address is Cloudflare-obfuscated (reads [email protected]), so it was not readable; left null. Hours on the page are listed for Mon-Fri only (our list had 8:30-6:00). Orthodontic specialist practice; shares an organisation with a Warners Bay clinic.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "The Smile Factory": {
+      "website": "https://www.thesmilefactory.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Hitesh Gupta",
+          "qualification": null,
+          "notes": "Dentist (Meet the Dentists page)"
+        },
+        {
+          "name": "Dr Mandy Pabla",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Ben Van Veenendaal",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Cameron White",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Jessica Powell",
+          "qualification": null,
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.thesmilefactory.com.au/meet-the-dentists/",
+      "hours": "Mon 8:30 am-6:00 pm · Tue 8:30 am-7:00 pm · Wed 8:30 am-6:00 pm · Thu 8:30 am-6:00 pm · Fri 8:30 am-4:00 pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.thesmilefactory.com.au/contact-us/",
+      "billing": "Offers flexible payment plans including the Humm National Dental Plan (no-interest-ever, borrow up to $12,000).",
+      "billing_source": "https://www.thesmilefactory.com.au/payment-plans/",
+      "email": null,
+      "email_source": null,
+      "notes": "The contact page header showed phone (02) 4036 3508 while other pages showed (02) 4037 0903 (matches our list); possibly a call-tracking number. No enquiry email printed (email form only).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Albury Family Dental": {
+      "website": "https://www.alburyfamilydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Jackie Edmunds",
+          "qualification": "Bachelor of Oral Health Therapy and Hygiene (Wagga Wagga, 2011); Post Graduate Certificate, Melbourne University (2016)",
+          "notes": "Owner & Oral Health Therapist"
+        },
+        {
+          "name": "Dr Jonathan Harrison",
+          "qualification": "BMedSci DMD Sydney",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Nick Magelakis",
+          "qualification": "BDS Sydney",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Sophie McGregor",
+          "qualification": null,
+          "notes": "Dental Hygienist"
+        },
+        {
+          "name": "Jessica Hunt",
+          "qualification": "Graduated CSU Wagga Wagga 2012",
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Emma Edwards",
+          "qualification": "Graduated CSU Wagga Wagga 2022",
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Ellie Richardson",
+          "qualification": "Bachelor of Oral Health, Charles Sturt University (2024)",
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Dr Dharini Ravindra",
+          "qualification": "Doctor of Clinical Dentistry (Paediatric Dentistry), University of Melbourne",
+          "notes": "Paediatric Specialist; visits Albury once per month (as stated on team page)"
+        }
+      ],
+      "practitioners_source": "https://www.alburyfamilydental.com.au/albury-family-dental-team",
+      "hours": "Mon 8:30am-5pm · Tue 9am-5pm · Wed 8am-5pm · Thu 8am-5pm · Fri 8:30am-5pm · Sat By appointment · Sun Closed",
+      "hours_source": "https://www.alburyfamilydental.com.au/",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@alburyfamilydental.com.au",
+      "email_source": "https://www.alburyfamilydental.com.au/albury-family-dental-team (printed in text for referrals; also home page footer)",
+      "notes": "Billing not stated in page text; site has an FAQ heading 'Am I covered under the Medicare children's benefits?' (answer collapsed, not read) and a home-page 'CLICK HERE to find out more and check your eligibility' link. robots.txt disallows only paths (/config, /search etc.) for AI crawler user-agents - no site-wide block.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Award Orthodontics": {
+      "website": "https://awardorthodontics.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Allan Ward",
+          "qualification": "B.D.S.(Syd), M.D.Sc(Syd) MRACDS(Orth)",
+          "notes": "Orthodontist; practice established in Albury 1992"
+        }
+      ],
+      "practitioners_source": "https://awardorthodontics.com.au/index.php/about-us",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "Site does not print opening hours (directs to Facebook page for operating hours) nor email/billing. Existing directory text lists Mon-Fri 9am-5pm but source not found on the clinic site. Support staff Claire, Bern (oral health therapists) and Von (dental hygienist) listed by first name only.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Joomla",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "City Gardens Dental": {
+      "website": "https://cgdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Alistair McIntosh",
+          "qualification": null,
+          "notes": "Principal"
+        },
+        {
+          "name": "Dr Shaun Day",
+          "qualification": null,
+          "notes": "Principal"
+        },
+        {
+          "name": "Dr Chad Phillips",
+          "qualification": null,
+          "notes": "Principal"
+        },
+        {
+          "name": "Keri Calvert",
+          "qualification": null,
+          "notes": "Dental Hygienist"
+        },
+        {
+          "name": "Veronica Modra",
+          "qualification": null,
+          "notes": "Dental Hygienist"
+        },
+        {
+          "name": "Brittney Miller",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://cgdental.com.au/pages/our-team",
+      "hours": "Mon 8:30am-5pm · Tue 8:30am-5pm · Wed 8:30am-5pm · Thu 8:30am-5pm · Fri 8:30am-4:30pm · Sat Closed · Sun Closed",
+      "hours_source": "https://cgdental.com.au/",
+      "billing": null,
+      "billing_source": null,
+      "email": "reception@cgdental.com.au",
+      "email_source": "https://cgdental.com.au/ (printed in Get In Touch section and mailto link)",
+      "notes": "Existing directory text says Mon-Fri 8:30am-5pm; website says Fri to 4:30pm. Site runs on Shopify (/pages/ URLs, cdn.shopify) though legacy image URLs still contain /wp-content/; /wp-json/ returned 404. llms.txt is a real 200 text/markdown file (Shopify-generated 'Agent Instructions' file).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Shopify",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Evolve Orthodontics — Albury": {
+      "website": "https://www.alburywodongaorthodontics.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Seerone Anandarajah",
+          "qualification": "BDS, BSC HONS (ADEL), DCLINDENT (ORTH)",
+          "notes": "Specialist Orthodontist (as stated on clinic site)"
+        },
+        {
+          "name": "Rebecca",
+          "qualification": "Bachelor of Oral Health (CSU Wagga)",
+          "notes": "Oral Health Therapist (first name only)"
+        },
+        {
+          "name": "Nikki",
+          "qualification": "Bachelor of Oral Health",
+          "notes": "Oral Health Therapist (first name only)"
+        },
+        {
+          "name": "Devika",
+          "qualification": null,
+          "notes": "Oral Health Therapist (first name only)"
+        }
+      ],
+      "practitioners_source": "https://www.alburywodongaorthodontics.com.au/about-us/meet-our-clinicians",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 9:00am-5:00pm · Fri 9:00am-5:00pm · Sat Not stated · Sun Not stated",
+      "hours_source": "https://www.alburywodongaorthodontics.com.au/find-us/invisalign-clinic-albury",
+      "billing": "Finance page: 'We offer 0% interest flexible payment plans'; interest-free payment plans through Denticare Payment Solutions over a 24 month period, 'payments as low as $67 per week'; free initial consultation.",
+      "billing_source": "https://www.alburywodongaorthodontics.com.au/finance",
+      "email": null,
+      "email_source": null,
+      "notes": "No enquiry email printed on pages read (uses booking form/phone). Multi-location group site (Albury, Wangaratta, Yarrawonga). Site banner: '$500 Off Total Treatment' (terms apply).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Concrete CMS",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "IM Dental": {
+      "website": "https://imdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Iain Mentiplay",
+          "qualification": "BDSc University of Melbourne 2001",
+          "notes": null
+        },
+        {
+          "name": "Dr Kevin Lam",
+          "qualification": "BDS Latrobe University",
+          "notes": null
+        },
+        {
+          "name": "Mr Stephen Sloan",
+          "qualification": "BOH Charles Sturt University",
+          "notes": "Oral health therapy (as shown: Bachelor in Oral Health Therapy)"
+        },
+        {
+          "name": "Dr Christine Ma",
+          "qualification": "BDS",
+          "notes": null
+        }
+      ],
+      "practitioners_source": "https://imdental.com.au/our-team/",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:30am-5:00pm · Thu 8:30am-5:30pm · Fri 8:30am-4:30pm · Sat Not stated · Sun Not stated",
+      "hours_source": "https://imdental.com.au/contact/",
+      "billing": null,
+      "billing_source": null,
+      "email": "imdental@imdental.com.au",
+      "email_source": "https://imdental.com.au/contact/",
+      "notes": "No billing/fund/payment claims found on contact, team or home pages. Weekend hours not published.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Kreativ Dental Albury": {
+      "website": "https://kreativdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Vinayak Chowdhry",
+          "qualification": "BDS (University of Manipal, India, 1994)",
+          "notes": "Principal Dentist; took over practice from Dr Paul Bell in 2010"
+        },
+        {
+          "name": "Tara Sapkota",
+          "qualification": null,
+          "notes": "Oral Health Therapist (OHT)"
+        }
+      ],
+      "practitioners_source": "https://kreativdental.com.au/our-team/",
+      "hours": "Mon 8:00am-5:30pm · Tue 8:00am-5:30pm · Wed 8:00am-5:30pm · Thu 8:00am-5:30pm · Fri 8:00am-5:30pm · Sat 9:00am-1:00pm (by appointment only) · Sun Closed",
+      "hours_source": "https://kreativdental.com.au/our-team/ (Contact Info block)",
+      "billing": "Preferred provider for Bupa, Medibank Private, Smile, HCF and CBHS (as stated). Payment plans offered via MediPay (Payment Plans page). Emergency weekend phone 0487 271 571 listed.",
+      "billing_source": "https://kreativdental.com.au/payment-plans/",
+      "email": "reception@kreativdental.com.au",
+      "email_source": "https://kreativdental.com.au/ (mailto link) and /our-team/ contact block",
+      "notes": "Site also has an FAQ 'What health funds does Kreativ Dental Albury accept?' (answer collapsed, not read).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "MP Dental Albury": {
+      "website": "https://mpdentalalbury.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Pooja Rai",
+          "qualification": "BDS, FRACDS(GDP), MPH",
+          "notes": "Principal Dentist; oral surgery, smile redesigning, implant dentistry, clinical tutoring"
+        },
+        {
+          "name": "Dr Alexander Qui",
+          "qualification": "BDSc (Hons.)",
+          "notes": "Dentist; oral surgery, smile redesigning, cosmetic dentistry"
+        },
+        {
+          "name": "Merryn Buckmaster",
+          "qualification": "Oral Health Therapy with extended scope",
+          "notes": "Oral health therapist"
+        }
+      ],
+      "practitioners_source": "https://mpdentalalbury.com.au/our-team/",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:30am-5:00pm · Thu 8:30am-5:00pm (plus 5:00pm-7:00pm by appointment only) · Fri 8:30am-5:00pm · Sat 9:30am-1:00pm (by appointment only) · Sun Not stated",
+      "hours_source": "https://mpdentalalbury.com.au/contact/",
+      "billing": "Home page: 'We accept Eftpos, Visa, Mastercard, cash, direct deposits, cheques, Zip Pay and Afterpay. We can also claim your rebate on the spot via HICAPS.' Site menu includes a 'Medicare CDBS' page (not opened).",
+      "billing_source": "https://mpdentalalbury.com.au/",
+      "email": "albury@mpdental.net",
+      "email_source": "https://mpdentalalbury.com.au/contact/",
+      "notes": "Team page shows registration identifiers beside names; deliberately not recorded (no AHPRA claims). Group also runs Benalla Dental (Vic). llms.txt is a real 200 text/plain markdown-style file listing site pages.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Smollett Street Dental": {
+      "website": "https://smollettstreetdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Eric Mokgweetsi",
+          "qualification": "BDS(Hons), NUI, IRL (National University of Ireland, Cork, 2009)",
+          "notes": "Dentist; owner of Smollett Street Dental"
+        },
+        {
+          "name": "Dr Michael Wilkinson",
+          "qualification": "BDS, Sydney (Sydney University, 1992)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Uno Makocha",
+          "qualification": "BDS(Hons), NUI, IRL (National University of Ireland, Cork, 2009)",
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://smollettstreetdental.com.au/meet-our-team-1",
+      "hours": null,
+      "hours_source": "https://smollettstreetdental.com.au/",
+      "billing": "Home page: Child Dental Benefits Schedule (CDBS) information shown (covers children 2-17, eligibility assessed by Medicare/means testing, team can check eligibility); 'We now accept Zip as a payment option'. Menu includes a Medicare CDBS page.",
+      "billing_source": "https://smollettstreetdental.com.au/",
+      "email": "reception@smollettstreetdental.com.au",
+      "email_source": "https://smollettstreetdental.com.au/ (footer and mailto link)",
+      "notes": "Hours: site shows only a dynamic 'Open today 09:00 am - 05:00 pm' widget (no weekly table); existing directory text cites another listing as Mon-Fri 8:30am-5:30pm (not verified on a page opened this run). Weekly hours therefore left null. Parking: street parking only. llms.txt is a real 200 text/plain markdown file (GoDaddy Website Builder auto-generated).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "GoDaddy Website Builder",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "The Tooth Affair": {
+      "website": "https://www.thetoothaffair.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ruchi Chandra",
+          "qualification": null,
+          "notes": "Owner of The Tooth Affair; serving the community for 10 years (as stated); practice previously known as John Appleyard Dental"
+        }
+      ],
+      "practitioners_source": "https://www.thetoothaffair.com.au/about-us/",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:30am-5:00pm · Thu 8:30am-5:00pm · Fri 8:30am-5:00pm · Sat 9:00am-1:00pm · Sun Not stated",
+      "hours_source": "https://www.thetoothaffair.com.au/contact-us/",
+      "billing": "Payment Options page: participates in the CDBS for eligible children 2-17 ('We do bulk bill these visits to Medicare for you (up to the plan limit)'); DVA health card holders can access care; partners with health funds that participate in HICAPS ('claim your rebate on the spot').",
+      "billing_source": "https://www.thetoothaffair.com.au/payment-options/",
+      "email": "smile@thetoothaffair.com.au",
+      "email_source": "https://www.thetoothaffair.com.au/contact-us/",
+      "notes": "Page footnote on payment page begins '* Any surgical or invasive proc...' (truncated, not read in full). Only one named practitioner on About page; other dentists not named.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Peach Dental": {
+      "website": "https://peachdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Renuka Rana",
+          "qualification": "BDS · ADC (Melb)",
+          "notes": "Dentist; interest in orthodontics and smile improvement"
+        },
+        {
+          "name": "Dr Jayant Pratap Singh",
+          "qualification": "BDS · MHA · MBA (Melb) · ICOI (USA) · Dip Implant (Spain/Sydney)",
+          "notes": "Dentist; interest in implants, orthodontics, advanced dentistry"
+        },
+        {
+          "name": "Dr Robert Peach",
+          "qualification": "DDS (United States)",
+          "notes": "Took over the practice in 2001; team page says he looks forward to the practice continuing under Dr Jayant and Dr Renuka"
+        }
+      ],
+      "practitioners_source": "https://peachdental.com.au/team/",
+      "hours": "Mon 8:30am-5:30pm · Tue 8:30am-5:30pm · Wed 8:30am-5:30pm · Thu 8:30am-5:30pm · Fri 8:30am-3:00pm · Sat By appointment · Sun Not stated",
+      "hours_source": "https://peachdental.com.au/",
+      "billing": null,
+      "billing_source": null,
+      "email": "Peachdentalalbury@yahoo.com.au",
+      "email_source": "https://peachdental.com.au/ (mailto link)",
+      "notes": "Hours conflict: Yellow Pages listing (https://www.yellowpages.com.au/albury-nsw/bpp/peach-dental-580264422) shows Mon-Thu 8:30am-5:30pm, Fri 8:30am-3:00pm, Sat-Sun Closed; official site says Saturday 'By Appointment'. Official site discovered via the Yellow Pages 'Other Link' field (peachdental.com.au). No billing/payment claims found on home or team pages (contact page not opened).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Albury Community Dental": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8am-4pm · Tue 8am-4pm · Wed 8am-4pm · Thu 8am-4pm · Fri 8am-4pm (profile viewed on a Friday shows 'Today 8am-4pm') · Sat Not listed (profile shows 'Opens Mon, 23 Nov 8am') · Sun Not listed · Public holidays Closed",
+      "hours_source": "https://healthdirect.gov.au/australian-health-services/healthcare-service/albury-2640-nsw/southern-health-albury-community-health-centre-dental/dentists/cf7086ae-e940-e259-68a0-4fd381585bb2",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "Healthdirect profile (service name 'Albury Community Dental', 596 Smollett Street) lists phone 1800 679 336 (existing directory text has (02) 6058 1800 - phone not changed here). No email or named practitioners on the profile. Healthdirect lists a 'Website' link labelled 'Albury Community Dental' but the destination URL was not verified so website left null. The Albury Wodonga Health dental page (https://www.awh.org.au/services-departments/community-health-allied-health-dental-rehabilitation/dental-services) describes the AWH Dental Service at 155 High Street, Wodonga (Victoria; tel 02 6051 7925; Mon-Fri 8.30am-5pm) with Vic public-dental fees ($31 emergency, $31 per visit up to $124, etc.) - it is a different site and NSW fees were not confirmed, so those fees were NOT applied as billing. It also lists a private on-call weekend emergency number 0487 271 571. Public clinic: web_check not applicable (government page).",
+      "web_check": null
+    }
+  }
+}

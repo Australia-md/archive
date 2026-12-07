@@ -1,0 +1,387 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bupa Dental — Macquarie Centre": {
+      "website": "https://www.bupadental.com.au/find-a-dentist/nsw-macquarie_park-2113-au/bupa-dental-macquarie-centre",
+      "practitioners": [
+        {
+          "name": "Dr Urjita (Ursula) Patil",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Christina Kim",
+          "qualification": null,
+          "notes": "Associate dentist"
+        },
+        {
+          "name": "Dr Gordon Neoh",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Saad Monir",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Hichem Yee",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Maria Botros",
+          "qualification": null,
+          "notes": "Associate dentist"
+        },
+        {
+          "name": "Dr Eun Jae Katie Lee",
+          "qualification": null,
+          "notes": "Associate dentist"
+        },
+        {
+          "name": "Dr Monika Vats",
+          "qualification": null,
+          "notes": "Associate dentist"
+        },
+        {
+          "name": "Dr Maria Garcia Aguilera",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Christopher Lee",
+          "qualification": null,
+          "notes": "General dentist"
+        }
+      ],
+      "practitioners_source": "https://www.bupadental.com.au/find-a-dentist/nsw-macquarie_park-2113-au/bupa-dental-macquarie-centre ('Meet our staff')",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 8:30am-8:00pm · Fri 8:30am-6:00pm · Sat 8:30am-4:00pm · Sun Closed",
+      "hours_source": "https://www.bupadental.com.au/find-a-dentist/nsw-macquarie_park-2113-au/bupa-dental-macquarie-centre",
+      "billing": "Members First Ultimate practice (Bupa); 'Preferred health fund providers: Bupa Australia Pty Ltd'; 'We welcome new patients from all major health funds'; 'Payment options may be available with participating clinicians at this practice' (payment plans; confirm with team).",
+      "billing_source": "https://www.bupadental.com.au/find-a-dentist/nsw-macquarie_park-2113-au/bupa-dental-macquarie-centre",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Sitecore",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Corporate Bupa Dental site; no enquiry email printed on the practice page. CMS inferred from '/sitecore_files/' Disallow in robots.txt (no generator meta). robots.txt: 'User-agent: *' has empty Disallow; only unrelated legacy bots are blocked."
+    },
+    "Eve Dental — Macquarie Park": {
+      "website": "https://www.evedental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Christina Kim",
+          "qualification": "B.D.S. (Syd Uni)",
+          "notes": "Principal Dentist; practising 25+ years; English & Korean"
+        },
+        {
+          "name": "Dr Claire King",
+          "qualification": "B.D.S (University of Otago), GradDip Psychology (UNSW)",
+          "notes": "Dentist; practising 15+ years"
+        },
+        {
+          "name": "Dr Josephine Lam",
+          "qualification": "BDSc (Hons) (University of Queensland)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Charles Ma",
+          "qualification": "B.D.S (Syd Uni)",
+          "notes": "Dentist; practising 25+ years"
+        },
+        {
+          "name": "Charlene Afful",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://www.evedental.com.au/our-team/",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 8:30am-1:00pm · Sun not listed",
+      "hours_source": "https://www.evedental.com.au/contact/",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@evedental.com.au",
+      "email_source": "https://www.evedental.com.au/contact/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Eve Dental has two clinics (Top Ryde and Macquarie Park); the team page and contact hours are practice-wide, not split by clinic. Site lists no billing/health-fund claims on pages opened. /llms.txt is a real markdown file (200, non-HTML)."
+    },
+    "MacPark Dental": {
+      "website": "https://macparkdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Michelle Leong",
+          "qualification": null,
+          "notes": "Dentist; General Dentistry"
+        },
+        {
+          "name": "Mr Peter Azzi",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Dr Paulina Lee",
+          "qualification": null,
+          "notes": "Orthodontist"
+        },
+        {
+          "name": "Dr Wei-Jie Jiang",
+          "qualification": null,
+          "notes": "Dentist; Dental Implants, Family dentistry"
+        }
+      ],
+      "practitioners_source": "https://macparkdental.com.au/our-team/",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 9:00am-5:00pm · Fri 9:00am-5:00pm · Sat 9:00am-5:00pm · Sun Closed",
+      "hours_source": "https://macparkdental.com.au/contact-us/",
+      "billing": "'All Health funds accepted' (site footer).",
+      "billing_source": "https://macparkdental.com.au/contact-us/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No enquiry email printed (contact form only). Team page also prints registration-style numbers; deliberately not recorded. Existing md mentions on-site HICAPS; site text opened only says 'All Health funds accepted'."
+    },
+    "Macquarie Dentists": {
+      "website": "https://macquariedentists.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Michael To",
+          "qualification": "USyd Honours",
+          "notes": "Principal & Cosmetic Dentist"
+        },
+        {
+          "name": "Dr Daena Deng",
+          "qualification": "LTU Master of Dentistry",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Michael Lavorato",
+          "qualification": "Masters of Implantology (Bii)",
+          "notes": "Principal Dental Surgeon"
+        },
+        {
+          "name": "Dr Juri Jin",
+          "qualification": "UoM",
+          "notes": "Dentist; Dental Educator at USYD"
+        },
+        {
+          "name": "Angela Cornelius",
+          "qualification": "USYD Honours",
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Dr Sukhmani Gill",
+          "qualification": "USYD",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Chloe Hur",
+          "qualification": "UQ",
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://macquariedentists.com.au/our-dentists/",
+      "hours": "Mon 9:00am-5:30pm · Tue 9:00am-5:30pm · Wed 9:00am-5:30pm · Thu 9:00am-5:30pm · Fri 9:00am-5:30pm · Sat 9:00am-2:00pm · Sun Closed",
+      "hours_source": "https://macquariedentists.com.au/contact-us/",
+      "billing": "Fees page: 'Whether you're using private health insurance, exploring flexible payment plans, accessing Medicare dental benefits for children, considering early access to superannuation, or taking advantage of our special offers, our friendly team is here to help you understand your options and any out-of-pocket costs.' New Patient Special $250 Welcome Package; free consultations (Invisalign, implants, veneers, wisdom teeth).",
+      "billing_source": "https://macquariedentists.com.au/fees-payments/",
+      "email": "info@macquariedentists.com.au",
+      "email_source": "https://macquariedentists.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Existing md lists CBHS Dental Choice Network; not seen on pages opened."
+    },
+    "Macquarie Park Endodontics": {
+      "website": "https://www.mpendo.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Stephen Tang",
+          "qualification": "BDS (Adel) DClinDent (Endo) MRACDS (Endo)",
+          "notes": "Specialist Endodontist, as shown on clinic website"
+        }
+      ],
+      "practitioners_source": "https://www.mpendo.com.au/about",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 9:00am-6:00pm · Sun not listed",
+      "hours_source": "https://www.mpendo.com.au/contact-us",
+      "billing": null,
+      "billing_source": null,
+      "email": "reception@mpendo.com.au",
+      "email_source": "https://www.mpendo.com.au/contact-us",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours printed as 'Mon - Sat 9:00 – 18:00'. /wp-json/ not available; no CMS generator signal found. Referral-based specialist; no billing text on pages opened."
+    },
+    "MHP Dental": {
+      "website": "https://mhpdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ashraf Obaid",
+          "qualification": null,
+          "notes": "Dentist; at MHP since 2008"
+        },
+        {
+          "name": "Dr Madeleine La",
+          "qualification": "Bachelor of Dental Surgery, James Cook University",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Louise Kemp",
+          "qualification": null,
+          "notes": "Dentist; qualified in Dental Hygiene and Therapy (Edinburgh) then dental degree (Aberdeen)"
+        },
+        {
+          "name": "Dr Mamata Maharjan",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Ewa Manikowska",
+          "qualification": null,
+          "notes": "Dental Nurse"
+        }
+      ],
+      "practitioners_source": "https://mhpdental.com.au/",
+      "hours": "Mon 8:30am-5:30pm · Tue 8:30am-5:30pm · Wed 8:30am-5:30pm · Thu 8:30am-5:30pm · Fri 8:30am-5:30pm · Sat 8:30am-4:00pm · Sun not listed",
+      "hours_source": "https://mhpdental.com.au/contact/",
+      "billing": "'We are preferred providers for both Medibank Private and BUPA, with patients benefitting from check-ups, cleans and x-rays that incur no out of pocket costs (please check with reception staff for details).'",
+      "billing_source": "https://mhpdental.com.au/",
+      "email": "info@mhpdental.com.au",
+      "email_source": "https://mhpdental.com.au/contact/ (mailto link)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Generator meta: Divi + WordPress. After-hours emergencies referred to Baulkham Hills 7 Day Dental Centre."
+    },
+    "North Ryde Dentistry — Macquarie Park": {
+      "website": "https://www.northrydedentistry.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Philip Song",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Amy Min",
+          "qualification": null,
+          "notes": "Dentist (registered as Sehee Min)"
+        },
+        {
+          "name": "Alicia Chen",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://www.northrydedentistry.com.au/about-us/",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed Closed · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 8:30am-4:00pm · Sun Closed",
+      "hours_source": "https://www.northrydedentistry.com.au/contact-us/",
+      "billing": "'New patient check-up and clean from $188' (guide only, not a quote); 'No Gap where your health fund covers the included items (offer terms apply)'. Part of Cosmetique Dental Group.",
+      "billing_source": "https://www.northrydedentistry.com.au/contact-us/",
+      "email": "info@northrydedentistry.com.au",
+      "email_source": "https://www.northrydedentistry.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Existing md mentions HICAPS and Westfund Provider of Choice; not seen on pages opened. Team page also prints registration-style numbers; deliberately not recorded."
+    },
+    "North Ryde Macquarie Park Dentists": {
+      "website": "https://northrydedental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Simita Sehgal",
+          "qualification": "BDSc, ADEC",
+          "notes": "General dentist; 12+ years"
+        },
+        {
+          "name": "Dr Stephen de Bruyn",
+          "qualification": "Bachelor of Dental Surgery, University of Sydney 1983",
+          "notes": "Practice principal (purchased practice 1990)"
+        }
+      ],
+      "practitioners_source": "https://northrydedental.com.au/about-us-dentist-north-ryde/",
+      "hours": "Mon 8:00am-5:00pm · Tue 7:30am-6:00pm · Wed 8:00am-5:00pm · Thu 8:00am-7:00pm · Fri 8:00am-5:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://northrydedental.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Contact page shows a 'We Accept:' heading with logos only (no text); no billing claims or email printed. Existing md says Sat by appointment; contact page lists Mon-Fri only. /llms.txt returned 200 non-HTML text."
+    },
+    "WiSE Dental": {
+      "website": "https://wisedental.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 10:00am-10:00pm · Tue 10:00am-10:00pm · Wed 10:00am-10:00pm · Thu 10:00am-10:00pm · Fri 10:00am-10:00pm · Sat 10:00am-10:00pm · Sun 10:00am-10:00pm",
+      "hours_source": "https://wisedental.com.au/ ('Open 7 Days A Week From 10am to 10pm')",
+      "billing": "Payment plans page: HICAPS on-the-spot health fund claims (pay the gap); Medicare Child Dental Benefits Schedule accepted for eligible children.",
+      "billing_source": "https://wisedental.com.au/service/payment-plans/",
+      "email": "info@wisedental.com.au",
+      "email_source": "https://wisedental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Phone conflict: site prints (02) 9119 7963 (existing md has (02) 9216 7676). HealthEngine lists the address as 17 Khartoum Rd (site: 11 Khartoum Rd) and has no hours/names. /meet-the-team/ shows an unrendered shortcode, so no practitioner names were available. Retry candidate for practitioners."
+    }
+  }
+}

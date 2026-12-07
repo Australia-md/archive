@@ -1,0 +1,32 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Batehaven Dental Care": {
+      "website": "https://www.batehavendentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jim Yun-Shih Wang",
+          "qualification": "Graduated University of Otago, New Zealand (2000)",
+          "notes": "Owner and principal dentist since 2007; interest in cosmetic and implant dentistry"
+        }
+      ],
+      "practitioners_source": "https://www.batehavendentalcare.com.au/",
+      "hours": "Mon 9:00am-4:00pm · Tue 9:00am-4:00pm · Wed 9:00am-4:00pm · Thu 9:00am-4:00pm · Fri Closed · Sat Closed · Sun Closed",
+      "hours_source": "https://www.batehavendentalcare.com.au/",
+      "billing": null,
+      "billing_source": null,
+      "email": "batehavendentalcare@gmail.com",
+      "email_source": "https://www.batehavendentalcare.com.au/ (contact section; site also has a mailto for info@batehavendentalcare.com.au in the HTML only)",
+      "notes": "Hours conflict with the source md, which says Dentist.com.au lists Mon 9-12, Tue-Wed 9-3, Thu-Fri 9-5 (not re-opened). No billing, HICAPS or CDBS statement on the home or services pages read. Home page also says the site has a 'Our Specialist' section with no named specialist.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

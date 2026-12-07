@@ -1,0 +1,74 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Berry Dentist": {
+      "website": "https://www.berrydentist.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Paul del Solar",
+          "qualification": null,
+          "notes": "Homepage: over 20 years experience in public and private sector; member of the Australian Dental Association"
+        }
+      ],
+      "practitioners_source": "https://www.berrydentist.com.au/",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Homepage: 'services for Health Funds (HICAPS) payments and claims, Veterans Affairs and NSW Health vouchers'; testimonial mentions health fund rebates processed on the spot.",
+      "billing_source": "https://www.berrydentist.com.au/",
+      "email": "berrydentist@gmail.com",
+      "email_source": "https://www.berrydentist.com.au/",
+      "notes": "Clinic website lists only 'Monday - Friday' with no times. Healthdirect profile (which carried times) could not be read: browser denied page reads on healthdirect.gov.au, so times left null.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Berry Dental Studio": {
+      "website": "https://www.berrydentalstudio.com/",
+      "practitioners": [
+        {
+          "name": "Dr Jenna Cutting",
+          "qualification": null,
+          "notes": "Dentist and owner"
+        },
+        {
+          "name": "Dr Mindie Nguyen",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Olivia Elwell",
+          "qualification": "Graduated 2016, University of Liverpool (as stated)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Georgia Henderson",
+          "qualification": "Bachelor of Oral Health (Dental Hygiene), University of Newcastle, 2015 (as stated)",
+          "notes": "Registered Dental Hygienist"
+        }
+      ],
+      "practitioners_source": "https://www.berrydentalstudio.com/copy-of-our-team",
+      "hours": "Mon 8am-5pm · Tue 8am-5pm · Wed 8am-5pm · Thu 8am-5pm · Fri 8am-4pm · Sat 8am-1pm (alternate Saturdays) · Sun not listed",
+      "hours_source": "https://www.berrydentalstudio.com/",
+      "billing": null,
+      "billing_source": null,
+      "email": "berrydentalstudio@gmail.com",
+      "email_source": "https://www.berrydentalstudio.com/contact",
+      "notes": "Site menu has a 'Payment Options' page but its content could not be retrieved; billing left null.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}
