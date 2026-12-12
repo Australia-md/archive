@@ -1,0 +1,47 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Alys Dental Service": {
+      "website": "https://www.beraladental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Belal Aly",
+          "qualification": "BDS, University of Otago",
+          "notes": "Principal Dentist; founder; practising since 2002; speaks English and Arabic"
+        },
+        {
+          "name": "Dr Mahnaz",
+          "qualification": null,
+          "notes": "Family Dentist (surname not shown); speaks English and Urdu; administers nitrous oxide sedation"
+        },
+        {
+          "name": "Nadim Elhami",
+          "qualification": "BOH, University of Sydney",
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Humzah Aly",
+          "qualification": "BOH, University of Sydney",
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://www.beraladental.com.au/about",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 9:00am-4:00pm · Sun not listed",
+      "hours_source": "https://www.beraladental.com.au/contact",
+      "billing": "About page: 'We never withhold care over a bill. Afterpay, Zip, CDBS - we'll find a way.' Contact page: CDBS eligibility checker; consultation $120 with X-rays included; some services priced 'from' on the site. No HICAPS statement seen.",
+      "billing_source": "https://www.beraladental.com.au/about",
+      "email": "beraladental@hotmail.com",
+      "email_source": "https://www.beraladental.com.au/contact (mailto link)",
+      "notes": "Source heading 'Alys Dental Service' (184 Woodburn Road, phone (02) 9649 6468) matches the address and phone of the website branded 'Berala Dental'; the trading name differs. Hours given are reception hours from the contact page ('Mon-Fri 9am-6pm, Saturdays 9am-4pm'); Sunday not stated on pages read. Site built on Webflow.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Webflow",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

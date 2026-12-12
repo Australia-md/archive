@@ -1,0 +1,42 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bayside Dental Care": {
+      "website": "https://baysidedental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Monika Pawlowski",
+          "qualification": "Graduate of University of Adelaide",
+          "notes": "Founded practice in 2000; member of Australian Dental Association (as stated on About page)"
+        },
+        {
+          "name": "Dr Chris Warren",
+          "qualification": "Bachelor of Dental Surgery, University of Sydney (2004)",
+          "notes": "Listed on About page team"
+        },
+        {
+          "name": "Dr Matthew Moussa",
+          "qualification": "Bachelor of Dental Science, Charles Sturt University",
+          "notes": "Undertaking Post-Graduate Diploma in Orthodontics; completed Post-Graduate Diploma in Dental Implants (as stated)"
+        }
+      ],
+      "practitioners_source": "https://baysidedental.com.au/about/",
+      "hours": "Mon 9am-5pm \u00b7 Tue 9am-5:30pm \u00b7 Wed 9am-5:30pm \u00b7 Thu 9am-5pm \u00b7 Fri 8:30am-5pm \u00b7 Sat 8am-1:30pm \u00b7 Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/burraneer-2230-nsw/bayside-dental-care/dentists/2a0072b5-2cab-a021-b41a-319a05b2d2c4",
+      "billing": "About page facilities: 'Health Fund Hicaps / EFTPOS'; 'Registered Dental Provider for Department of Veteran's Affairs and Medicare Child Dental Benefit Schedule (CDBS)'. Homepage: one free check up per year for kids under 5 (conditions apply); 'Health Fund members pay no gap' for that offer (exam only). Healthdirect: 'Fees apply'.",
+      "billing_source": "https://baysidedental.com.au/about/ and https://baysidedental.com.au/",
+      "email": "info@baysidedental.com.au",
+      "email_source": "https://baysidedental.com.au/contact/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours not published on clinic site pages opened; taken from Healthdirect (Sun not listed there). Meta generator WordPress; /wp-json/ returned 200."
+    }
+  }
+}

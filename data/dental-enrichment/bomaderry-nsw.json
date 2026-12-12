@@ -1,0 +1,78 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bomaderry Dental Surgery": {
+      "website": "https://www.bomaderrydentalsurgery.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Brett Eaglen",
+          "qualification": "Graduated Queensland University 1982 (as stated)",
+          "notes": "Principal dentist"
+        },
+        {
+          "name": "Dr Wen Chao Liu",
+          "qualification": "Doctor of Dental Medicine, Sydney University (as stated)",
+          "notes": "Dentist; special interest in orthodontics; at the surgery since 2017"
+        },
+        {
+          "name": "Dr Daniel Kuipers",
+          "qualification": "Bachelor of Dental Science, Charles Sturt University (as stated)",
+          "notes": "Dentist; at the surgery since 2015"
+        },
+        {
+          "name": "Ailssia Hughes",
+          "qualification": "Bachelor of Oral Health 2008; Post Graduate Diploma in Dental Therapy, University of Newcastle; Graduate Certificate in Dental Therapy (Advanced Scope of Practice), University of Melbourne 2015 (as stated)",
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://www.bomaderrydentalsurgery.com.au/",
+      "hours": "Mon 8:00am-6:30pm · Tue 8:00am-6:30pm · Wed 8:00am-6:30pm · Thu 8:00am-6:30pm · Fri 8:00am-6:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.bomaderrydentalsurgery.com.au/",
+      "billing": "Billing & Payment Services: bulk billing for children eligible for the Child Dental Benefits Schedule; bulk billing for Department of Veterans Affairs patients; 30% discount for children under 16 for most treatments (conditions apply, excludes orthodontics); HICAPS on-the-spot health fund claims; EFTPOS; Denticare Payment Plan (approved applicants, conditions apply); Defence Health, Medibank Private and NIB First Choice preferred provider.",
+      "billing_source": "https://www.bomaderrydentalsurgery.com.au/",
+      "email": "bomaderrydentalsurgery@gmail.com",
+      "email_source": "https://www.bomaderrydentalsurgery.com.au/loaction-contact",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Your Mouth Matters - Bomaderry Denture Clinic": {
+      "website": "https://www.yourmouthmatters.net.au/",
+      "practitioners": [
+        {
+          "name": "Andrew Merritt",
+          "qualification": "Dip.DT, Advanced Diploma DP (Syd) (as shown)",
+          "notes": "Dental prosthetist (denture clinic); Australian Dental Prosthetist Association member per About page"
+        },
+        {
+          "name": "Jacob Stratton",
+          "qualification": null,
+          "notes": "Named on About page team section; role not shown in text retrieved"
+        }
+      ],
+      "practitioners_source": "https://www.yourmouthmatters.net.au/about/",
+      "hours": "Mon 8:00am-4:30pm · Tue 8:00am-4:30pm · Wed 8:00am-4:30pm · Thu 8:00am-4:30pm · Fri 8:00am-12:30pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.yourmouthmatters.net.au/locations/bomaderry/",
+      "billing": "Location page: 'DentiCare payment plans' offered; site menu has a 'Private patients/Health Funds' page (not read).",
+      "billing_source": "https://www.yourmouthmatters.net.au/locations/bomaderry/",
+      "email": "yourmouthmatters@outlook.com",
+      "email_source": "https://www.yourmouthmatters.net.au/locations/bomaderry/",
+      "notes": "Denture clinic (dental prosthetist), not a dentist practice. Site footer lists phone 02 4443 7227 (Sanctuary Point clinic) as well as 02 4422 1096 (Bomaderry location page).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

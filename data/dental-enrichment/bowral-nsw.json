@@ -1,0 +1,141 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Village Dental Care - Bowral": {
+      "website": "https://villagedentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Justin Tan",
+          "qualification": "BDS (Hons) Syd Uni, MRACDS, PGradDip Implantology, GradDip Clin Dent (Conscious Sedation and Pain Control)",
+          "notes": "Dentist; sedation, implants, Invisalign (Meet the team page)"
+        }
+      ],
+      "practitioners_source": "https://villagedentalcare.com.au/meet-the-team/",
+      "hours": "Mon 9am-5pm · Tue 9am-5pm · Wed 9am-5pm · Thu 9am-5pm · Fri 9am-5pm · Sat Closed · Sun Closed",
+      "hours_source": "https://villagedentalcare.com.au/",
+      "billing": "Site shows an 'Affordable Payment Plans' section heading; no further billing detail (HICAPS, CDBS) printed on pages viewed.",
+      "billing_source": "https://villagedentalcare.com.au/meet-the-team/",
+      "email": "admin@villagedentalcare.com.au",
+      "email_source": "https://villagedentalcare.com.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Team page also lists non-dentist staff (Monica Mao senior dental nurse; Olivia Nikiforoff, Jordan Parker, Jeff McDonald registered nurse) - not recorded as practitioners."
+    },
+    "Bowral Community Oral Health Clinic": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "Public clinic. Healthdirect profile URL returned 'Service not found'. A search snippet (not opened) said treatment is subsidised and eligibility criteria apply. No clinic-owned website found; web_check not applicable (government service). Retry candidate."
+    },
+    "Bupa Dental Bowral": {
+      "website": "https://www.bupadental.com.au/find-a-dentist/nsw-bowral-2576-au/bupa-dental-bowral",
+      "practitioners": [
+        {
+          "name": "Dr Amir Fahimipour",
+          "qualification": null,
+          "notes": "Dentist; interests endodontics, paediatrics, prosthodontics"
+        },
+        {
+          "name": "Dr Rajwinder Kaur",
+          "qualification": null,
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Valerie Perrotta",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://www.bupadental.com.au/find-a-dentist/nsw-bowral-2576-au/bupa-dental-bowral",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:30am-5:00pm · Thu 8:30am-5:00pm · Fri 8:30am-5:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.bupadental.com.au/find-a-dentist/nsw-bowral-2576-au/bupa-dental-bowral",
+      "billing": "Page states: preferred health fund provider Bupa Australia; Members First Ultimate practice (100% back on up to two 6-monthly check-up and cleans, select items, plus fillings up to yearly limits, subject to fund rules); 'Payment options may be available with participating clinicians' (payment plans listed).",
+      "billing_source": "https://www.bupadental.com.au/find-a-dentist/nsw-bowral-2576-au/bupa-dental-bowral",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site opens 8:30am (source md said 8:00am). Site address Suite 26, 310-318 Bong Bong Street (source md: 312 Bong Bong Street). Page says previously traded as Clearly Dental Bowral. A hygienist named only as 'Michelle' (no surname) not recorded. Brand-wide site; robots.txt only disallows paths and obscure bad-bot agents, none of the listed AI crawlers; /sitecore_files/ path in robots hints at Sitecore but not confirmed."
+    },
+    "Highlands Family Dental Centre": {
+      "website": "https://www.highlandsfamilydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ron Georgiou",
+          "qualification": "BDS (Hons) Syd, MW (London)",
+          "notes": "Dental Surgeon"
+        },
+        {
+          "name": "Dr Michelle Willis",
+          "qualification": "BDS (Hons) Sydney",
+          "notes": "Dental Surgeon"
+        }
+      ],
+      "practitioners_source": "https://www.highlandsfamilydental.com.au/our-team/",
+      "hours": "Mon 8am-5pm · Tue 8am-5pm · Wed 8am-5pm · Thu 8am-5pm · Fri 8am-5pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.highlandsfamilydental.com.au/contact-us/",
+      "billing": "New Patients page: 'linked with HICAPS for immediate health fund claiming'; 'Bulk billing is available for children 2-18 years who are covered by the Children Dental Benefit Scheme under Medicare'; accepts all major credit cards (no surcharges).",
+      "billing_source": "https://www.highlandsfamilydental.com.au/new-patients/",
+      "email": "info@highlandsfamilydental.com.au",
+      "email_source": "https://www.highlandsfamilydental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site hours 8am-5pm vs source md 8:30am-5:30pm. Second phone 02 4862 5002 printed. Other staff listed (practice manager, nurses, receptionists) not recorded."
+    },
+    "Orthodontics Exclusively Bowral": {
+      "website": "https://ortho-x.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Stephen Duncan",
+          "qualification": null,
+          "notes": "Specialist Orthodontist; established Bowral surgery and remains the main Partner visiting the region (Bowral location page)"
+        }
+      ],
+      "practitioners_source": "https://ortho-x.com.au/locations/bowral/",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Homepage lists 'Interest-free payment plans' (practice-wide).",
+      "billing_source": "https://ortho-x.com.au/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Bowral page prints address Suite 7, The Mews, 11-13 Bundaroo Street and phone 02 4861 6265 but no opening hours or email. Partnership also lists Dr Daniel Ngan and Dr Jason Yee as orthodontists (clinic locations not specified for them), not recorded for Bowral. Source md says Friday only; not confirmed on site."
+    }
+  }
+}

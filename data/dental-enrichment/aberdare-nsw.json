@@ -1,0 +1,26 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Cessnock Dental Clinic": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "Public (NSW Health / Hunter New England LHD) dental clinic at Cessnock Hospital; no clinic-specific website, team page or hours found. nsw.gov.au Cessnock Hospital page lists hospital opening hours 8am to 8pm, hospital phone (02) 4991 0555 and 'Paediatric oral surgery (dental)' - these are hospital hours, not dental clinic hours, so not recorded. A Facebook answers page (search snippet only) gives clinic phone 02 4991 0380 / 1800 679 336. Government page: no web_check.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": null,
+        "robots_txt": null,
+        "blocked_agents": [],
+        "llms_txt": null,
+        "bot_challenge": null,
+        "reachable": null
+      }
+    }
+  }
+}

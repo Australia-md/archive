@@ -1,0 +1,67 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Tidy Tooth Dental \u2014 Broulee": {
+      "website": "https://tidytooth.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Steve Tangney",
+          "qualification": "Principal Dentist \u00b7 Co-Owner",
+          "notes": "Location shown on team page: Broulee"
+        },
+        {
+          "name": "Dr Eoin Lehane",
+          "qualification": "Principal Dentist \u00b7 Co-Owner",
+          "notes": "Location shown on team page: Broulee"
+        },
+        {
+          "name": "Dr Molly Wilcox",
+          "qualification": "General Dentist",
+          "notes": "Location shown on team page: Batemans Bay and Broulee"
+        },
+        {
+          "name": "Dr Fiona Bian",
+          "qualification": "General Dentist",
+          "notes": "Location shown on team page: Broulee"
+        },
+        {
+          "name": "Dr Leon Chin",
+          "qualification": "General Dentist",
+          "notes": "Location shown on team page: Broulee"
+        },
+        {
+          "name": "Dr Neha Arghode",
+          "qualification": "General Dentist",
+          "notes": "Location shown on team page: Batemans Bay and Broulee"
+        },
+        {
+          "name": "Mayomi Walisundara",
+          "qualification": "Oral Health Therapist",
+          "notes": "Location shown on team page: Broulee"
+        },
+        {
+          "name": "Zoe Williams",
+          "qualification": "Oral Health Therapist",
+          "notes": "Location shown on team page: Batemans Bay and Broulee"
+        }
+      ],
+      "practitioners_source": "https://tidytooth.com.au/meet-the-team",
+      "hours": "Mon 8:00am-7:00pm \u00b7 Tue 7:00am-7:00pm \u00b7 Wed 8:00am-4:00pm \u00b7 Thu 8:00am-4:00pm \u00b7 Fri 8:00am-3:00pm \u00b7 Sat Closed \u00b7 Sun Closed",
+      "hours_source": "https://tidytooth.com.au/locations/broulee",
+      "billing": "New Patients page: 'Payment plans available to spread the cost of larger treatment'; itemised plan with costs in writing before treatment; patients asked to bring Medicare card and health fund card. No HICAPS, bulk billing or CDBS claim confirmed on the pages read (a separate Payment Plans page exists and was not read).",
+      "billing_source": "https://tidytooth.com.au/new-patients",
+      "email": "smile@tidytooth.au",
+      "email_source": "https://tidytooth.com.au/locations/broulee (mailto link and footer)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Webflow",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Team page covers three clinics (Broulee, Batemans Bay, Beach Road); only people tagged Broulee are listed above. Visiting specialists named on the team page (not listed): Dr Michael Cooper, Dr Langley Tasmania, Dr Colm Galvin. Webflow identified from data-wf-domain attributes and Webflow CDN. robots.txt contains only a Sitemap line (no Disallow). /llms.txt and /wp-json/ returned HTML 404. Email domain is tidytooth.au while the site is tidytooth.com.au (as printed)."
+    }
+  }
+}

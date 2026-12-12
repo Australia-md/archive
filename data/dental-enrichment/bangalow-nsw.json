@@ -1,0 +1,74 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bangalow Dental": {
+      "website": "https://www.bangalowdental.com/",
+      "practitioners": [
+        {
+          "name": "Dr Fabio Miranda",
+          "qualification": "Graduate of Federal University of Pernambuco (2004); Master's in Orthodontics (2007) (as stated on site)",
+          "notes": "Principal Dentist - Restorative Dentistry and Clear Aligners"
+        },
+        {
+          "name": "Dr Eduarda Miranda",
+          "qualification": "Graduate of Federal University of Pernambuco, Brazil (2007) (as stated on site)",
+          "notes": "Principal Dentist - Functional Aesthetics"
+        },
+        {
+          "name": "Jacqui Byrne",
+          "qualification": "Bachelor of Applied Health Science in Oral Health, University of Queensland, 2001 (as stated on site)",
+          "notes": "Oral Health Therapist / Dental Hygiene"
+        },
+        {
+          "name": "Hannah Morlock",
+          "qualification": null,
+          "notes": "Oral Health Therapist / Dental Hygienist (role as listed on team page)"
+        }
+      ],
+      "practitioners_source": "https://www.bangalowdental.com/our-team-at-bangalow-dental/",
+      "hours": "Mon 8am-5pm · Tue 8am-5pm · Wed 8am-5pm · Thu 8am-5pm · Fri not listed · Sat not listed · Sun not listed (site states 'Mon-Thurs 8am-5pm')",
+      "hours_source": "https://www.bangalowdental.com/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "New Patients page mentions bringing a health fund card but states no billing terms; no email printed on pages read (homepage, team, new-patients). Contact page not loaded.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Bangalow Holistic Dentist": {
+      "website": "https://bangalowholisticdentist.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Nigel Cluer",
+          "qualification": null,
+          "notes": "Holistic dentistry; practice founder per HealthEngine profile. Clinic site Our Practitioners page shows team photos without printed names, so only HealthEngine names confirmed."
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/bangalow/dr-nigel-cluer/p41484",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 10:00am-6:00pm · Fri 9:00am-5:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://healthengine.com.au/dentist/nsw/bangalow/dr-nigel-cluer/p41484",
+      "billing": "HealthEngine profile lists supported government schemes: Child Dental Benefits Schedule; Department of Veterans Affairs card holders.",
+      "billing_source": "https://healthengine.com.au/dentist/nsw/bangalow/dr-nigel-cluer/p41484",
+      "email": "reception@bangalowholisticdentist.com.au",
+      "email_source": "https://bangalowholisticdentist.com.au/holistic-dentist-dr-nigel-cluer/ (contact page)",
+      "notes": "Clinic website prints no hours. Existing md said hours inconsistent across sources; only HealthEngine used here.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

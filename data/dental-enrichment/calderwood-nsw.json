@@ -1,0 +1,26 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Calderwood Family Dental": {
+      "website": "https://calderwoodfamilydental.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": null,
+        "robots_txt": null,
+        "blocked_agents": null,
+        "llms_txt": null,
+        "bot_challenge": null,
+        "reachable": null
+      },
+      "notes": "Browser denied page-text reading on calderwoodfamilydental.com.au; denial respected, all fields left null and clinic listed for retry. Healthdirect profile (URL in source md) not opened in this run."
+    }
+  }
+}

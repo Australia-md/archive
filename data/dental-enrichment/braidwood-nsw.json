@@ -1,0 +1,37 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Braidwood Dental Practice": {
+      "website": "https://www.braidwooddentalpractice.com/",
+      "practitioners": [
+        {
+          "name": "Dr Brad Horwood",
+          "qualification": null,
+          "notes": "Named as dentist on the Contact page (Dr Brad Horwood & Dr Daniel Unger)"
+        },
+        {
+          "name": "Dr Daniel Unger",
+          "qualification": null,
+          "notes": "Named as dentist on the Contact page"
+        }
+      ],
+      "practitioners_source": "https://www.braidwooddentalpractice.com/contact",
+      "hours": "Mon-Fri 9:00am-5:00pm; Sat/Sun not listed ('Appointments outside these hours can be accommodated by request')",
+      "hours_source": "https://www.braidwooddentalpractice.com/",
+      "billing": "Family page: 'Children may be eligible for bulk billed treatment under the Child Dental Benefit Scheme provided by Medicare.' No HICAPS, health fund or payment plan claim found on pages read (home, appointment, family, services).",
+      "billing_source": "https://www.braidwooddentalpractice.com/family",
+      "email": "braidwooddental@gmail.com",
+      "email_source": "https://www.braidwooddentalpractice.com/contact",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Squarespace site (robots.txt header 'Squarespace Robots Txt', 'Powered by Squarespace'). robots.txt lists many AI crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended, Amazonbot, anthropic-ai, Applebot-Extended, Bytespider etc.) in the same group as User-agent: * whose rules are path-only (/config, /search, /account, /api/), so no agent is blocked with Disallow: /. /llms.txt returned 404 text/plain. The mailto subject text on the site says 'Narrabeen Dental Care Enquiry' (leftover template text); the address itself is braidwooddental@gmail.com."
+    }
+  }
+}

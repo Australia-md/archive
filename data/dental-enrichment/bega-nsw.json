@@ -1,0 +1,74 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bega Dental Surgery & Laboratory": {
+      "website": "https://www.begadental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jake Yu",
+          "qualification": "BDS",
+          "notes": "General dentist (as described on About page)"
+        }
+      ],
+      "practitioners_source": "https://www.begadental.com.au/about",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": "reception@begadental.com.au",
+      "email_source": "https://www.begadental.com.au/contacts (mailto link, also in site header)",
+      "notes": "Site (home, about, contacts) prints no opening hours or billing statements. Site states the Bega Dental Surgery and Laboratory has been at the same location for more than 100 years; address 131 Carp Street. Healthdirect profile not read (browser denied page-read on healthdirect.gov.au). Existing md hours (Mon-Fri 9-5) came from a source not re-verified here.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Bega Dental Practice Pty Ltd": {
+      "website": "https://begadentalpractice.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Alexandra Kerr",
+          "qualification": "BDSc (CSU)",
+          "notes": "Site notes she is not currently taking on new patients"
+        },
+        {
+          "name": "Dr Mary Tiutiunnik",
+          "qualification": "BDS (Syd), GradCert Dent (Adel), Grad Dip Psyc (UNE)",
+          "notes": "Graduated 1983; founded Bega Dental Practice (per site)"
+        },
+        {
+          "name": "Dr Adelewa Idowu",
+          "qualification": "DMD (Syd), M.Physio (Melb), B.Physio (Monash)",
+          "notes": "Listed on team page"
+        },
+        {
+          "name": "Dr Jessica Sunner",
+          "qualification": "BDHS (Griffith), MDent (Griffith)",
+          "notes": "Listed on team page; role title not stated in text read"
+        }
+      ],
+      "practitioners_source": "https://begadentalpractice.com.au/about-us/our-team/",
+      "hours": "Mon 9am-5pm · Tue 9am-5pm · Wed 9am-5pm · Thu 9am-5pm · Fri 9am-5pm · Sat not listed · Sun not listed",
+      "hours_source": "https://begadentalpractice.com.au/about-us/our-team/",
+      "billing": "New Patients page, Fees and payments: EFTPOS, personal cheque, internet banking, Mastercard and Visa accepted; HICAPS available for health fund rebates.",
+      "billing_source": "https://begadentalpractice.com.au/new-patients/",
+      "email": null,
+      "email_source": null,
+      "notes": "No email printed on the team or new-patients pages; contact page not loaded.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

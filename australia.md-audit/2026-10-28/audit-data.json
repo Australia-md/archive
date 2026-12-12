@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "scoring_method": "v1",
+    "knowledge_cutoff": "2026-08-12",
+    "audit_mode": "sampled",
+    "audit_date": "2026-10-28",
+    "target": "https://australia.md",
+    "repo_ref": "scheduling-branch @ 3470cb7 + 18 uncommitted dental pages",
+    "weights_covered_pct": 85,
+    "disclosure": "Scores are claude-seo's internal heuristics, no third-party tool has access to Google's ranking data or can guarantee results (per Google's third-party SEO tools guidance). Validate against Search Console first-party data.",
+    "gsc": {
+      "property": "sc-domain:australia.md",
+      "verified": true,
+      "read": "2026-10-28",
+      "impressions_16m": 2050,
+      "clicks_16m": 13,
+      "ctr": 0.006,
+      "avg_position": 16.1,
+      "indexed": 11,
+      "not_indexed": 5,
+      "sitemap_last_read": "2026-07-26",
+      "sitemap_discovered": 69
+    },
+    "corrections": [
+      "2026-10-28: withdrew Technical finding 'index.md lacks OKF type' — OKF reserves index.md as frontmatter-free; Technical 79→81"
+    ]
+  },
+  "crawl": {
+    "tier": "sitemap-sample",
+    "discovered": 97,
+    "crawled": 97,
+    "skipped": 0,
+    "blocked_robots": 0,
+    "redirected": 0,
+    "failed": 0,
+    "filesystem_dental_pages": 99,
+    "dental_pages_in_sitemap": 81
+  },
+  "summary": {
+    "health_score": 85,
+    "business_type": "Curated knowledge archive (OKF v0.1) with NSW dental directory wedge",
+    "top_findings": [
+      "Google knows only 16 of ~100 pages (11 indexed); sitemap last read 26 Jul 2026 with 69 URLs; 16-month CTR 0.6% on 2,050 impressions — discovery, not CTR, is the first problem",
+      "Sitemap drift is structural: 18 unlisted dental suburb pages, identical lastmod on all 97 URLs, no generator",
+      "70 of 99 dental pages list ≤ 2 clinics; SERP answers the query",
+      "'Verified Clinics' hero label conflicts with 'AHPRA Unverified' badge on 96/99 pages",
+      "Dental titles carry no data-backed decision trigger; single-clinic pages omit the clinic name",
+      "llms.txt omits the 101 suburb OKF concepts"
+    ],
+    "quick_wins": [
+      "Resubmit sitemap.xml in Search Console and request indexing for /medical/dental/ and the three dental pages with impressions",
+      "data-nosnippet on all breadcrumb navs + hero label reconciled to 'Checked {date}' (backfill tested 99/99)",
+      "Adopt build-sitemap.mjs (tested: 115 URLs, 99 distinct dates)",
+      "Adopt build-llms.mjs (tested: 113 concepts)",
+      "Head-level <link rel=alternate type=text/markdown> via backfill script"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 81,
+      "status": "scored",
+      "what_works": [
+        "97/97 live URLs HTTP 200",
+        "Self-referential canonicals on every page",
+        "robots.txt allows all major search and AI crawlers",
+        ".md URLs removed from sitemap since September",
+        "llms.txt and llms-full.txt live (200)"
+      ],
+      "findings": [
+        {
+          "title": "18 dental suburb pages on disk missing from sitemap.xml",
+          "severity": "High",
+          "confidence": "high",
+          "evidence": "82 dental URLs (incl. hub) in sitemap.xml vs 99 medical/dental/*/ directories on scheduling-branch; September audit found 42 missing",
+          "description": "Sitemap is hand-edited; the nightly generator never updates it, so drift recurs.",
+          "recommendation": "Adopt scripts/build-sitemap.mjs and run it in the nightly job (proposed-diffs/05, /11)."
+        },
+        {
+          "title": "All 97 <lastmod> values identical (2026-09-28)",
+          "severity": "Medium",
+          "confidence": "high",
+          "evidence": "grep -o '<lastmod>' sitemap.xml | uniq -c → 97 × 2026-09-28",
+          "description": "Identical dates are not credible per URL and are ignored.",
+          "recommendation": "Derive lastmod per URL from OKF frontmatter timestamp/last_verified, fallback git log (tested: 99 distinct values)."
+        },
+        {
+          "title": "Slug anomaly medical/dental/bondi-junction-2022/",
+          "severity": "Low",
+          "confidence": "high",
+          "evidence": "ls medical/dental",
+          "description": "Postcode embedded in one URL slug, unlike 98 others.",
+          "recommendation": "Decide canonical slug; redirect or regenerate."
+        },
+        {
+          "title": "Security headers absent (GitHub Pages)",
+          "severity": "Low",
+          "confidence": "high",
+          "evidence": "evidence/robots.json response headers",
+          "description": "No HSTS, CSP, X-Content-Type-Options, Referrer-Policy.",
+          "recommendation": "Front with Cloudflare or accept."
+        },
+        {
+          "title": "Rule dataset last verified 2026-08-12 (>60 days)",
+          "severity": "Info",
+          "confidence": "high",
+          "evidence": "seo_updates.py --since 2025",
+          "description": "Recent Google documentation changes may not be reflected.",
+          "recommendation": "Spot-checked snippet and FAQ rules live on 2026-10-28; refresh dataset."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 78,
+      "status": "scored",
+      "what_works": [
+        "Zero filler / AI-pattern score on sampled page (quality 94)",
+        "Every fact sourced and dated",
+        "No affiliate or commercial content; parasite risk low"
+      ],
+      "findings": [
+        {
+          "title": "70 of 99 dental pages list ≤ 2 clinics",
+          "severity": "High",
+          "confidence": "high",
+          "evidence": "clinic-card counts: 44 × 1, 26 × 2, 6 × 3, 23 × ≥4",
+          "description": "One-clinic pages are fully answerable on the SERP; little reason to click.",
+          "recommendation": "Add Nearby Suburbs module from existing frontmatter (proposed-diffs/02 §9a); scale generator cadence."
+        },
+        {
+          "title": "Shared boilerplate dominates one-clinic pages",
+          "severity": "Medium",
+          "confidence": "high",
+          "evidence": "repetition_score 22 on sampled page; template §9 minimum FAQ identical across pages",
+          "description": "Low unique-text ratio; an identical CDBS table alone would lower it further.",
+          "recommendation": "Pair any reference module with page-specific content."
+        },
+        {
+          "title": "Verification freshness slipping",
+          "severity": "Medium",
+          "confidence": "high",
+          "evidence": "14 dental pages + 6 hubs show 'Last verified: May 2026'; oldest concept checked 2026-04-02",
+          "description": "Generator adds suburbs but never re-verifies.",
+          "recommendation": "Alternate new-suburb with oldest-first re-verification; never edit dates without re-checking."
+        },
+        {
+          "title": "8 category hubs under 250 words",
+          "severity": "Low",
+          "confidence": "medium",
+          "evidence": "September findings/content.md (not re-measured)",
+          "description": "Hubs act as navigation matrices.",
+          "recommendation": "Add answer-first paragraph from docs/*.md (proposed-diffs/10)."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 87.5,
+      "status": "scored",
+      "what_works": [
+        "One h1 per page",
+        "Unique descriptions 120–160 chars",
+        "Suburb + postcode front-loaded"
+      ],
+      "findings": [
+        {
+          "title": "Dental titles undifferentiated, no data-backed decision trigger",
+          "severity": "Medium",
+          "confidence": "high",
+          "evidence": "All 99 titles 'Dental Clinics — {Suburb} NSW {Postcode} | Australia.md'; 44 single-clinic pages omit clinic name",
+          "description": "No count, hours, Saturday or freshness signal.",
+          "recommendation": "Count-aware, data-gated title formula (proposed-diffs/01; backfill tested, max 60 chars)."
+        },
+        {
+          "title": "'Verified Clinics' label vs 'AHPRA Unverified' badge",
+          "severity": "Medium",
+          "confidence": "high",
+          "evidence": "0/102 sources contain 'AHPRA Verified: Yes'; 96/99 pages show the unverified badge",
+          "description": "Conflicting trust claims on YMYL pages.",
+          "recommendation": "Define 'verified' as a dated public-source check; change label to 'Checked {date}'."
+        },
+        {
+          "title": "Breadcrumb not excluded from snippets",
+          "severity": "Medium",
+          "confidence": "low",
+          "evidence": "data-nosnippet absent on 99 dental + 12 hub pages; user-reported breadcrumb snippets unverified (no GSC)",
+          "description": "Breadcrumb is the first body text and keyword-dense.",
+          "recommendation": "Add data-nosnippet to breadcrumb navs and an answer-first paragraph."
+        },
+        {
+          "title": "Two head serialisations (18 template-order, 81 parser-reserialised)",
+          "severity": "Low",
+          "confidence": "high",
+          "evidence": "grep attribute order in medical/dental/*/index.html",
+          "description": "No ranking effect; tooling must be attribute-order agnostic.",
+          "recommendation": "Backfill script handles both."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 96,
+      "status": "scored",
+      "what_works": [
+        "MedicalWebPage + BreadcrumbList, Dataset, FAQPage, Dentist per clinic on every page",
+        "telephone/hours only when in source",
+        "All sampled JSON-LD parses"
+      ],
+      "findings": [
+        {
+          "title": "No ItemList / mainEntity",
+          "severity": "Low",
+          "confidence": "high",
+          "evidence": "grep -c ItemList medical/dental/*/index.html = 0",
+          "description": "Dentist entities not tied to the page as a list.",
+          "recommendation": "Add ItemList with #clinic-N anchors (proposed-diffs/01, /07)."
+        },
+        {
+          "title": "Dataset lacks distribution",
+          "severity": "Low",
+          "confidence": "high",
+          "evidence": "campsie JSON-LD",
+          "description": "A .md distribution exists for every page.",
+          "recommendation": "Add DataDownload text/markdown."
+        },
+        {
+          "title": "FAQPage will not yield rich results",
+          "severity": "Info",
+          "confidence": "high",
+          "evidence": "Google changelog Aug 2023 (re-fetched 2026-10-28): limited to authoritative government/health sites",
+          "description": "Keep for answer engines only.",
+          "recommendation": "Do not count on FAQ for CTR."
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": null,
+      "status": "not_assessed",
+      "reason": "PSI rate limit exceeded; no CrUX API key",
+      "what_works": [],
+      "findings": []
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 91,
+      "status": "scored",
+      "what_works": [
+        "AI crawlers allowed in robots.txt",
+        "Footer rel=alternate text/markdown on every page",
+        ".md served as text/markdown"
+      ],
+      "findings": [
+        {
+          "title": "llms.txt omits the 101 suburb concepts",
+          "severity": "Medium",
+          "confidence": "high",
+          "evidence": "llms.txt 2.6 KB lists 12 core concepts + dental hub only",
+          "description": "Largest machine-readable asset not indexed for agents.",
+          "recommendation": "Generate from docs/ (proposed-diffs/06, tested)."
+        },
+        {
+          "title": "No <link rel=alternate type=text/markdown> in head",
+          "severity": "Low",
+          "confidence": "high",
+          "evidence": "campsie <head>",
+          "description": "Footer-only pointer.",
+          "recommendation": "Add head link (backfill + template)."
+        },
+        {
+          "title": "llms files hand-maintained",
+          "severity": "Low",
+          "confidence": "high",
+          "evidence": "no script in package.json",
+          "description": "Will drift like the sitemap.",
+          "recommendation": "npm run seo:build."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": null,
+      "status": "not_assessed",
+      "reason": "No image pass run today",
+      "what_works": [],
+      "findings": []
+    }
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Governance & snippet hygiene",
+        "timeframe": "Week 1",
+        "items": [
+          "Define 'verified' vocabulary",
+          "Adopt seo:build (sitemap + llms generators)",
+          "Run backfill on 99 pages (data-nosnippet, head alternate, nav badge, ItemList, titles)",
+          "Amend HTML_template.md",
+          "Fix OKF type on index.md",
+          "Connect Google Search Console"
+        ]
+      },
+      {
+        "name": "Phase 2: Information gain",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Nearby Suburbs module on pages with ≤3 clinics",
+          "CDBS reference module + estimator after constants verified",
+          "Oldest-first re-verification queue"
+        ]
+      },
+      {
+        "name": "Phase 3: Reach",
+        "timeframe": "Month 2",
+        "items": [
+          "Raise generator cadence; add second specialty",
+          "Decide §7 clinic-link policy",
+          "Bilingual glossary seed (5 terms)"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring",
+        "timeframe": "Ongoing",
+        "items": [
+          "Compare CTR by title variant after 28 days of GSC data",
+          "Refresh rule dataset",
+          "Re-audit after Phase 1"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "evidence_dir": "evidence/",
+    "proposed_diffs_dir": "proposed-diffs/",
+    "assessment": "CTR-UPGRADE-ASSESSMENT.md"
+  }
+}

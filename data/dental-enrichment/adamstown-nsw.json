@@ -1,0 +1,56 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Adamstown Dental": {
+      "website": "https://www.adamstowndental.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8:45am-5:00pm · Tue 8:45am-5:00pm · Wed 8:45am-5:00pm · Thu 8:45am-5:00pm · Fri 8:45am-5:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.adamstowndental.com.au/contact-4 (printed as 'Mon - Fri 8:45 am - 5:00 pm')",
+      "billing": null,
+      "billing_source": null,
+      "email": "adamstowndental@hotmail.com",
+      "email_source": "https://www.adamstowndental.com.au/contact-4 (printed text and mailto link)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site names no dentists (home/contact pages only; no team page found). robots.txt blocks PetalBot only. llms.txt is a real text file (Wix-generated, mentions an MCP endpoint)."
+    },
+    "Dr Gwendolin Flanagan": {
+      "website": "https://www.gwendent.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Gwendolin (Gwen) Flanagan",
+          "qualification": "Graduated in dentistry at Sydney University in 1987 (as stated on team page)",
+          "notes": "Principal Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.gwendent.com.au/about-us/location/adamstown/1469",
+      "hours": "Mon Closed · Tue 8:00am-5:30pm · Wed 8:00am-5:30pm · Thu 8:30am-5:00pm · Fri 8:00am-5:30pm · Sat 8:30am-1:00pm · Sun Closed",
+      "hours_source": "https://www.gwendent.com.au/location/adamstown/1469",
+      "billing": "Site has a Child Dental Benefits Scheme (CDBS) service page: 'Check Your Child's CDBS Eligibility - call to schedule an appointment'. No other billing claims read (Patient Information page had no fund/payment-plan text).",
+      "billing_source": "https://www.gwendent.com.au/services/child-dental-benefits-scheme/38135",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "The Dental Site (dental website platform)",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "CCBot",
+          "Bytespider"
+        ],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Contact page offers a form only; no email address printed. robots.txt: CCBot and Bytespider have Disallow: /; GPTBot, OAI-SearchBot, ClaudeBot, anthropic-ai, PerplexityBot, Google-Extended explicitly Allow. llms.txt is a real text file."
+    }
+  }
+}

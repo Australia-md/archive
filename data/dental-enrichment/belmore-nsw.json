@@ -1,0 +1,102 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "The Dentists @ Belmore": {
+      "website": "https://www.thedentistsbelmore.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ibrahim Al-Salti",
+          "qualification": "BDent (Hons) | BPharm (Hons), University of Sydney",
+          "notes": "Principal Dentist and Owner"
+        },
+        {
+          "name": "Dr Sarah Elmir",
+          "qualification": "BDent (Hons)",
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Ash Nesirwan",
+          "qualification": "BOH",
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://www.thedentistsbelmore.com.au/about-us",
+      "hours": "Mon 9:00AM-5:00PM · Tue 9:00AM-5:00PM · Wed 9:00AM-5:00PM · Thu 9:00AM-5:00PM · Fri 9:00AM-5:00PM · Sat 9:00AM-1:00PM · Sun Closed",
+      "hours_source": "https://www.thedentistsbelmore.com.au/contact",
+      "billing": "Site states: not a preferred-provider practice; payment requested on the day of treatment unless a payment plan is arranged beforehand; Zip (buy now pay later) listed as an option; accepts Child Dental Benefits Schedule (CDBS) through Medicare, Veterans' Affairs bulk billing and NSW Health Oral Health Fee for Service Scheme vouchers if eligible; new adult check-up and clean advertised at $250 including X-rays.",
+      "billing_source": "https://www.thedentistsbelmore.com.au/financial-info",
+      "email": null,
+      "email_source": null,
+      "notes": "No enquiry email printed on the homepage, about, contact or financial-info pages (contact form and online booking only). Entry is via Collins St (Level 1, 400 Burwood Rd).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "CCBot",
+          "Bytespider"
+        ],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Belmore Dental Services": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Elayne Tran",
+          "qualification": "General Dentist",
+          "notes": "Listed as female general dentist on both profiles"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/belmore-dental-services/A11004543",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed not listed · Thu 9:00am-6:00pm · Fri 9:00am-2:00pm (Dentist.com.au) / 9am-6pm (Healthdirect) · Sat not listed · Sun not listed",
+      "hours_source": "https://www.dentist.com.au/dentist-detail/belmore-dental-services/A11004543",
+      "billing": "Healthdirect: Fees apply.",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/belmore-2192-nsw/belmore-dental-services/dentists/bb51e6d1-ef57-48b8-cf3d-a3bf85d83403",
+      "email": null,
+      "email_source": null,
+      "notes": "No official clinic website found in search results. Friday conflict: Dentist.com.au lists Fri 9:00am-2:00pm; Healthdirect (viewed on a Friday, 'Today') shows 9am-6pm and lists Mon, Tue, Thu 9am-6pm (Wed, Sat, Sun not listed). Healthdirect also notes wheelchair accessible and free parking; fax 02 9750 8686.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      }
+    },
+    "Nexgen Dental": {
+      "website": "https://www.nexgendental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Elias Azzi",
+          "qualification": "BDent (University of Sydney)",
+          "notes": "Principal dentist; cosmetic dentistry, implants and orthodontics"
+        }
+      ],
+      "practitioners_source": "https://www.nexgendental.com.au/about-us",
+      "hours": "Mon 8:00AM-5:00PM · Tue 8:00AM-5:00PM · Wed 8:00AM-5:00PM · Thu 8:00AM-5:00PM · Fri 8:00AM-2:00PM · Sat 8:00AM-1:00PM · Sun Closed",
+      "hours_source": "https://www.nexgendental.com.au/contact",
+      "billing": "Orthodontic payment plans (usually 30% upfront, remainder over 10 months interest free, negotiable); Child Dental Benefit Scheme listed among services.",
+      "billing_source": "https://www.nexgendental.com.au/financial-info",
+      "email": "admin@nexgendental.com.au",
+      "email_source": "https://www.nexgendental.com.au/contact",
+      "notes": "Our list shows Mon 8-6, Tue/Thu 8-5, Wed Closed; the clinic site shows Mon-Thu 8-5, Fri 8-2, Sat 8-1.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "CCBot",
+          "Bytespider"
+        ],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

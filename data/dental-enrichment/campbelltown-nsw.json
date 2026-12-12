@@ -1,0 +1,819 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Boutique Dental Implants & Cosmetics": {
+      "website": "https://boutiquedentalimplantsandcosmetics.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Shaun Lajevardi",
+          "qualification": null,
+          "notes": "Cosmetic and implant dentistry (as described on About page)"
+        },
+        {
+          "name": "Dr Olivia Nova",
+          "qualification": null,
+          "notes": "Listed as 'Registered Specialist in Periodontics' on the clinic website"
+        },
+        {
+          "name": "Dr Tahmina Akter",
+          "qualification": null,
+          "notes": "Described as general dentist"
+        },
+        {
+          "name": "Louis Shamoon",
+          "qualification": "Graduate of University of Sydney",
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://boutiquedentalimplantsandcosmetics.com.au/about-us/",
+      "hours": "Mon 8:30am-6:30pm · Tue 8:30am-6:30pm · Wed 8:30am-6:30pm · Thu 8:30am-6:30pm · Fri 9:30am-3:00pm · Sat 10:00am-4:30pm · Sun Closed",
+      "hours_source": "https://boutiquedentalimplantsandcosmetics.com.au/contact-us/",
+      "billing": "Homepage 'Fees and funding': health fund extras can be claimed (ask how claiming works); eligible children can be treated under the Child Dental Benefits Schedule; 'we offer payment plans (terms and conditions apply)'; states Medicare doesn't cover most adult dental care.",
+      "billing_source": "https://boutiquedentalimplantsandcosmetics.com.au/",
+      "email": "info@boutiquedentalimplantsandcosmetics.com.au",
+      "email_source": "https://boutiquedentalimplantsandcosmetics.com.au/ (mailto link)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Campbelltown Dental Care": {
+      "website": "https://campbelltowndentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Vincent Do",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Alex Ang",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Tanya Huynh",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Martin Lim",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr John Shi",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Michael Pham",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Jacky Lim",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Janice Nguyen",
+          "qualification": null,
+          "notes": "Listed as Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://campbelltowndentalcare.com.au/meet-team/",
+      "hours": "Mon-Fri 8:00am-6:00pm · Sat 8:00am-6:00pm · Sun 8:00am-3:00pm · Closed on public holidays",
+      "hours_source": "https://campbelltowndentalcare.com.au/contact/",
+      "billing": "Site menu/payment page: 'PAY NO GAP' and Payment Plans; interest-free, no-deposit payment plan; zipPay; SuperCare; Child Dental Benefits Schedule page listed.",
+      "billing_source": "https://campbelltowndentalcare.com.au/payment-plan/",
+      "email": "info@campbelltowndentalcare.com.au",
+      "email_source": "https://campbelltowndentalcare.com.au/contact/",
+      "address_note": "Contact page says 'WE HAVE MOVED TO..... 214 Queen St, Campbelltown NSW 2560'; source md lists 172 Queen Street.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Dental Assembly": {
+      "website": "https://www.dentalassembly.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ash Abdollahi",
+          "qualification": "BSc BVSc BDentSc BA",
+          "notes": "Listed on 'Our Dentist' page"
+        }
+      ],
+      "practitioners_source": "https://www.dentalassembly.com.au/our-dentist.html",
+      "hours": "Mon 9:00am-8:00pm · Tue 9:00am-8:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 9:00am-4:00pm · Sun not listed (page titles say 'OPEN 7 DAYS' but the hours list omits Sunday)",
+      "hours_source": "https://www.dentalassembly.com.au/",
+      "billing": "Child Dental Benefits Schedule: site states '$1,000 free dental for eligible kids' (children aged two to seventeen who meet eligibility criteria). No other billing claims found.",
+      "billing_source": "https://www.dentalassembly.com.au/child-dental-benefits-schedule.html",
+      "email": "dentalassembly@outlook.com",
+      "email_source": "https://www.dentalassembly.com.au/contact.html (Cloudflare-obfuscated address on page, decoded)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Weebly",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Family Dental Care": {
+      "website": "https://www.familydentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jashan Kaur",
+          "qualification": null,
+          "notes": "Principal - Dentist"
+        },
+        {
+          "name": "Dr Bhavna Suwase",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Amandeep Kaur Nanra",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Nisha Mehwish",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Joshua Ting",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Karrar",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Ankita Pande",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Kinjal Fitter",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Sivgun",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Neethu Sobhana",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Harvinder Singh",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Said El Sayed",
+          "qualification": null,
+          "notes": "Listed as OHT"
+        },
+        {
+          "name": "Palvinder Kaur",
+          "qualification": null,
+          "notes": "Listed as OHT"
+        }
+      ],
+      "practitioners_source": "https://www.familydentalcare.com.au/our-team/",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 8:30am-6:00pm · Fri 8:30am-6:00pm · Sat 7:30am-4:00pm · Sun 9:00am-2:30pm",
+      "hours_source": "https://www.familydentalcare.com.au/contact-us/",
+      "billing": "Payment plans page lists Afterpay and ZipPay/Zip Money (buy now, pay later); site also has pages for Adult Costs & Rebates and Oral Health Fee for Service Scheme (OHFFSS).",
+      "billing_source": "https://www.familydentalcare.com.au/interest-free-payment-plans/",
+      "email": "hello@familydentalcare.com.au",
+      "email_source": "https://www.familydentalcare.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress (Divi)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Gentle Dental Care 7 Days — Campbelltown": {
+      "website": "https://gentledentalcare7days.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Michael Ishak",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Gen Russo",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Nick Ngo",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Gary Beaton",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Michael Russo",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Michael Lavorato",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Joseph Saouma",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Maja Stojceska",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Sandra Short",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Ed Cruickshank",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Tony Russo",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Douglas Lo",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Holly Booker",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Hahn Nguyen",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Thaer Skaf",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Louisa Zambetti",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Atul D’Cruz",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Raffaelle Francone",
+          "qualification": null,
+          "notes": "Listed under 'Dentists' on group-wide Meet the Team page (multi-clinic group; clinic location per dentist not stated)"
+        },
+        {
+          "name": "Dr Kamal Ahmed",
+          "qualification": null,
+          "notes": "Listed under 'Orthodontists' on group-wide team page (location not stated)"
+        },
+        {
+          "name": "Bianca Tesoriero",
+          "qualification": null,
+          "notes": "Listed under 'Hygienists and Oral health therapists' on group-wide team page (location not stated)"
+        },
+        {
+          "name": "Natalie Surace",
+          "qualification": null,
+          "notes": "Listed under 'Hygienists and Oral health therapists' on group-wide team page (location not stated)"
+        },
+        {
+          "name": "Selah Choi",
+          "qualification": null,
+          "notes": "Listed under 'Hygienists and Oral health therapists' on group-wide team page (location not stated)"
+        },
+        {
+          "name": "Alema Bukalo",
+          "qualification": null,
+          "notes": "Listed under 'Hygienists and Oral health therapists' on group-wide team page (location not stated)"
+        },
+        {
+          "name": "Nyah Jones",
+          "qualification": null,
+          "notes": "Listed under 'Hygienists and Oral health therapists' on group-wide team page (location not stated)"
+        },
+        {
+          "name": "Leanne Nelson",
+          "qualification": null,
+          "notes": "Listed under 'Hygienists and Oral health therapists' on group-wide team page (location not stated)"
+        }
+      ],
+      "practitioners_source": "https://gentledentalcare7days.com.au/meet-the-team/",
+      "hours": "Mon 8:00am-7:00pm · Tue 7:30am-5:00pm · Wed 7:30am-6:00pm · Thu 7:30am-5:00pm · Fri 7:30am-4:00pm · Sat Closed · Sun not stated (as printed on Campbelltown page; page headline says 'Open 6 Days' which conflicts with Saturday Closed; source md/Healthdirect says Mon-Fri 9am-5pm)",
+      "hours_source": "https://gentledentalcare7days.com.au/campbelltown/",
+      "billing": "Payment plans through Zip (to approved applicants; Zip criteria apply). Campbelltown page: hygiene special 'Comprehensive Exam, X-Rays, Clean, Polish & Fluoride treatment, $195 or Health Fund Only' available at Liverpool, Campbelltown and Wetherill Park.",
+      "billing_source": "https://gentledentalcare7days.com.au/dental-payment-plans/",
+      "email": "info@gentledentalcare7days.com.au",
+      "email_source": "https://gentledentalcare7days.com.au/campbelltown/ (also book@gentledentalcare7days.com.au for bookings)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Macarthur Square Dental — Sydney Smile Care": {
+      "website": "https://sydneysmilecare.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon-Fri 9:00am-6:00pm · Sat 8:30am-3:00pm · Sun not stated (site lists 'Clinic Hours – All Branches Applied')",
+      "hours_source": "https://sydneysmilecare.com.au/contact-us/",
+      "billing": "Payment Options page: early access to superannuation (compassionate release) via SuperCare guidance for eligible patients, for implants, dentures, orthodontics and general treatments. No other billing claims found.",
+      "billing_source": "https://sydneysmilecare.com.au/payment-options/",
+      "email": null,
+      "email_source": null,
+      "address_note": "Contact page lists Campbelltown at Shop U026B, 200 Gilchrist Drive (source md lists Macarthur Square Medical & Dental Centre at Shop UL026B same centre - possible duplicate/different listing).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress (Kubio/Elementor)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Pacific Smiles Dental, Campbelltown": {
+      "website": "https://pacificsmilesdental.com.au/locations/campbelltown/",
+      "practitioners": [
+        {
+          "name": "Dr Sofia Sandhu",
+          "qualification": null,
+          "notes": "Named on the Campbelltown location page (news/'Meet Dr' posts); role/qualification not stated there"
+        },
+        {
+          "name": "Dr Sabrina Shahrin",
+          "qualification": null,
+          "notes": "Named on the Campbelltown location page (news/'Meet Dr' posts); role/qualification not stated there"
+        },
+        {
+          "name": "Dr Abha Verma",
+          "qualification": null,
+          "notes": "Named on the Campbelltown location page (news/'Meet Dr' posts); role/qualification not stated there"
+        },
+        {
+          "name": "Dr Ramandeep Kaur Bhullar",
+          "qualification": null,
+          "notes": "Named on the Campbelltown location page (news/'Meet Dr' posts); role/qualification not stated there"
+        },
+        {
+          "name": "Dr Adila Islam",
+          "qualification": null,
+          "notes": "Named on the Campbelltown location page (news/'Meet Dr' posts); role/qualification not stated there"
+        },
+        {
+          "name": "Dr Samara Al-Attabi",
+          "qualification": null,
+          "notes": "Named on the Campbelltown location page (news/'Meet Dr' posts); role/qualification not stated there"
+        },
+        {
+          "name": "Dr Chin Valsan",
+          "qualification": null,
+          "notes": "Named on the Campbelltown location page (news/'Meet Dr' posts); role/qualification not stated there"
+        }
+      ],
+      "practitioners_source": "https://pacificsmilesdental.com.au/locations/campbelltown/",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 8:30am-7:00pm · Fri 8:30am-6:00pm · Sat 8:30am-5:00pm · Sun 10:00am-4:00pm (public holiday hours may differ)",
+      "hours_source": "https://pacificsmilesdental.com.au/locations/campbelltown/",
+      "billing": "Health Funds page: preferred-provider arrangements with listed funds (names shown on page include nib, ahm, Medibank, CBHS Health, Bupa, HCF, Defence Health); claims processed on the spot with card. Payment Options page: payment plans for out-of-pocket costs over $1000 via participating dentists, direct debit plans, Afterpay and zipMoney. Site has a Child Dental Benefits Schedule page.",
+      "billing_source": "https://pacificsmilesdental.com.au/health-funds/ ; https://pacificsmilesdental.com.au/payment-options/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Primary Dental Campbelltown": {
+      "website": "https://www.primarydental.com.au/dental-centre/campbelltown/",
+      "practitioners": [
+        {
+          "name": "Dr Jacob Guindi",
+          "qualification": null,
+          "notes": "Listed with: oral surgery, restorative dentistry, general dentistry"
+        },
+        {
+          "name": "Dr Marina Nashed",
+          "qualification": null,
+          "notes": "Listed under 'Meet the Dentists at Campbelltown'"
+        },
+        {
+          "name": "Dr Mohammed Usman",
+          "qualification": null,
+          "notes": "Listed under 'Meet the Dentists at Campbelltown'"
+        },
+        {
+          "name": "Dr Mohsen Khoshamadi",
+          "qualification": null,
+          "notes": "Listed under 'Meet the Dentists at Campbelltown'"
+        },
+        {
+          "name": "Dr Rajwinder Kaur",
+          "qualification": null,
+          "notes": "Listed under 'Meet the Dentists at Campbelltown'"
+        },
+        {
+          "name": "Dr Sharath Chandru",
+          "qualification": null,
+          "notes": "Listed under 'Meet the Dentists at Campbelltown'"
+        },
+        {
+          "name": "Dr Simran Kaur",
+          "qualification": null,
+          "notes": "Listed under 'Meet the Dentists at Campbelltown'"
+        },
+        {
+          "name": "Troy Scott",
+          "qualification": null,
+          "notes": "Listed with 'Dentures - Dental prosthetics' (role title not stated as dentist)"
+        }
+      ],
+      "practitioners_source": "https://www.primarydental.com.au/dental-centre/campbelltown/",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 9:00am-5:00pm · Fri 9:00am-5:00pm · Sat 9:00am-5:00pm · Sun Closed · Public holidays Closed",
+      "hours_source": "https://www.primarydental.com.au/dental-centre/campbelltown/",
+      "billing": "As stated: 'accepts all health funds and is a preferred provider for Medibank, Defence Health, Smile, NIB First Choice and CBHS Health'; eligible children 0-17 under Medicare CDBS 'with eligible services bulk billed'; eligible DVA card holders and government dental vouchers welcome; payment options include Afterpay and Access My Super.",
+      "billing_source": "https://www.primarydental.com.au/dental-centre/campbelltown/",
+      "email": null,
+      "email_source": null,
+      "address_note": "Same street address (296 Queen Street) as 'Campbelltown Medical and Dental Centre' in the source md.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Royal Dental Care": {
+      "website": "https://www.royaldentalcare.com.au/dentist-in-campbelltown/",
+      "practitioners": [],
+      "practitioners_source": "https://www.royaldentalcare.com.au/our-team/",
+      "practitioners_note": "Group-wide 'Meet our staff' page lists ~40 dentists/staff across all Royal Dental Care locations with no per-location mapping, so none attributed to Campbelltown.",
+      "hours": "Mon-Fri 8:00am-8:00pm · Sat 8:00am-6:00pm · Sun & public holidays 8:00am-6:00pm · after hours by appointment only (footer hours on Campbelltown page; appear to be site-wide)",
+      "hours_source": "https://www.royaldentalcare.com.au/dentist-in-campbelltown/",
+      "billing": "Campbelltown page service/payment list includes 'CDBS', 'Government Vouchers' and 'Veteran Affairs'; footer shows 'We Accept:' logos; site has a Pricing Guide page. No explicit bulk billing/HICAPS wording captured.",
+      "billing_source": "https://www.royaldentalcare.com.au/dentist-in-campbelltown/",
+      "email": "admin@royaldentalcare.com.au",
+      "email_source": "https://www.royaldentalcare.com.au/dentist-in-campbelltown/ (mailto; team page also shows a variant misspelt 'admin@royaldetalcare.com.au')",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress (Elementor)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "A Plus Dental": {
+      "website": "https://aplusdental.net.au/",
+      "practitioners": [
+        {
+          "name": "Dr S. Anthony Kong",
+          "qualification": "BDS Syd",
+          "notes": "Principal dentist"
+        },
+        {
+          "name": "Dr Alice Im",
+          "qualification": "BDent Hons, BAdvSc Syd",
+          "notes": null
+        },
+        {
+          "name": "Dr Numa Syeda",
+          "qualification": "DMD Syd, BSc Hons",
+          "notes": null
+        }
+      ],
+      "practitioners_source": "https://aplusdental.net.au/meet-the-doctors/",
+      "hours": "Mon-Fri 9:00am-5:30pm · Sat 9:00am-12:30pm · Sun Closed",
+      "hours_source": "https://aplusdental.net.au/",
+      "billing": "Payment Plans page: zipMoney. CDBS page: states an eligible child receives up to $1,158 of basic dental treatments over 2 calendar years (as stated on site).",
+      "billing_source": "https://aplusdental.net.au/zipmoney/ ; https://aplusdental.net.au/child-dental-benefits-schedule-in-campbelltown/",
+      "email": "info@aplusdental.net.au",
+      "email_source": "https://aplusdental.net.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress (Divi)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Andrew Bui Dental Surgery": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "note": "Healthdirect profile (opened) lists only address, phone 02 4625 4854 and hours; no website link. Bing search for the clinic returned only directory listings (Healthdirect, HealthEngine, MapQuest, Dentist Central), no own website. Clinic name implies Dr Andrew Bui but no profile page with a name was opened.",
+      "web_check": null
+    },
+    "Available Dental Care — Dentist Campbelltown": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "note": "Search results list availabledentalcare.com.au as its site, but loading that domain redirects to boutiquedentalimplantsandcosmetics.com.au (Boutique Dental, 271 Queen St, 02 4602 1933), which does not mention Available Dental Care, 159 Queen St or 02 4601 3828. Relationship unconfirmed so no data copied; website left null.",
+      "web_check": null
+    },
+    "Campbelltown Medical and Dental Centre": {
+      "website": "https://www.campbelltownmedicalanddental.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Dentists service: Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 8:30am-5:00pm · Fri 8:30am-5:00pm · Sat 9:00am-5:00pm · Sun not stated",
+      "hours_source": "https://www.campbelltownmedicalanddental.com.au/opening-hours/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "note": "Centre site lists 'Dentists' as a service with phone (02) 4637 2330 and its 'Dentists' menu links to a 'Primary Dental' Campbelltown page (same 296 Queen St address and number as the Primary Dental Campbelltown entry). No dentists named on the centre site. Site banner '100% Bulk Billing GP Consults' refers to GP consults, not dental, so not recorded as dental billing.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Macarthur Dental": {
+      "website": "https://macarthurdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Helen Nguyen",
+          "qualification": null,
+          "notes": "Principal dentist named on About page ('Dr Helen Nguyen's dental practice'); general, preventative, reconstructive and cosmetic dentistry"
+        }
+      ],
+      "practitioners_source": "https://macarthurdental.com.au/about-us",
+      "hours": "Mon 9am-6pm · Tue 9am-6pm · Wed Contactable only · Thu 9am-6pm · Fri 9am-5pm · Sat 9am-1pm (1st Sat of the month) · Sun not stated. CONFLICT: source md/Healthdirect lists Mon-Tue and Thu-Fri 9am-6pm, Sat 9am-2pm, Wed and Sun closed.",
+      "hours_source": "https://macarthurdental.com.au/",
+      "billing": "FAQ: 'we can claim your health fund rebate on the spot' so patient pays the gap; accepts cash, EFTPOS, VISA, Mastercard, AMEX.",
+      "billing_source": "https://macarthurdental.com.au/faqs",
+      "email": "reception@macarthurdental.com.au",
+      "email_source": "https://macarthurdental.com.au/ (printed on page; mailto link is URL-encoded)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Grav CMS",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Marketfair Dental Care": {
+      "website": "https://marketfairdentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Aaron Chin",
+          "qualification": null,
+          "notes": "Listed as Dental Surgeon"
+        },
+        {
+          "name": "Dr Chau Do",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Suma Thummanapelly",
+          "qualification": null,
+          "notes": "Listed as Dentist"
+        },
+        {
+          "name": "Dr Sugam Bhandari",
+          "qualification": null,
+          "notes": "Listed on 'Meet your dental team' page; role not stated"
+        },
+        {
+          "name": "Dr Raja Nambiar",
+          "qualification": null,
+          "notes": "Listed on 'Meet your dental team' page; role not stated"
+        },
+        {
+          "name": "Dr Cailu Ke",
+          "qualification": null,
+          "notes": "Listed on 'Meet your dental team' page; role not stated"
+        },
+        {
+          "name": "Dr Kevin Kim",
+          "qualification": null,
+          "notes": "Listed on 'Meet your dental team' page; role not stated"
+        },
+        {
+          "name": "Dr Jennifer Cam",
+          "qualification": null,
+          "notes": "Listed on 'Meet your dental team' page; role not stated"
+        }
+      ],
+      "practitioners_source": "https://marketfairdentalcare.com.au/our-team/",
+      "hours": "Mon-Fri 8:30am-5:30pm · Sat 8:30am-4:30pm · Sun 8:30am-3:30pm ('open 7 days a week')",
+      "hours_source": "https://marketfairdentalcare.com.au/",
+      "billing": "FAQ: 'Children eligible under the CDBS are bulk billed'; 'We accept all Australian health funds that include dental cover'; direct providers for BUPA, GMF, GMBHA and CBHS; EFTPOS and major credit cards; HICAPS, MBF, Medibank Private, HCF and all major health funds; part of the nib First Choice Network.",
+      "billing_source": "https://marketfairdentalcare.com.au/",
+      "email": "team@marketfairdentalcare.com.au",
+      "email_source": "https://marketfairdentalcare.com.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress (Divi)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "web_check_note": "robots.txt lists ~137 disallowed legacy scrapers (none are the target AI agents and not '*')"
+    },
+    "Options Dental Care — Campbelltown": {
+      "website": "https://www.optionsdentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Edmond Au Yeung",
+          "qualification": "Graduated University of Sydney 1999",
+          "notes": "Principal dentist since 2003 (took over Dr Ken Lai's practice; Dr Lai described as retired)"
+        }
+      ],
+      "practitioners_source": "https://www.optionsdentalcare.com.au/about-us.html",
+      "hours": "Weekdays 9am-6pm · Closed Wednesdays and weekends (i.e. Mon, Tue, Thu, Fri 9am-6pm; Wed/Sat/Sun closed)",
+      "hours_source": "https://www.optionsdentalcare.com.au/contact.html",
+      "billing": "Payment Plans page: 'multiple payment options and plans'; buy now, pay later with PayPal (4 instalments over 6 weeks). No health fund/CDBS claims found.",
+      "billing_source": "https://www.optionsdentalcare.com.au/payment-plans.html",
+      "email": "info@optionsdentalcare.com.au",
+      "email_source": "https://www.optionsdentalcare.com.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Queen Street Dental Care": {
+      "website": "https://www.queenstdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Nina Le",
+          "qualification": null,
+          "notes": "Named in the site's embedded Google-reviews header ('Drs Nina Le and Alan Hoang') and in reviews; no team page"
+        },
+        {
+          "name": "Dr Alan Hoang",
+          "qualification": null,
+          "notes": "Named in the site's embedded Google-reviews header; no team page. Clinic page says 'three dentists on staff' (third not named)"
+        }
+      ],
+      "practitioners_source": "https://www.queenstdental.com.au/",
+      "hours": "Mon 8:00am-6:00pm · Tue 8:00am-6:30pm · Wed 8:00am-5:00pm · Thu 8:00am-6:30pm · Fri 8:00am-6:30pm · Sat 8:00am-3:00pm · Sun Closed",
+      "hours_source": "https://www.queenstdental.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@queenstdental.com.au",
+      "email_source": "https://www.queenstdental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Centric Dental Views": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "note": "No own website found. Bing search surfaced only directories/Facebook; centricgp.com.au (GP clinic at 4 Hyde Parade) was opened and has no dental content. Healthdirect profile gives only address/phone/hours.",
+      "web_check": null
+    },
+    "Macarthur Square Medical & Dental Centre": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "note": "No own website found; search returned only the Macarthur Square mall site and directories. Not enriched. (Contact page of Sydney Smile Care lists a Campbelltown branch at the same centre, Shop U026B - possibly related, unconfirmed.)",
+      "web_check": null
+    },
+    "Park Central Dental": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "note": "No own website found. Yellow Pages listing (opened) shows only address and phone; no names, hours, email or billing.",
+      "web_check": null
+    },
+    "Robert Urquhart Dental Surgery": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "note": "No own website found; search returned only directories. Not enriched.",
+      "web_check": null
+    },
+    "Vue Dental Care": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "note": "No own website found; search returned only directories (MapQuest, Localsearch, Yelp). Not enriched. Source md lists HealthEngine/Yellow Pages as sources (prosthodontics).",
+      "web_check": null
+    }
+  }
+}

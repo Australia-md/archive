@@ -1,0 +1,66 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Dr S Crowley's Dental Surgery": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Sally Crowley",
+          "qualification": null,
+          "notes": "Listed as Dentist on HealthEngine practitioner profile at 425 Sydney Road, Balgowlah"
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/balgowlah/dr-sally-crowley/p33259",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "No official clinic website found in search results. HealthEngine lists the practitioner under 'The Practice Sydney' at 425 Sydney Road (same address as md) without opening hours. Cleanbill listing shows no hours. Healthdirect profile not read (browser denied page-read on healthdirect.gov.au).",
+      "web_check": null
+    },
+    "Balgowlah Family Dental Practice": {
+      "website": "https://balgowlahdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Mario David",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Isadora Barbisan",
+          "qualification": "Graduated in Brazil 2006; Orthodontics specialisation completed 2010 (as stated on site)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Da Jeong Jee",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Helen Chun",
+          "qualification": null,
+          "notes": "Dentist; conservative care, aesthetic dentistry, root canal treatments"
+        }
+      ],
+      "practitioners_source": "https://balgowlahdental.com.au/our-team/",
+      "hours": "Mon 9:00am-5:30pm · Tue 8:30am-5:30pm · Wed 8:30am-5:30pm · Thu 8:30am-5:30pm · Fri 8:30am-5:00pm · Sat 9:00am-3:00pm · Sun Closed (site: please call for after-hours availability)",
+      "hours_source": "https://balgowlahdental.com.au/contact/",
+      "billing": "Our-team page: 'All health funds accepted, including Bupa, Medibank, HCF and NIB'; 'Upfront quotes before every treatment'; site menu also has a Child Dental Benefits item.",
+      "billing_source": "https://balgowlahdental.com.au/our-team/",
+      "email": "balgowlahdental@gmail.com",
+      "email_source": "https://balgowlahdental.com.au/contact/",
+      "notes": "Site Sat opens 9:00am; existing md says 8:30am.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

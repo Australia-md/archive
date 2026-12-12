@@ -1,0 +1,438 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Cao Nguyen Dental Surgery": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Cao Hoang Nguyen",
+          "qualification": null,
+          "notes": "Named as the dentist on the Dentist.com.au profile"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/dr-cao-hoang-nguyen-dentist/A21017061",
+      "hours": "Mon 9:15am-5:00pm · Tue 9:15am-5:00pm · Wed 9:15am-5:00pm · Thu 10:00am-1:00pm · Fri 9:15am-5:00pm · Sat 9:15am-5:00pm · Sun not listed",
+      "hours_source": "https://www.dentist.com.au/dentist-detail/dr-cao-hoang-nguyen-dentist/A21017061",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official website found. Healthdirect record (in source md) lists Mon-Wed, Fri-Sat 9:15am-5:00pm and Thu not listed; Dentist.com.au lists Thu 10:00am-1:00pm. HealthEngine profile has no hours/billing/email."
+    },
+    "Bill Trung Binh TA & Associates Dental Surgery": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official website found in search; only directory listings (Healthdirect, Chamber of Commerce, Hotfrog, Cybo). No practitioner names, billing or email confirmed beyond the business name."
+    },
+    "Dr Vincent Phung's Dental Surgery": {
+      "website": "https://www.brightdentalcabra.com/",
+      "practitioners": [
+        {
+          "name": "Dr Vincent Phung",
+          "qualification": "BDS (USyd)",
+          "notes": "Principal dentist; practising for 30+ years; clinic established 1989"
+        },
+        {
+          "name": "Dr Chris Tran",
+          "qualification": "B Dent (Syd Uni)",
+          "notes": "Listed as Dr Christopher Tran on practice information page"
+        },
+        {
+          "name": "Dr Emily Fung",
+          "qualification": "BDS (JCU), PG Dip Oral Implants (ACDP)",
+          "notes": null
+        },
+        {
+          "name": "Dr David Yam",
+          "qualification": "BDS (Syd Uni)",
+          "notes": null
+        },
+        {
+          "name": "Dr Natalie La",
+          "qualification": "BDSc Hons (UQ)",
+          "notes": null
+        },
+        {
+          "name": "Dr Paula Vu",
+          "qualification": "B Dent (Syd Uni)",
+          "notes": null
+        }
+      ],
+      "practitioners_source": "https://www.brightdentalcabra.com/team",
+      "hours": "Mon-Fri 9:00am-6:00pm (closed 1-2pm for lunch) · Sat 8:30am-5:00pm · Sun Closed (Sunday and public holidays)",
+      "hours_source": "https://www.brightdentalcabra.com/practice-information",
+      "billing": "Accepts all health funds; preferred providers with Medibank Private and Bupa; sees patients with NSW Health vouchers; treats children on the Child Dental Benefit Scheme; for patients without private health insurance initial consultation fee starts from $30 (not including x-rays).",
+      "billing_source": "https://www.brightdentalcabra.com/practice-information",
+      "email": "bright_dental@hotmail.com",
+      "email_source": "https://www.brightdentalcabra.com/practice-information",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Website trades as Bright Dental Clinic (same address 119B John St, same phone). Healthdirect (source md) lists Mon-Fri 9-6, Sat 8:30-5, Sun not listed; website says lunch closure 1-2pm weekdays and Sunday closed. Website's robots.txt lists many AI user-agents (GPTBot, ClaudeBot, anthropic-ai, CCBot etc.) in the * group with path-only Disallow rules, so not a block. No Disallow: / found."
+    },
+    "Cabramatta Dental Care": {
+      "website": "https://cabramattadentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ben Nguyen",
+          "qualification": null,
+          "notes": "Named on practice homepage"
+        },
+        {
+          "name": "Dr EJ Trinh",
+          "qualification": null,
+          "notes": "Named on practice homepage"
+        },
+        {
+          "name": "Dr Edwin He",
+          "qualification": null,
+          "notes": "Named on practice homepage"
+        },
+        {
+          "name": "Dr Felix To",
+          "qualification": null,
+          "notes": "Named on practice homepage"
+        },
+        {
+          "name": "Dr Brian Tran",
+          "qualification": null,
+          "notes": "Named on practice homepage"
+        },
+        {
+          "name": "Dr Tanya Huynh",
+          "qualification": null,
+          "notes": "Named on practice homepage"
+        },
+        {
+          "name": "Dr Derrick Zheng",
+          "qualification": null,
+          "notes": "Named on practice homepage"
+        },
+        {
+          "name": "Dr Jonathan Tran",
+          "qualification": null,
+          "notes": "Named on practice homepage"
+        },
+        {
+          "name": "Dr Huong Nguyen",
+          "qualification": null,
+          "notes": "Named on practice homepage"
+        }
+      ],
+      "practitioners_source": "https://cabramattadentalcare.com.au/",
+      "hours": "Mon-Fri 8:30am-5:30pm · Sat 8:30am-4:30pm · Sun 8:30am-3:00pm",
+      "hours_source": "https://cabramattadentalcare.com.au/contact-us/",
+      "billing": "FAQ: eligible children aged 2-17 under the Child Dental Benefits Schedule are bulk billed; accepts all Australian health funds that include dental cover, with no-gap general dental treatments for patients with private health insurance; direct providers for BUPA, GMF, GMBHA and CBHS; EFTPOS and all major credit cards accepted.",
+      "billing_source": "https://cabramattadentalcare.com.au/faqs/",
+      "email": "cabramattadentalcare@gmail.com",
+      "email_source": "https://cabramattadentalcare.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Robots.txt has path-only disallows (/wp-admin/, /category/, /author/, year paths). Theme: Divi Child Theme. FAQ says open 7 days a week."
+    },
+    "Dr Phillip Ly Dental Surgery": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Phillip Ly",
+          "qualification": null,
+          "notes": "Named as dentist on the HealthEngine and Dentist.com.au profiles; HealthEngine lists the practice as '1/54 John Street Dental Surgery'"
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/cabramatta/dr-phillip-ly/p33481",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official website found. HealthEngine profile has no opening hours/billing/email; Healthdirect hours in source md retained."
+    },
+    "Health Plus Medical Centre - Cabramatta": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official website found; only Healthdirect, NSW Health Play Safe and HealthEngine medical-centre listings (no dentist names, billing or email). Appears to be a medical centre with a dental listing."
+    },
+    "No Gaps Dental - Cabramatta": {
+      "website": "https://www.nogapsdental.com/location/dentist-cabramatta/",
+      "practitioners": [
+        {
+          "name": "Dr David Chan",
+          "qualification": null,
+          "notes": "Dentist; crowns, emergency dentist; speaks English, Cantonese"
+        },
+        {
+          "name": "Dr Jennifer Saculo",
+          "qualification": null,
+          "notes": "Dentist; kids and preventative dentistry; says 20+ years in general dentistry; speaks English, Filipino (Tagalog)"
+        },
+        {
+          "name": "Dr Tina Nguyen",
+          "qualification": null,
+          "notes": "Named on the Cabramatta clinic page and on Dentist.com.au"
+        }
+      ],
+      "practitioners_source": "https://www.nogapsdental.com/location/dentist-cabramatta/",
+      "hours": "Mon-Fri 8:00am-6:00pm · Sat 8:00am-6:00pm · Sun not listed (site says open 6 days a week, Monday to Saturday)",
+      "hours_source": "https://www.nogapsdental.com/location/dentist-cabramatta/",
+      "billing": "Chain payment-plans page: in-clinic payment plans for many services including Orthodontics and Clear Aligners; supports SuperCare for eligible patients; third-party payment options through Fund My Dental; can combine with health fund rebate. Brand promotes a 'No Gaps Guarantee' and a Health Insurance page (not opened).",
+      "billing_source": "https://www.nogapsdental.com/payment-plans/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Chain site (nogapsdental.com, 18 locations); email not printed on the location page. llms.txt returned 200 with a markdown file ('Generated by All in One SEO'). SEO plugin: All in One SEO Pro. Site hours Mon-Fri 8-6 vs Healthdirect Mon-Fri 8:00am-5:30pm (source md)."
+    },
+    "Cabramatta Dental Studio": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Andrew Ip",
+          "qualification": null,
+          "notes": "Named on Dentist.com.au practice listing"
+        },
+        {
+          "name": "Dr Rodman Ip",
+          "qualification": null,
+          "notes": "Named on Dentist.com.au practice listing"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/cabramatta-dental-studio/A11005160",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official website found; names taken from the Dentist.com.au search-result snippet (listing page not opened). Hours/billing/email not confirmed beyond Healthdirect record in source md."
+    },
+    "Hua Van Huan & Associates": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Hua Huan",
+          "qualification": null,
+          "notes": "HealthEngine profile title 'Dr Hua Huan, Dentist'; Dentist.com.au lists 'Dr Van H Huan', General Dentist, Cabramatta NSW 2166 or Lane Cove NSW 2066"
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/cabramatta/dr-hua-huan/p33493",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official website found. Name differs between HealthEngine (Dr Hua Huan) and Dentist.com.au (Dr Van H Huan, https://www.dentist.com.au/general-dentist/dr-van-huan/C11007439); profile pages not opened, names from search-result titles."
+    },
+    "Park Road Dental - Cabramatta": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official website found; only directory listings (Healthdirect, Dentist.com.au, MapQuest, dentist360). No names, billing or email confirmed."
+    },
+    "Dr The-Hung Tran Dental Surgery": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr The-Hung Tran",
+          "qualification": "General Dentist",
+          "notes": "Described as General Dentist on Dentist.com.au; also on HealthEngine as 'Dr The-Hung Tran, Dentist'"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/general-dentist/dr-the-hung-tran/C11001944",
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official website found; role taken from Dentist.com.au search-result snippet (profile page not opened)."
+    },
+    "Sydney Smile Care - Cabramatta": {
+      "website": "https://sydneysmilecare.com.au/cabramatta-dentist/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 8:30am-3:00pm · Sun not listed",
+      "hours_source": "https://sydneysmilecare.com.au/contact-us/",
+      "billing": "Payment Options page: for eligible patients, early access to superannuation may assist in covering the cost of dental implants, dentures, orthodontics and general dental treatments, with SuperCare offering Compassionate Release of Superannuation guidance. No health fund, HICAPS or bulk billing claim printed on the page.",
+      "billing_source": "https://sydneysmilecare.com.au/payment-options/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours are stated as 'Clinic Hours - All Branches Applied' on the contact page. Practice says operating since 1988 with a multilingual team (English, Chinese, Korean, Vietnamese, Arabic, Punjabi). No practitioner names or enquiry email found on pages opened. WordPress/Elementor + Kubio footer. robots.txt only disallows /old."
+    },
+    "Dovan Dental - Cabramatta": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "No official website found; only directory listings (Healthdirect, Dentist.com.au, HealthShare as 'Dovan Dental Practice', MapQuest). No names, billing or email confirmed."
+    },
+    "Odontologie Dental Care": {
+      "website": "https://odontologie.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr George Sakoutis",
+          "qualification": "BDS (Syd)",
+          "notes": "Principal Dentist; practised in Lansvale since 1988"
+        },
+        {
+          "name": "Dr Jos Laramie",
+          "qualification": "BDent (Hons) (Syd), BSc",
+          "notes": "Dental Surgeon"
+        },
+        {
+          "name": "Dr Joseph Nguyễn",
+          "qualification": "BSc, DMD",
+          "notes": "Dental Surgeon"
+        },
+        {
+          "name": "Dr Dennis Lam",
+          "qualification": "DMD (USyd), BSc (USyd)",
+          "notes": "Dental Surgeon"
+        },
+        {
+          "name": "Dr Cameron Ma",
+          "qualification": "DMD (USyd), BSc (USyd)",
+          "notes": "Dental Surgeon"
+        }
+      ],
+      "practitioners_source": "https://odontologie.com.au/about-us/our-team/",
+      "hours": "Mon-Fri 9:00am-6:00pm · Sat 9:00am-2:00pm · Sun Closed",
+      "hours_source": "https://odontologie.com.au/contact/",
+      "billing": "Website states 'All health funds accepted' / 'We accept all major health funds'; search-result snippet for the site's Cabramatta area page mentions kids' care with the CDBS. A Payment Plans page exists on the site (not opened).",
+      "billing_source": "https://odontologie.com.au/about-us/our-team/",
+      "email": "info@odontologie.com.au",
+      "email_source": "https://odontologie.com.au/contact/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site addresses the clinic as 329 Hume Hwy, LANSVALE NSW 2166 (Healthdirect/source md say Cabramatta). Hours conflict: Healthdirect (source md) Mon-Thu 9-6, Fri 9-5, Sat 9-1; website Mon-Fri 9-6, Sat 9-2, Sun Closed. Site says part of a 'Group' (name not shown in page text). robots.txt is a minimal 'User-agent: *' file with no AI-bot blocks. No wp-json or generator tag found."
+    },
+    "Leap Ahead Dental": {
+      "website": "https://leapaheaddental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Leap Son",
+          "qualification": "BDS",
+          "notes": "Principal dentist; qualification per existing source md (practice website)"
+        }
+      ],
+      "practitioners_source": "https://leapaheaddental.com.au/about-us/",
+      "hours": "Mon-Fri 9:00am-5:00pm · Sat by appointment only · Sun not listed",
+      "hours_source": "https://leapaheaddental.com.au/contact-us/",
+      "billing": "Homepage: 'Gap-Free Check Up and Clean for New Patients'; 'Your child may be eligible for Child Dental Benefit Schedule' (free dental care banner).",
+      "billing_source": "https://leapaheaddental.com.au/",
+      "email": "drleapson@gmail.com",
+      "email_source": "https://leapaheaddental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site has team pages for Casey Huynh, Thida Ros, Celina and Kearyu Lay (roles not confirmed; not listed as practitioners). robots.txt only disallows /wp-admin/."
+    },
+    "Tripitaka Dental": {
+      "website": "https://www.tripitakadental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Theresa Lam",
+          "qualification": "Bachelor of Dental Surgery, University of Sydney; Graduate Diploma in Clinical Dentistry (Oral Implants), University of Sydney; Graduate Diploma in Clinical Dentistry (Prosthodontics), King's College London",
+          "notes": "Principal dentist and director; qualifications per existing source md (practice website); not re-read this run"
+        }
+      ],
+      "practitioners_source": "https://www.tripitakadental.com.au/about-us",
+      "hours": "Mon 9:30am-5:30pm · Tue 9:30am-5:30pm · Wed 9:30am-5:30pm · Thu 9:30am-5:30pm · Fri 9:30am-1:30pm · Sat 9:30am-2:30pm · Sun 9:30am-2:30pm",
+      "hours_source": "https://www.tripitakadental.com.au/contact",
+      "billing": "Financial Info page: offers SuperCare (early release of superannuation), Afterpay (four interest-free instalments), Humm and EziPay payment options and lists accepted health funds (fund names not read); tiered treatment plans with full cost transparency.",
+      "billing_source": "https://www.tripitakadental.com.au/financial-info",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "CCBot",
+          "Bytespider"
+        ],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No enquiry email printed on the contact page (contact form, phone, SMS/WhatsApp 0424 538 368 only). Site paths (/thedentalsitecontent/) suggest a hosted dental-website platform but no generator tag was found, so CMS recorded as Not identified. robots.txt: explicitly allows GPTBot, OAI-SearchBot, Google-Extended, PerplexityBot, ClaudeBot, anthropic-ai (crawl-delay 10); CCBot and Bytespider have Disallow: /. llms.txt is a real markdown file (200). /wp-json returned 403. Healthdirect hours not in source md; website hours used."
+    }
+  }
+}

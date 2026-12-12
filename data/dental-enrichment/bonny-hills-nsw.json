@@ -1,0 +1,72 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Port Smiles Dental - Bonny Hills": {
+      "website": "https://www.portsmiles.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Sagnik Sengupta",
+          "qualification": "Bachelor of Dental Surgery (University of Adelaide)",
+          "notes": "Principal Dentist and founder of Port Smiles (practice-wide team page; site does not say which are based at Bonny Hills vs Port Macquarie)"
+        },
+        {
+          "name": "Dr Mayukh (Neil) Sengupta",
+          "qualification": "Bachelor of Dental Science (Charles Sturt University)",
+          "notes": "Dentist (practice-wide team page; site does not say which are based at Bonny Hills vs Port Macquarie)"
+        },
+        {
+          "name": "Dr Kevin Tran",
+          "qualification": "Doctor of Dental Surgery (University of Melbourne)",
+          "notes": "Dentist (practice-wide team page; site does not say which are based at Bonny Hills vs Port Macquarie)"
+        },
+        {
+          "name": "Dr Theresa Ha",
+          "qualification": "Doctor of Dental Medicine (University of Sydney)",
+          "notes": "Dentist (practice-wide team page; site does not say which are based at Bonny Hills vs Port Macquarie)"
+        },
+        {
+          "name": "Dr Chi Vu",
+          "qualification": "Doctor of Dental Surgery (University of Melbourne)",
+          "notes": "Dentist (practice-wide team page; site does not say which are based at Bonny Hills vs Port Macquarie)"
+        },
+        {
+          "name": "Dr Sunny Jo",
+          "qualification": "Doctor of Dental Surgery (University of Melbourne)",
+          "notes": "Dentist (practice-wide team page; site does not say which are based at Bonny Hills vs Port Macquarie)"
+        },
+        {
+          "name": "Dr Neil Shin",
+          "qualification": "Doctor of Dental Surgery (University of Melbourne)",
+          "notes": "Dentist (practice-wide team page; site does not say which are based at Bonny Hills vs Port Macquarie)"
+        },
+        {
+          "name": "Karen Peach",
+          "qualification": "Bachelor of Oral Health (University of Sydney)",
+          "notes": "Dental Hygienist (practice-wide team page; site does not say which are based at Bonny Hills vs Port Macquarie)"
+        },
+        {
+          "name": "Erica Ventura",
+          "qualification": "Bachelor of Oral Health (Charles Sturt University)",
+          "notes": "Dental Hygienist (practice-wide team page; site does not say which are based at Bonny Hills vs Port Macquarie)"
+        }
+      ],
+      "practitioners_source": "https://www.portsmiles.com.au/meet-our-team",
+      "hours": "Bonny Hills: Mon 8AM-5PM \u00b7 Tue 8AM-5PM \u00b7 Wed 8AM-5PM \u00b7 Thu 8AM-5PM \u00b7 Fri 8AM-5PM \u00b7 Sat Closed \u00b7 Sun Closed",
+      "hours_source": "https://www.portsmiles.com.au/contact-us",
+      "billing": "Health Funds page: maximum benefits on first visit for new patients with private health insurance dental cover. Payment Plans page: Denticare accredited provider (interest free direct debit plan), Afterpay, Zip Pay. Site menu lists 'Children's Dentistry/ CDBS'. No bulk billing claim found.",
+      "billing_source": "https://www.portsmiles.com.au/health-fund ; https://www.portsmiles.com.au/payment-plans",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours conflict: source .md (Healthdirect) lists Tue-Fri 9:00am-5:00pm for Bonny Hills; clinic website contact page lists Mon-Fri 8AM-5PM, Sat/Sun closed. Contact page has an enquiry form only, no printed email. robots.txt: 'User-agent: *' with Content-Signal search yes, ai-input yes, ai-train yes, no Disallow. /llms.txt is a real 200 text/plain file. No generator meta and no /wp-content/; platform not identified."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Paul's Denture Studio": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": "paulsdenturestudio@gmail.com",
+      "email_source": "https://www.yellowpages.com.au/blackalls-park-nsw/bpp/pauls-denture-studio-581048616 (Email Business mailto link on directory listing)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official website found. Yellow Pages listing gives no hours, billing or practitioner names (a review mentions a person called Paul, not a verified practitioner name)."
+    }
+  }
+}

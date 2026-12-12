@@ -1,0 +1,32 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Denture Designs": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Mr Sandro Della Croce",
+          "qualification": "Dental Prosthetist",
+          "notes": "Listed as the practitioner at Denture Designs on HealthShare"
+        }
+      ],
+      "practitioners_source": "https://www.healthshare.com.au/practices/denture-designs/51459-billinudgel-2483/",
+      "hours": null,
+      "hours_source": null,
+      "billing": "HealthShare listing shows HICAPS (as stated on the listing; no other billing claims found)",
+      "billing_source": "https://www.healthshare.com.au/practices/denture-designs/51459-billinudgel-2483/",
+      "email": "denturedesigns1@gmail.com",
+      "email_source": "https://www.yellowpages.com.au/billinudgel-nsw/bpp/denture-designs-580268278 (FAQ on directory listing; generic gmail address)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official clinic website found (Yellow Pages 'Visit Website' only points to a TrueLocal listing). Yellow Pages shows phone (02) 7272 1574, differing from source .md (02) 6680 5002 (Facebook/Yelp snippets show 6680 5002); not opened. Hours not found."
+    }
+  }
+}

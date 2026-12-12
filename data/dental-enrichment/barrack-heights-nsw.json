@@ -1,0 +1,47 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Shellharbour Dentists": {
+      "website": "https://shellharbourdentist.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Mohit Tolani",
+          "qualification": "Dentistry degree, Griffith University; Master of Public Health; Master of Health Management; Fellowship in Implant Dentistry (ICOI)",
+          "notes": "Leads the dental team"
+        },
+        {
+          "name": "Dr Pat Pandey",
+          "qualification": null,
+          "notes": "Listed as a dentist at Shellharbour Dentists"
+        },
+        {
+          "name": "Dr Maryam Kalo",
+          "qualification": null,
+          "notes": "Listed as a dentist at Shellharbour Dentists"
+        },
+        {
+          "name": "Dr Narayan Oli",
+          "qualification": null,
+          "notes": "Listed as a dentist at Shellharbour Dentists"
+        }
+      ],
+      "practitioners_source": "https://shellharbourdentist.com.au/meet-the-team",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-5:00pm · Fri 8:00am-5:00pm · Sat 8:00am-4:00pm · Sun Closed",
+      "hours_source": "https://shellharbourdentist.com.au/meet-the-team",
+      "billing": "Our Fees page: published fee guide with first-visit check-up caps (adults $250, children $150; without OPG, $200 with OPG where clinically appropriate); says fees, private health benefits and third-party payment arrangements vary. Site menu lists payment options Afterpay, Total Lifestyle Credit, MediPay and Zip.",
+      "billing_source": "https://shellharbourdentist.com.au/our-fees",
+      "email": null,
+      "email_source": null,
+      "notes": "Hours conflict: clinic site header lists Mon-Fri 8am-5pm, Sat 8am-4pm, Sun Closed; the source md says the website listed Saturday by appointment only and Dentist.com.au listed Mon-Fri 9am-7pm and Sat 9am-4pm (dentist.com.au not re-opened). No email printed on pages read. CMS not identified (no generator, no wp-content, wp-json 404).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

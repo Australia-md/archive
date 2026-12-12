@@ -1,0 +1,321 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Aesthetic Dental Clinic Camden": {
+      "website": "https://aestheticdentalclinic.com.au/location/camden-clinic/",
+      "practitioners": [
+        {
+          "name": "Dr Nicole",
+          "qualification": null,
+          "notes": "Listed as Dentist (first name only; group team page, not Camden-specific)"
+        },
+        {
+          "name": "Dr Jelena",
+          "qualification": null,
+          "notes": "Listed as Dentist (first name only; group team page)"
+        },
+        {
+          "name": "Dr Rebecca",
+          "qualification": null,
+          "notes": "Listed as Dentist (first name only; group team page)"
+        },
+        {
+          "name": "Dr Anthony",
+          "qualification": "Specialist Oral & Maxillofacial Surgeon",
+          "notes": "Group team page"
+        },
+        {
+          "name": "Elias",
+          "qualification": "Dental Prosthetist",
+          "notes": "Group team page"
+        }
+      ],
+      "practitioners_source": "https://aestheticdentalclinic.com.au/about-us/our-team/",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Team page: 'preferred Medibank Denture Provider' and 'We also accept all other major health funds'; site banners advertise 'Smile now, pay later with Afterpay' and '15 months interest free financing available'.",
+      "billing_source": "https://aestheticdentalclinic.com.au/about-us/our-team/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Multi-location group site (Aesthetic Dental and Denture Clinic: Camden, Tamworth, Goulburn); team page is not location-specific and gives first names only. No opening hours or enquiry email printed on location or contact page (contact form + phone only). robots.txt only disallows /wp-admin/."
+    },
+    "Camden Dental Centre": {
+      "website": "https://www.camdendental.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8:30am-5:30pm · Tue 8:30am-7:00pm · Wed 8:30am-7:00pm · Thu 8:30am-5:30pm · Fri 8:30am-5:00pm · Sat 8:00am-1:00pm · Sun not listed",
+      "hours_source": "https://www.camdendental.com.au/",
+      "billing": "Payment Options page: cash, EFTPOS, Mastercard and Visa; HICAPS (claim directly through all registered Australian private health funds, gap only to pay); Medicare CDBS for eligible children aged 2-17; interest-free payment plans offered through a third-party provider; payment required on the day of service.",
+      "billing_source": "https://www.camdendental.com.au/patient-info/payment-options/",
+      "email": "reception@camdendental.com.au",
+      "email_source": "https://www.camdendental.com.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No practitioner names found on homepage or payment page; no team page link in site navigation (nav: Welcome, Patient Info, Technology, Contact). robots.txt has an empty Disallow (allows all)."
+    },
+    "Camden Dental Surgery": {
+      "website": "https://www.camdendentalsurgery.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Loukia Georgiou",
+          "qualification": "BDS (SYD)",
+          "notes": "Principal dentist and owner; graduated University of Sydney 1992"
+        },
+        {
+          "name": "Dr Jonothan Louie",
+          "qualification": "BDS (SYD)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Charlie Rowda",
+          "qualification": "BSc (Hons) B Dent (SYD) DClin Dent (Pros) (MELB)",
+          "notes": "Specialist Prosthodontist (as shown on website); available every Saturday"
+        },
+        {
+          "name": "Dr Harry Pericleous",
+          "qualification": "BDS (QLD)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Sudhagar Sivabalan",
+          "qualification": "BDS (SYD)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Theodore Pericleous",
+          "qualification": "Bachelor of Science (USYD), Doctor of Dental Medicine",
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.camdendentalsurgery.com.au/team",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:30am-5:00pm · Thu 8:30am-5:00pm · Fri 8:30am-5:00pm · Sat 8:30am-2:00pm (by appointment) · Sun not listed · Public holidays Closed",
+      "hours_source": "https://www.camdendentalsurgery.com.au/contact",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No billing/fund information or enquiry email printed on contact or team pages (contact form only). Source md says Mon-Fri 8:30-5, weekends not confirmed; website adds Sat 8:30-2 by appointment. Squarespace robots.txt lists many AI user-agents in the * group with path-only Disallow rules, so no Disallow: / block. Banner on contact page: patients wanting Dr Georgiou or Dr Rowda should call 4655 6191."
+    },
+    "Camden Family Dental (Healthdirect listing: The Warren Dental Practice)": {
+      "website": "https://camdenfamilydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Chirag Bhingaradiya",
+          "qualification": "Bachelor of Dental Surgery (Rajiv Gandhi University, 2011)",
+          "notes": "Dentist; principal dentist at Camden Family Dental per website"
+        },
+        {
+          "name": "Dr Donna Parungao-Daniels",
+          "qualification": "Bachelor of Medical Science (Class 1 honours, Sydney University); Doctor of Dental Surgery (Melbourne University)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Amber Safdar",
+          "qualification": null,
+          "notes": "Role not stated beyond dentist profile; passed Australian Dental Council examinations"
+        }
+      ],
+      "practitioners_source": "https://camdenfamilydental.com.au/our-team/",
+      "hours": "Mon-Fri 8:30am-5:30pm · Sat Closed · Sun Closed",
+      "hours_source": "https://camdenfamilydental.com.au/contact-us/",
+      "billing": "Homepage Payment Plans section: HICAPS for all health fund claims, EFTPOS, interest-free finance payment plans and ZIP Pay.",
+      "billing_source": "https://camdenfamilydental.com.au/",
+      "email": "warrendentists@gmail.com",
+      "email_source": "https://camdenfamilydental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Email domain reflects the earlier 'Warren Dentists' name (Healthdirect lists The Warren Dental Practice). Website footer shows 'Copyright 2022' and homepage address typo 'NSW 2750' (postcode 2570 elsewhere). Hours match source md (Sunday now stated Closed). robots.txt empty Disallow (allows all)."
+    },
+    "Camden Orthodontics and Dental Specialists (Smiles Group)": {
+      "website": "https://www.smilesgroup.com/where/camden-orthodontics-and-dental-specialists",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": "reception@smilesgroup.com",
+      "email_source": "https://www.smilesgroup.com/where/camden-orthodontics-and-dental-specialists",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Smiles Group site; Camden location page gives address, 1300 511 111 and group reception email only (printed in page footer). Page says Camden practice established 1988. No practitioner names, hours or billing on the location page; /who-we-are returned a 404 (guessed path), so team not captured. Squarespace robots.txt lists many AI user-agents in the * group with path-only Disallow rules, so no Disallow: / block."
+    },
+    "Camden Truong Dental Surgery": {
+      "website": "https://www.camdentruongdentalsurgery.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Thanh Truong",
+          "qualification": "Bachelor of Dental Surgery, The University of Sydney",
+          "notes": "Principal dentist; has run the practice with Dr Theresa Truong since 1997"
+        },
+        {
+          "name": "Dr Theresa Truong",
+          "qualification": "Bachelor of Dental Surgery, The University of Sydney",
+          "notes": "Principal dentist"
+        }
+      ],
+      "practitioners_source": "https://www.camdentruongdentalsurgery.com.au/about-us",
+      "hours": "Mon-Fri 8:30am-5:30pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.camdentruongdentalsurgery.com.au/contact",
+      "billing": "Contact page footer lists memberships: ADA, Medicare, 'All Health Funds Accepted'. No CDBS or payment-plan statement seen.",
+      "billing_source": "https://www.camdentruongdentalsurgery.com.au/contact",
+      "email": "drstruongtmt@outlook.com",
+      "email_source": "https://www.camdentruongdentalsurgery.com.au/contact",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours conflict: source md says Mon-Thu 8:30-5, Fri 8:30-4; website says Mon-Fri 8:30-5:30, Sat-Sun Closed. Homepage also has a mailto link to drtttruong@bigpond.com (different from the printed address drstruongtmt@outlook.com); second phone 02 4655 5150 listed. llms.txt is a real markdown file (200, ~1.2KB). Squarespace robots.txt lists many AI user-agents in the * group with path-only Disallow rules, so no Disallow: / block."
+    },
+    "Clearly Dental Camden (Healthdirect listing: Barry Smith Dental — Camden)": {
+      "website": "https://www.clearlydental.com.au/locations/camden",
+      "practitioners": [
+        {
+          "name": "Dr Barry Smith",
+          "qualification": null,
+          "notes": "Principle Dentist (as shown); practising 29 years; former RAAF Dental Officer; established practice in 2001; prosthodontic interests"
+        },
+        {
+          "name": "Dr Elvira Bonanno",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Ashleigh Simpson",
+          "qualification": null,
+          "notes": "Oral Health Therapist, 5 years experience"
+        }
+      ],
+      "practitioners_source": "https://www.clearlydental.com.au/locations/camden",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 9:00am-5:00pm · Fri 9:00am-4:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.clearlydental.com.au/locations/camden",
+      "billing": "Page states 'We accept all health funds' (Bupa Australia, Medibank Private shown) and 'treatment prices listed upfront'.",
+      "billing_source": "https://www.clearlydental.com.au/locations/camden",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Chain site (Clearly Dental). Team section also mentions a team member 'Mojgan' whose role was not captured. No enquiry email printed; booking line 1300 553 691. robots.txt blocks ~89 generic scraper bots (psbot, etc.) with Disallow: / but none of the target AI agents; * group has path-only disallows (/sitecore_files/ etc., suggesting a Sitecore build but no generator tag, so CMS not identified)."
+    },
+    "Macarthur Paediatric Dentistry": {
+      "website": "https://macpd.net.au/",
+      "practitioners": [
+        {
+          "name": "Dr Venkatesh Bhardwaj",
+          "qualification": null,
+          "notes": "Listed under 'Specialist Paediatric Dentists' as Visiting Specialist; established Macarthur Paediatric Dentistry in 2018 per website"
+        },
+        {
+          "name": "Dr William Tang",
+          "qualification": null,
+          "notes": "Visiting Specialist (specialist training at Westmead, 2019)"
+        },
+        {
+          "name": "Dr Ashika Lathif",
+          "qualification": null,
+          "notes": "Visiting Specialist (specialist training in Paediatric Dentistry, Westmead)"
+        },
+        {
+          "name": "Dr Amanda Lin",
+          "qualification": "Bachelor of Dental Science (Honours), University of Queensland",
+          "notes": "Visiting Specialist; specialist training through University of Sydney / Westmead"
+        }
+      ],
+      "practitioners_source": "https://macpd.net.au/staff-profiles/",
+      "hours": "Mon-Fri 8:30am-5:30pm · Sat not listed · Sun not listed",
+      "hours_source": "https://macpd.net.au/get-in-touch/",
+      "billing": null,
+      "billing_source": null,
+      "email": "hello@macpd.net.au",
+      "email_source": "https://macpd.net.au/get-in-touch/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Phone on website is (02) 9188 0202 (source md says phone not confirmed). Source md hours Mon-Fri 8:30-4:30 vs website Mon-Fri 8:30-5:30. Website has a multi-location 'Preferred Location' selector (Camden listed). No billing/fund information seen on pages opened. robots.txt is minimal (User-agent: * only)."
+    },
+    "Macarthur Smiles Dental Care": {
+      "website": "http://www.macarthursmiles.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Shalloo Gautam",
+          "qualification": null,
+          "notes": "Dentist (female), listed under People on the HealthEngine profile; languages English, Hindi, Punjabi"
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/camden/macarthur-smiles-dental-care/s74188",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed 9:00am-5:00pm · Thu 9:00am-5:00pm · Fri 9:00am-1:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://healthengine.com.au/dentist/nsw/camden/macarthur-smiles-dental-care/s74188",
+      "billing": "HealthEngine profile: 'As a private billing practice' with fee estimates supplied at appointment; supported government schemes: Child Dental Benefits Schedule and Department of Veterans Affairs card holders. Indicative pricing (July 2020, unverified by practice) shown there: check-up and clean with fluoride $209.",
+      "billing_source": "https://healthengine.com.au/dentist/nsw/camden/macarthur-smiles-dental-care/s74188",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "Website URL (www.macarthursmiles.com.au) is printed on the HealthEngine profile but the site showed a browser 'Privacy error' (certificate) over https and failed to load over http, so no web checks could be run and the certificate warning was not bypassed. Treat website as printed but unreachable. HealthEngine pricing is from 2020 and unverified. Website field kept per HealthEngine; consider null if the owner wants only working sites."
+    }
+  }
+}

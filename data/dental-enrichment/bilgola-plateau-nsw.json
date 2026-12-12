@@ -1,0 +1,32 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Smile Me Dental": {
+      "website": "https://smilemedental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Claudia Cespedes",
+          "qualification": null,
+          "notes": "Founder of Smile Me Dental; the only dentist named on the team page (other staff: Tany, front desk coordinator; Angie, dental nurse)"
+        }
+      ],
+      "practitioners_source": "https://smilemedental.com.au/teamatsmilemedental",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Payment page: CDBS (eligible children 2-17, up to $1,000 over two years); zipMoney interest-free (6 months under $2,000, min spend $500; 12 months over $2,000); Seniors Card 10% discount on treatment; DVA card holders welcome; 'We accept all health funds' with on-the-spot rebate claiming.",
+      "billing_source": "https://smilemedental.com.au/dentistpaymentplans",
+      "email": "info@smilemedental.com.au",
+      "email_source": "https://smilemedental.com.au/contactusdentist",
+      "notes": "Opening hours not found on the contact, team or payment pages read (retry via Healthdirect/HealthEngine). Site is Squarespace; contact page still shows an old COVID-19 notice banner.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Alpha Dental Group": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:30am-7:00pm · Thu 8:30am-5:00pm · Fri 8:30am-3:30pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/alpha-dental-group/dentists/702b4be6-e7de-730d-8c68-90a1a7f1f677",
+      "billing": "Fees apply",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/alpha-dental-group/dentists/702b4be6-e7de-730d-8c68-90a1a7f1f677",
+      "email": "admin@alphadentalgroup.net.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/alpha-dental-group/dentists/702b4be6-e7de-730d-8c68-90a1a7f1f677",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": null,
+        "robots_txt": null,
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "Healthdirect lists website http://www.alphadentalgroup.net.au/ but the domain does not resolve (DNS_PROBE_FINISHED_NXDOMAIN on 2026-11-20); website set null. Email is printed on the Healthdirect profile and its domain is the dead website domain, so deliverability unknown."
+    },
+    "Blackburn Clinic Dental Centre": {
+      "website": "https://blackburndentalclinic.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Andrea Manley",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Dina Liosis",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Steven Stylianou",
+          "qualification": null,
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Dr Jennifer Lam",
+          "qualification": null,
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Dr Sowmya Sastry",
+          "qualification": null,
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Dr Julia Nguyen",
+          "qualification": null,
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Louis Ngo",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://blackburndentalclinic.com.au/doctors/",
+      "hours": "Mon 8:00am-7:00pm · Tue 8:00am-5:50pm · Wed 8:00am-5:50pm · Thu 8:00am-5:00pm · Fri 8:00am-5:00pm · Sat 8:00am-1:00pm · Sun not stated",
+      "hours_source": "https://blackburndentalclinic.com.au/contact-us/",
+      "billing": "Fees apply",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/blackburn-clinic-dental-centre/dentists/538a62ff-e93a-1168-1a37-5be9e35982cc",
+      "email": "bcdc@bigpond.net.au",
+      "email_source": "https://blackburndentalclinic.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Healthdirect links http://www.blackburnclinicdental.com.au/ which redirects to blackburndentalclinic.com.au. Healthdirect hours (Mon-Fri 8am-5pm) differ from clinic site (Mon 8-7, Tue/Wed 8-5:50, Thu/Fri 8-5, Sat 8-1). robots.txt has path-only rules (not a block). No billing claims on pages opened."
+    },
+    "Blackburn Dental Group": {
+      "website": "https://blackburndental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Wynne Yip",
+          "qualification": "B.D.Sc.",
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Vinny Wang",
+          "qualification": "B.H.Sc. (Dent) MDent.",
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Khanh Nguyen",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Kate Snell",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Lee-Anne Adams",
+          "qualification": null,
+          "notes": "Dental Hygienist"
+        },
+        {
+          "name": "Karen Field",
+          "qualification": null,
+          "notes": "Dental Hygienist"
+        },
+        {
+          "name": "Pelin Tekin",
+          "qualification": null,
+          "notes": "Dental Hygienist"
+        }
+      ],
+      "practitioners_source": "https://blackburndental.com.au/about-us/our-practitioners/",
+      "hours": "Mon 8:00am-5:30pm · Tue 8:00am-5:30pm · Wed 8:00am-5:30pm · Thu 8:00am-5:30pm · Fri 8:00am-5:30pm · Sat 8:00am-12:00pm · Sun Closed",
+      "hours_source": "https://blackburndental.com.au/contact-us/",
+      "billing": "Fees apply",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/blackburn-dental-group/dentists/96e2d2d1-07a5-84d0-3f50-98a8dadb7800",
+      "email": "office@blackburndental.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/blackburn-dental-group/dentists/96e2d2d1-07a5-84d0-3f50-98a8dadb7800",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Email printed on Healthdirect profile only (not seen on clinic pages opened). No billing claims on clinic pages opened."
+    },
+    "Blackburn Family Dental Care": {
+      "website": "https://blackburnfamilydentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Alvin Shee",
+          "qualification": "BDSc (Melb), FICCDE, FIADFE",
+          "notes": null
+        },
+        {
+          "name": "Dr Samantha Seet",
+          "qualification": "Doctor of Dental Surgery (University of Melbourne)",
+          "notes": null
+        },
+        {
+          "name": "Dr Slaine O'Sullivan",
+          "qualification": null,
+          "notes": null
+        },
+        {
+          "name": "Dr Andrew Cho",
+          "qualification": null,
+          "notes": null
+        },
+        {
+          "name": "Dr Nouha (Nicole) Faris",
+          "qualification": null,
+          "notes": null
+        },
+        {
+          "name": "Dr Chantelle D'Cruze",
+          "qualification": "General Dentist - BHSc (Dent), MDent",
+          "notes": null
+        },
+        {
+          "name": "Dr Sarah Ngieng",
+          "qualification": "BHSc (Dentistry), MDent (La Trobe)",
+          "notes": null
+        },
+        {
+          "name": "Dr Michael Burlinson",
+          "qualification": "Bachelor of Dental Surgery (Adelaide)",
+          "notes": null
+        },
+        {
+          "name": "Dr Andy Liu",
+          "qualification": "Doctor of Dental Surgery (University of Melbourne)",
+          "notes": null
+        }
+      ],
+      "practitioners_source": "https://blackburnfamilydentalcare.com.au/about-us/",
+      "hours": "Mon 8:00am-8:00pm · Tue 8:00am-8:00pm · Wed 8:00am-8:00pm · Thu 8:00am-8:00pm · Fri 8:00am-8:00pm · Sat 8:00am-6:00pm · Sun Closed",
+      "hours_source": "https://blackburnfamilydentalcare.com.au/about-us/",
+      "billing": "Fees apply",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/blackburn-family-dental-care/dentists/f5d96018-a121-e6d6-76dc-b937dc20ad82",
+      "email": "enquiries@blackburnfamilydentalcare.com.au",
+      "email_source": "https://blackburnfamilydentalcare.com.au/about-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Clinic site hours (Mon-Fri 8-8, Sat 8-6) differ from Healthdirect (Mon-Fri 8-5:30, Sat 8-12). Out-of-hours emergency contact on site. Site has multi-location pages (Box Hill, Burwood, Nunawading)."
+    },
+    "Fresh Dentistry": {
+      "website": "https://www.freshdentistry.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Caitlin Oakley",
+          "qualification": "Graduated University of Melbourne 1996",
+          "notes": "Dentist and founder of Fresh Dentistry (only dentist named on the site)"
+        }
+      ],
+      "practitioners_source": "https://www.freshdentistry.com.au/about",
+      "hours": "Mon 8:00am-6:00pm · Tue 8:00am-6:00pm · Wed 8:00am-6:00pm · Thu 8:00am-6:00pm · Fri Closed · Sat Closed · Sun Closed",
+      "hours_source": "https://www.freshdentistry.com.au/contact",
+      "billing": "HICAPS on site (claim health funds at appointment, pay the gap); processes DVA claims and Child Dental Benefits Schedule for eligible children; accepts Visa, EFTPOS, Cash; payment due at appointment; no private cover required.",
+      "billing_source": "https://www.freshdentistry.com.au/fees",
+      "email": "droakley@freshdentistry.com.au",
+      "email_source": "https://www.freshdentistry.com.au/ (mailto link in page source)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Healthdirect shows Mon-Fri 9am-5pm; clinic site shows Mon-Thu 8am-6pm and Fri closed. /wp-json returned 403 and no /wp-content found; CMS not identified."
+    },
+    "Hearts Dental": {
+      "website": "https://heartsdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Qing Guo",
+          "qualification": null,
+          "notes": "General dentist; founded the clinic; crowns, bridges, implants, Invisalign, children's orthodontics"
+        },
+        {
+          "name": "Dr Sophia Zhao",
+          "qualification": null,
+          "notes": "General dentist; root canal, children's dentistry, gum disease, restorative"
+        },
+        {
+          "name": "Dr Simon Chiu",
+          "qualification": null,
+          "notes": "General dentist; root canal, general dentistry, implants and oral surgery"
+        }
+      ],
+      "practitioners_source": "https://heartsdental.com.au/about-us/hearts-dental-team/",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 9:00am-5:30pm · Sun not stated",
+      "hours_source": "https://heartsdental.com.au/contact-us/",
+      "billing": "Mixed billing; bulk billing available with conditions, fees may apply (Healthdirect profile)",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/hearts-dental/dentists/d0148b77-9743-cd79-5def-5006e98fdb6f",
+      "email": "info@heartsdental.com.au",
+      "email_source": "https://heartsdental.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Healthdirect Sat hours 8:30am-4:30pm differ from site Sat 9am-5:30pm. No billing claims found on clinic contact page. /wp-json 403, no /wp-content; CMS not identified."
+    },
+    "Blackburn Smiles Dental": {
+      "website": "https://www.blackburnsmilesdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Duong Nguyen",
+          "qualification": "B. Dental Surgery (Adelaide, 2009)",
+          "notes": "Only dentist named on the team page; interests in orthodontics and implants"
+        }
+      ],
+      "practitioners_source": "https://www.blackburnsmilesdental.com.au/our-team",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat By Appointment · Sun not stated",
+      "hours_source": "https://www.blackburnsmilesdental.com.au/contact",
+      "billing": "Accepts all major health funds with on-the-spot HICAPS claiming; partnered with HCF and HIF for discounted rates; site has a Child Dental Benefits Scheme page; Healthdirect: mixed billing, bulk billing available with conditions, fees may apply.",
+      "billing_source": "https://www.blackburnsmilesdental.com.au/costs",
+      "email": "reception@blackburnsmilesdental.com.au",
+      "email_source": "https://www.blackburnsmilesdental.com.au/contact",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "robots.txt contains only an empty Disallow (no block). Costs page also lists uninsured prices (e.g. comprehensive checkup $75). Hours agree with Healthdirect (Mon-Fri 9-6)."
+    },
+    "Smile Avenue Specialist Orthodontists - Blackburn": {
+      "website": "https://www.affordablebraces.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Juhi Yadav",
+          "qualification": null,
+          "notes": "Specialist Orthodontist (listed on homepage of multi-location Smile Avenue group)"
+        },
+        {
+          "name": "Dr Sachin Agarwal",
+          "qualification": null,
+          "notes": "Specialist Orthodontist (listed on homepage of multi-location Smile Avenue group)"
+        }
+      ],
+      "practitioners_source": "https://www.affordablebraces.com.au/",
+      "hours": "Mon 8:00am-5:30pm · Tue 8:00am-5:30pm · Wed 8:00am-5:30pm · Thu 8:00am-5:30pm · Fri 8:00am-5:30pm · Sat 9:00am-1:00pm (By Appointment) · Sun Closed",
+      "hours_source": "https://www.affordablebraces.com.au/contact-us",
+      "billing": "Fees apply",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/smile-avenue-specialist-orthodontists-blackburn/dentists/44e0617c-95b7-ac38-7180-be6f5ed8a746",
+      "email": "admin@affordablebraces.com.au",
+      "email_source": "https://www.affordablebraces.com.au/contact-us",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Group site covers Blackburn, Hoppers Crossing and Cranbourne; practitioner pages not opened, so which orthodontist works at the Blackburn rooms is not stated. Team page lists oral health therapists and nurses by first name only (not recorded). Site nav mentions Interest Free Payment Plans (page not opened). Healthdirect shows reception@affordablebraces.com.au as email; site shows admin@affordablebraces.com.au. Healthdirect hours (Fri 9am-7pm) differ from site (Fri 8-5:30)."
+    },
+    "Smile To Go": {
+      "website": "https://smiletogo.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Terry Wong",
+          "qualification": "B.Sc (Hons) Melb, B.D.Sc (Melb); dental degree 1987 - University of Melbourne",
+          "notes": "Principal Dentist per site. Interests per site: resin bonding, lifelike fillings and cosmetic dentistry. Fastbraces master provider and lecturer (per site)"
+        },
+        {
+          "name": "Dr Hing Chin",
+          "qualification": "B.D.Sc (Melb); graduated 1987 - University of Melbourne School of Dentistry",
+          "notes": "General dentistry"
+        },
+        {
+          "name": "Dr Shaun Wang",
+          "qualification": "B.Sci (Melb), DDS (Melb)",
+          "notes": "General dentistry and implants per site. Languages: English, Mandarin"
+        },
+        {
+          "name": "Dr Derrick Mac",
+          "qualification": "B.Sci (Melb), DDS (Melb)",
+          "notes": "General dentistry"
+        },
+        {
+          "name": "Dr Tilley Wong",
+          "qualification": "B.D.S. (Adelaide)",
+          "notes": "General dentistry. Interests per site: minimally invasive cosmetic dentistry and resin bonding"
+        }
+      ],
+      "practitioners_source": "https://smiletogo.com.au/about-us/our-dentists/",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-7:30pm · Wed 9:00am-5:30pm · Thu 10:00am-6:30pm · Fri 9:00am-5:30pm · Sat 9:00am-1:00pm · Sun Closed",
+      "hours_source": "https://smiletogo.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@smiletogo.com.au",
+      "email_source": "https://smiletogo.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No billing claims found on pages opened (clinic is not on Healthdirect). Site states hours are subject to change."
+    },
+    "Toothpals Dental Care": {
+      "website": "https://www.suburbansmiles.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Adam Eduati",
+          "qualification": "Bachelor of Dental Science (Hons), University of Melbourne",
+          "notes": null
+        },
+        {
+          "name": "Dr Rio Cayetano",
+          "qualification": "Bachelor of Dental Science, Griffith University",
+          "notes": "General dental practitioner"
+        }
+      ],
+      "practitioners_source": "https://www.suburbansmiles.com.au/about-us",
+      "hours": "Mon 8:00am-6:00pm · Tue 8:00am-5:30pm · Wed 8:00am-2:00pm · Thu 9:00am-5:30pm · Fri 8:00am-4:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/toothpals-dental-care/dentists/1252c590-b74a-5f13-89de-4b9e660bbee0",
+      "billing": "Fees apply",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/blackburn-3130-vic/toothpals-dental-care/dentists/1252c590-b74a-5f13-89de-4b9e660bbee0",
+      "email": "admin@suburbansmiles.com.au",
+      "email_source": "https://www.suburbansmiles.com.au/contact",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Webflow",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Healthdirect links toothpals.com.au, which redirects to suburbansmiles.com.au; the site says Suburban Smiles was previously known as Toothpals (same phone 03 9878 9227). No hours or billing found on the site pages opened (contact, about-us, our-clinic); hours are from Healthdirect only. A third team entry named Meg is listed as dental staff (not recorded)."
+    },
+    "Whitehorse Dental": {
+      "website": "https://whitehorsedental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Melissa Huang",
+          "qualification": null,
+          "notes": "General Dentist; graduated with Honours, University of Melbourne"
+        },
+        {
+          "name": "Dr Annie Tong",
+          "qualification": null,
+          "notes": "General Dentist"
+        },
+        {
+          "name": "Dr Linda Huang",
+          "qualification": null,
+          "notes": "General Dentist"
+        },
+        {
+          "name": "Dr Patti Tan",
+          "qualification": null,
+          "notes": "General Dentist"
+        },
+        {
+          "name": "Dr Kerry Chen",
+          "qualification": null,
+          "notes": "General Dentist"
+        }
+      ],
+      "practitioners_source": "https://whitehorsedental.com.au/about-us/",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 8:00am-5:00pm · Thu 9:00am-6:00pm · Fri 8:00am-5:00pm · Sat 9:00am-1:00pm · Sun Closed",
+      "hours_source": "https://whitehorsedental.com.au/about-us/",
+      "billing": "HICAPS on site; HCF preferred provider under More for Teeth; DVA cards accepted; CDBS bulk billed for eligible children (Healthdirect also lists mixed billing, bulk billing with conditions, Veteran Card accepted)",
+      "billing_source": "https://whitehorsedental.com.au/payment-options/",
+      "email": "info@whitehorsedental.com.au",
+      "email_source": "https://whitehorsedental.com.au/about-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site is built with Astro (a framework, not a CMS); /wp-json returned 410. Hours agree with Healthdirect."
+    }
+  }
+}

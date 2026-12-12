@@ -1,0 +1,26 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Boggabri Medical Centre": {
+      "website": "https://ochrehealth.com.au/medical-centre-boggabri/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon-Fri 9:00am-5:00pm; Sat not listed; Sun not listed (closed public holidays for in-person appointments)",
+      "hours_source": "https://ochrehealth.com.au/medical-centre-boggabri/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site is Ochre Medical Centre Boggabri (Ochre Health), a GP practice; no dental services or dentists mentioned on the two pages opened (home, contact). Homepage bulk-billing notice (from 1 Nov 2025) refers to GP consultations, not dental, so it is not recorded as dental billing. Contact page says the practice does not accept clinical correspondence by email and prints no enquiry email. Dental listing in source .md came from HealthEngine profile (not opened). WordPress inferred from /wp-content/ in page source (no generator meta); robots.txt is Yoast default allowing all. /llms.txt returned HTML 404."
+    }
+  }
+}

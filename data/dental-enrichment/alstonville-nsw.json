@@ -1,0 +1,134 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Daley Street Dental": {
+      "website": "https://www.daleystreetdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Kieran McNamara",
+          "qualification": "Bachelor of Dental Surgery (University of Sydney, honours)",
+          "notes": "Cosmetic dentistry, implants, wisdom teeth"
+        },
+        {
+          "name": "Dr Marta Kozera",
+          "qualification": "Graduated Sydney University with honours; Postgraduate Diploma in Orthodontics (James Cook University)",
+          "notes": "Family dentistry; not taking new orthodontic patients"
+        },
+        {
+          "name": "Dr Richard Redmayne",
+          "qualification": null,
+          "notes": "Principal dentist for over 36 years"
+        },
+        {
+          "name": "Dr Eleanor Robertson",
+          "qualification": null,
+          "notes": "General dentistry"
+        },
+        {
+          "name": "Dr Andrew Sharpe",
+          "qualification": "Graduate Diploma of Dentistry and Bachelor of Oral Health (Griffith University)",
+          "notes": null
+        },
+        {
+          "name": "Dr Jefferson Berlt",
+          "qualification": "Bachelor of Dentistry (Brazil); Masters of Periodontology",
+          "notes": "Site states he is a registered dental practitioner with the Australian Dental Council"
+        },
+        {
+          "name": "Ms Alana Kennedy",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Kylie",
+          "qualification": null,
+          "notes": "Hygienist"
+        }
+      ],
+      "practitioners_source": "https://www.daleystreetdental.com.au/about-us",
+      "hours": "Mon 8:00AM-6:00PM · Tue 8:00AM-6:00PM · Wed 8:00AM-6:00PM · Thu 8:00AM-6:00PM · Fri 8:00AM-6:00PM · Sat upon request · Sun Closed",
+      "hours_source": "https://www.daleystreetdental.com.au/contact",
+      "billing": "Preferred Bupa Members First and HCF Preferred Provider; accepts all health funds with on-the-spot rebates via HICAPS; bulk billing for eligible children under CDBS, eligible Veterans Affairs patients and local public patients under OHFFSS.",
+      "billing_source": "https://www.daleystreetdental.com.au/",
+      "email": null,
+      "email_source": null,
+      "notes": "No enquiry email printed on homepage, about or contact pages (contact form only). Homepage header shows phone (07) 3132 3046 in body text and (02) 6401 9139 in links, while the contact page shows (02) 6628 0783 (matches our list).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "CCBot",
+          "Bytespider"
+        ],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Alstonville Family Dental": {
+      "website": "https://www.alstonvillefamilydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Steven Kleiman",
+          "qualification": null,
+          "notes": "Dentist; 40 years experience"
+        },
+        {
+          "name": "Dr Beth Peters",
+          "qualification": null,
+          "notes": "Dentist; restorative dentistry"
+        },
+        {
+          "name": "Dr Laura Donohoe",
+          "qualification": null,
+          "notes": "Dentist; previously at Maven Dental Plateau, which the site says has merged with Alstonville Family Dental"
+        }
+      ],
+      "practitioners_source": "https://www.alstonvillefamilydental.com.au/about-us",
+      "hours": "Mon 8:00am-5:30pm · Tue 8:00am-5:30pm · Wed 8:00am-5:30pm · Thu 8:00am-5:30pm · Fri 8:00am-5:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.alstonvillefamilydental.com.au/contact-us",
+      "billing": "Participates in the Child Dental Benefits Schedule (costs for covered services billed directly to Medicare, no upfront payment); flexible payment options for non-CDBS patients (contact practice).",
+      "billing_source": "https://www.alstonvillefamilydental.com.au/cdbs",
+      "email": "admin@alstonvillefamilydental.com.au",
+      "email_source": "https://www.alstonvillefamilydental.com.au/contact-us",
+      "notes": "Our list says Saturday appointments by appointment only (Healthdirect); the clinic's own site says Sat-Sun Closed.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Maven Dental Plateau Alstonville": {
+      "website": "https://mavendental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Laura Donohoe",
+          "qualification": null,
+          "notes": "Per Alstonville Family Dental about page: has served Alstonville since 2019 at Maven Dental Plateau, which has recently merged with Alstonville Family Dental"
+        }
+      ],
+      "practitioners_source": "https://www.alstonvillefamilydental.com.au/about-us",
+      "hours": "Mon 8am-6pm · Tue 8am-6pm · Wed 8am-6pm · Thu 8am-6pm · Fri 8am-5pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/alstonville-2477-nsw/maven-dental-plateau-alstonville/dentists/5ecc38f8-b646-2afa-05f1-e075008a58c2",
+      "billing": "Healthdirect: Fees apply; booking via website available.",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/alstonville-2477-nsw/maven-dental-plateau-alstonville/dentists/5ecc38f8-b646-2afa-05f1-e075008a58c2",
+      "email": "alstonville@mavendental.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/alstonville-2477-nsw/maven-dental-plateau-alstonville/dentists/5ecc38f8-b646-2afa-05f1-e075008a58c2",
+      "notes": "Alstonville Family Dental's about page states Maven Dental Plateau has recently merged with it, so this listing may be superseded. Healthdirect links to mavendental.com.au/dentists/alstonville which returned a 404 page; web_check was run on the mavendental.com.au corporate domain (robots lists /umbraco/ and /aspnet_client/ paths but no CMS declared, so Not identified). Friday 8am-5pm derived from Healthdirect 'Today' (Fri) row.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

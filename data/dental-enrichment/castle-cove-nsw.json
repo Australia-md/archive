@@ -1,0 +1,56 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Castle Cove Family Dental": {
+      "website": "https://castlecovedental.com.au",
+      "practitioners": [
+        {
+          "name": "Dr Mary Moss",
+          "qualification": null,
+          "notes": "Listed with 'Dr' title on clinic 'Meet our family' page; no qualification shown"
+        },
+        {
+          "name": "Dr Susie Kim",
+          "qualification": null,
+          "notes": "Listed with 'Dr' title on clinic 'Meet our family' page; no qualification shown"
+        },
+        {
+          "name": "Dr Mary Tazawa-Lim",
+          "qualification": null,
+          "notes": "Listed with 'Dr' title on clinic 'Meet our family' page; no qualification shown"
+        },
+        {
+          "name": "Dr Nicky Stiassny",
+          "qualification": null,
+          "notes": "Listed with 'Dr' title on clinic 'Meet our family' page; no qualification shown"
+        },
+        {
+          "name": "Dr Melissa Wijeratne",
+          "qualification": null,
+          "notes": "Listed with 'Dr' title on clinic 'Meet our family' page; no qualification shown"
+        },
+        {
+          "name": "Dr Shanili Alizedeh",
+          "qualification": null,
+          "notes": "Listed with 'Dr' title on clinic 'Meet our family' page; no qualification shown"
+        }
+      ],
+      "practitioners_source": "https://castlecovedental.com.au/family/",
+      "hours": "Mon 8:00-7:30 · Tue 8:00-5:00 · Wed 8:00-5:30 · Thu 9:30-7:30 · Fri 8:00-5:00 · Sat 8:00-5:00 · Sun not listed (times as published, no am/pm shown)",
+      "hours_source": "https://castlecovedental.com.au/",
+      "billing": "\"We have the hicaps facility available for all major funds at Castle Cove Family Dental. This service conveniently enables you to claim the cost of your dental treatment at the time of your appointment.\" New-patient note: bring \"Your Medicare card (if you are eligible for the CDBS) and/or DVA Card\" and \"Your Private Health Fund Card\".",
+      "billing_source": "https://castlecovedental.com.au/",
+      "email": "info@castlecovedental.com.au",
+      "email_source": "https://castlecovedental.com.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

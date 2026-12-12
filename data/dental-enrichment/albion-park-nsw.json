@@ -1,0 +1,63 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Albion Park Dental Surgery (Albion Park Dental)": {
+      "website": "https://www.albionparkdental.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 8:30am-6:00pm · Fri 8:30am-6:00pm · Sat 9:00am-4:00pm · Sun Closed",
+      "hours_source": "https://www.albionparkdental.com.au/our-practice (Business Hours in header)",
+      "billing": null,
+      "billing_source": null,
+      "email": "reception.albionparkdental@gmail.com",
+      "email_source": "https://www.albionparkdental.com.au/our-practice (printed text and mailto link)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No dentist names or billing claims on the pages opened (our-practice, about-us). llms.txt is a real text file listing site pages."
+    },
+    "Tongarra Road Family Dental": {
+      "website": "https://www.tongarraroadfamilydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jack Raval",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Ronald Poulton",
+          "qualification": null,
+          "notes": "Page states over 40 years of experience in dentistry"
+        },
+        {
+          "name": "Dr Urvi Shah",
+          "qualification": null,
+          "notes": "Named on team page"
+        }
+      ],
+      "practitioners_source": "https://www.tongarraroadfamilydental.com.au/meet-your-team-albion-park-dental",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-5:00pm · Fri 8:00am-5:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.tongarraroadfamilydental.com.au/meet-your-team-albion-park-dental (Practice Hours)",
+      "billing": "Homepage FAQ: 'Do you accept insurance? Yes, our preferred providers are, HCF, CBHS, Westfund and NIB. We work with most major insurance plans.' Services list includes Child Dental Benefit Schedule; footer carries Afterpay and Zip Pay disclaimers.",
+      "billing_source": "https://www.tongarraroadfamilydental.com.au/",
+      "email": "info@tongarraroadfamilydental.com.au",
+      "email_source": "https://www.tongarraroadfamilydental.com.au/meet-your-team-albion-park-dental (printed text and mailto link)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Squarespace default robots.txt lists many AI crawlers in the same group as '*' with path-only rules, so no agent is fully blocked. llms.txt is a real text file."
+    }
+  }
+}

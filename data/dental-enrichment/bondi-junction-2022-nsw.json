@@ -1,0 +1,311 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Better Smiles Bondi Junction": {
+      "website": "https://www.bsmilesbondijunction.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Ian Young",
+          "qualification": "Oral and Maxillofacial Surgeon",
+          "notes": "Clinical Director and owner; site states he does not see patients directly"
+        },
+        {
+          "name": "Dr John Wong",
+          "qualification": "Oral Surgeon; Bachelor of Dental Surgery 1979 and Master of Dental Surgery 1990, University of Sydney (as stated)",
+          "notes": null
+        },
+        {
+          "name": "Dr Sawsan Alhafith",
+          "qualification": "Dentist",
+          "notes": "Fluent in English, Russian and Arabic (as stated)"
+        },
+        {
+          "name": "Dr Michael Tveshor",
+          "qualification": "Principal Dentist; graduated Sydney University Faculty of Dentistry 1993 (as stated)",
+          "notes": null
+        },
+        {
+          "name": "Ms Sasha Bekker",
+          "qualification": "Dental Hygienist",
+          "notes": "Described as a registered dental hygienist"
+        }
+      ],
+      "practitioners_source": "https://www.bsmilesbondijunction.com.au/about-us/",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Fees & Payment page: on-the-spot health fund rebates via HICAPS; Zip Pay and Zip Money; Afterpay; National Dental Plan; EFTPOS/Visa/Mastercard; superannuation access support for eligible procedures.",
+      "billing_source": "https://www.bsmilesbondijunction.com.au/fees-payment/",
+      "email": "reception@bettersmiles.com.au",
+      "email_source": "https://www.bsmilesbondijunction.com.au/contact-us/ (address present in page source, not shown in visible text)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "No opening hours published on the clinic site or on HealthEngine; existing md hours left unchanged. Registration identifiers printed on the clinic's team pages deliberately not recorded."
+    },
+    "Pacific Smiles Dental - Bondi Junction": {
+      "website": "https://pacificsmilesdental.com.au/locations/bondi-junction/",
+      "practitioners": [
+        {
+          "name": "Dr Ellie Abedian",
+          "qualification": null,
+          "notes": "General Dentist (news post title)"
+        },
+        {
+          "name": "Dr Lidia Munteanu",
+          "qualification": null,
+          "notes": "Child dentist (news post title)"
+        },
+        {
+          "name": "Dr Ren Sun",
+          "qualification": null,
+          "notes": "Named in clinic news post"
+        },
+        {
+          "name": "Dr Angela Pierce",
+          "qualification": null,
+          "notes": "Named in clinic news post"
+        },
+        {
+          "name": "Dr Justin Halliday",
+          "qualification": null,
+          "notes": "Named in clinic news post"
+        },
+        {
+          "name": "Dr Priyanka Chandra",
+          "qualification": null,
+          "notes": "Named in clinic news post"
+        },
+        {
+          "name": "Dr Alexander Mark Efthymiou",
+          "qualification": null,
+          "notes": "Named in clinic news post"
+        },
+        {
+          "name": "Dr Anu Aggarwal",
+          "qualification": null,
+          "notes": "Named in clinic news post"
+        },
+        {
+          "name": "Dr Clare Hoy",
+          "qualification": null,
+          "notes": "General Dentist (news post title)"
+        },
+        {
+          "name": "Dr Shaylee Patel",
+          "qualification": null,
+          "notes": "Named in clinic news post"
+        }
+      ],
+      "practitioners_source": "https://pacificsmilesdental.com.au/locations/bondi-junction/",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 8:30am-7:00pm · Fri 8:30am-6:00pm · Sat 9:00am-5:00pm · Sun 9:00am-5:00pm",
+      "hours_source": "https://pacificsmilesdental.com.au/locations/bondi-junction/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "llms.txt URL returned 200 text/html (soft 404)"
+      },
+      "notes": "Practitioner list is taken from news-post titles on the location page; some may have left the clinic. Existing md has Sat 9-5 and Sun not confirmed; clinic page says Sun 9-5."
+    },
+    "Bondi Dental Lifeline": {
+      "website": "https://dentallifeline.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Meena Gambhir",
+          "qualification": "General Dentist",
+          "notes": "Listed on Dentist.com.au profile for this clinic"
+        },
+        {
+          "name": "Dr Namita Mehta",
+          "qualification": "General Dentist",
+          "notes": "Listed on Dentist.com.au profile for this clinic"
+        },
+        {
+          "name": "Dr Guru Gambhir",
+          "qualification": null,
+          "notes": "Listed on Dentist.com.au profile; bachelor degree 1997 and Masters in oral surgery 2002 (as stated there)"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/bondi-dental-lifeline/A11000848",
+      "hours": "Mon 8:00am-6:00pm · Tue 8:00am-6:00pm · Wed 8:00am-6:00pm · Thu 8:00am-6:00pm · Fri 8:00am-6:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.dentist.com.au/dentist-detail/bondi-dental-lifeline/A11000848",
+      "billing": null,
+      "billing_source": null,
+      "email": "bondi@dentallifeline.com.au",
+      "email_source": "https://dentallifeline.com.au/contacts/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "llms.txt 200 text/plain (Rank Math generated)"
+      },
+      "notes": "Clinic website lists no hours or Bondi-specific team; contact-form doctor dropdown (Gambhir, Mehta, Tuteja, Patel, Dehinwal, Varghese) covers all three Lifeline locations so is not used."
+    },
+    "Smile by Design - Bondi Dentist": {
+      "website": "https://smilebydesign.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Michael Tam",
+          "qualification": "BDS (NZ), Grad Dip Clin Dent (Implants) (Syd)",
+          "notes": "Principal Dentist; over 30 years experience (as stated)"
+        },
+        {
+          "name": "Dr Sandra",
+          "qualification": "BDS (Sydney University), GradDipClinDent (Hyp)",
+          "notes": "Associate Dentist (surname not printed)"
+        },
+        {
+          "name": "Dr Rowena",
+          "qualification": "Bachelor of Dental Science, Charles Sturt University",
+          "notes": "Dentist (surname not printed)"
+        },
+        {
+          "name": "Fiona",
+          "qualification": "Bachelor of Oral Health Therapy, University of Newcastle",
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Linda",
+          "qualification": "Diploma in Dental Hygiene and Diploma in Dental Therapy, Kings College London",
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Jess Bui",
+          "qualification": "B.O.H.T (Newcastle Uni)",
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://smilebydesign.com.au/about",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 11:00am-8:00pm · Fri 8:30am-6:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://smilebydesign.com.au/contact",
+      "billing": "Payment plans through Humm (up to $30,000, up to 60 months, subject to Humm assessment); superannuation early-release information provided; Medicare/private health rebates can be added back onto the payment plan.",
+      "billing_source": "https://smilebydesign.com.au/payment-plans",
+      "email": "bondijunction@smilebydesign.com.au",
+      "email_source": "https://smilebydesign.com.au/ (address in page source)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "llms.txt 200 text/plain"
+      },
+      "notes": "Team page covers both Bondi Junction and North Sydney clinics. Existing md hours (Mon 9-5, Wed 9-6, Thu 9-8, Sat 9-3) conflict with clinic contact page."
+    },
+    "Bupa Dental - Bondi Junction": {
+      "website": "https://www.bupadental.com.au/find-a-dentist/nsw-bondi_junction-2022-au/bupa-dental-bondi-junction",
+      "practitioners": [
+        {
+          "name": "Dr George Mangoulias",
+          "qualification": "Bachelor of Dental Surgery (honours), University of Sydney",
+          "notes": "Lead dentist; interest in orthodontics, implants, crown and bridge"
+        },
+        {
+          "name": "Dr Michael Berger",
+          "qualification": "Bachelor of Dental Science (South Africa)",
+          "notes": "Interest in restorative dentistry and oral surgery"
+        },
+        {
+          "name": "Dr Natalia",
+          "qualification": "Universidad Nacional de Cordoba 2013",
+          "notes": "Surname not printed; English and Spanish"
+        },
+        {
+          "name": "Dr Emma Gray",
+          "qualification": null,
+          "notes": "Preventative, general and restorative dentistry"
+        },
+        {
+          "name": "Dr Brian Gnesin",
+          "qualification": "University of the Witwatersrand 1975; Master's in Dentistry 1986",
+          "notes": "General dentist; endodontics and cosmetic interest"
+        },
+        {
+          "name": "Dr Iden Mahmood",
+          "qualification": "Fellow of the Royal Australasian College of Dental Surgeons; Dental Implant Diploma (as stated)",
+          "notes": "Associate dentist; fluent in Arabic"
+        },
+        {
+          "name": "Dr Katrina Zhao",
+          "qualification": "University of Adelaide",
+          "notes": "General dentist"
+        }
+      ],
+      "practitioners_source": "https://www.bupadental.com.au/find-a-dentist/nsw-bondi_junction-2022-au/bupa-dental-bondi-junction",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 10:30am-6:00pm · Thu 9:00am-8:00pm · Fri 9:30am-6:00pm · Sat 9:00am-6:00pm · Sun 10:00am-5:00pm",
+      "hours_source": "https://www.bupadental.com.au/find-a-dentist/nsw-bondi_junction-2022-au/bupa-dental-bondi-junction",
+      "billing": "Members First Ultimate practice (Bupa): 100% back on up to two check-up and cleans and on fillings up to yearly limits for eligible Bupa members (conditions apply); preferred health fund provider Bupa Australia; 'Payment options may be available with participating clinicians'.",
+      "billing_source": "https://www.bupadental.com.au/find-a-dentist/nsw-bondi_junction-2022-au/bupa-dental-bondi-junction",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true,
+        "notes": "/wp-json/ 404; llms.txt 404 HTML"
+      },
+      "notes": "Existing md hours differ (Thu 10:30-8, Fri 10-7, Sat 9-6); clinic page used."
+    },
+    "Primary Dental Bondi": {
+      "website": "https://www.primarydental.com.au/dental-centre/bondi-junction/",
+      "practitioners": [
+        {
+          "name": "Dr Craig Taylor",
+          "qualification": null,
+          "notes": "Root canal, anxious patients, general dentistry, crowns and bridges"
+        },
+        {
+          "name": "Dr Natalie Hytiris",
+          "qualification": null,
+          "notes": "Anxious patients, complex extractions and oral surgery, crowns and bridges, root canal"
+        },
+        {
+          "name": "Dr Priya Balaji",
+          "qualification": null,
+          "notes": "Root canal, anxious patients, complex extractions and oral surgery, children's dentistry"
+        }
+      ],
+      "practitioners_source": "https://www.primarydental.com.au/dental-centre/bondi-junction/",
+      "hours": "Mon 8:00am-6:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-6:00pm · Fri 8:00am-5:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.primarydental.com.au/dental-centre/bondi-junction/",
+      "billing": "Site states: accepts most health funds; Afterpay payment plans; Medicare CDBS for children; government vouchers and DVA card holders accepted by independent dentists; fixed price check-ups from $149 adults / $89 kids; new patient check and clean offer $219.",
+      "billing_source": "https://www.primarydental.com.au/dental-centre/bondi-junction/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Page phone is (02) 8305 7730; existing md says (02) 8305 7720. Dr Laura Kelly in existing md is not listed on the clinic page. Site says 'independent dental practitioners' work from the centre."
+    }
+  }
+}

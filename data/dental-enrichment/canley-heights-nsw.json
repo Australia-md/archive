@@ -1,0 +1,139 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Advance Dental Canley Heights": {
+      "website": "https://www.advdentalclinic.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Brendan Tran",
+          "qualification": "Graduate Diploma of Dentistry and Bachelor of Oral Health in Dental Science (Griffith University); LLU/gIDE Master Clinician Program in Implant Dentistry",
+          "notes": "Principal Dentist"
+        }
+      ],
+      "practitioners_source": "https://www.advdentalclinic.com.au/about-us/",
+      "hours": "Mon 9am-6pm · Tue Closed · Wed 9am-6pm · Thu Closed · Fri 9am-6pm · Sat 9am-2pm · Sun 9am-2pm",
+      "hours_source": "https://www.advdentalclinic.com.au/ (footer Opening Hours)",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@advdentalclinic.com.au",
+      "email_source": "https://www.advdentalclinic.com.au/contact-us/",
+      "notes": "Contact page displays info@advdentalclinic.com.au but its mailto link points to a different domain (advanceddentalcanleyheights.com.au); displayed address recorded. No billing claims found on pages opened.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Canley Heights Dental Care": {
+      "website": "https://canleyheightsdentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Anna Cao",
+          "qualification": "Bachelor of Medical Science (UNSW 2009); Masters of Scientific Studies (UNE 2011); Doctor of Dental Surgery (University of Melbourne 2015); Invisalign Certified",
+          "notes": "General dentist"
+        },
+        {
+          "name": "Dr Cailu Ke",
+          "qualification": "Bachelor of Dental Surgery (University of Adelaide)",
+          "notes": null
+        },
+        {
+          "name": "Dr Kevin Kim",
+          "qualification": "DentSci, MDent (Griffith University)",
+          "notes": "Member of the Australian Dental Association (as stated on site)"
+        },
+        {
+          "name": "Dr Annabelle Tran",
+          "qualification": null,
+          "notes": null
+        },
+        {
+          "name": "Dr Jennifer Cam",
+          "qualification": "Bachelor of Science/Doctor of Dental Medicine (University of Sydney)",
+          "notes": "Member of the Australian Dental Association (as stated on site)"
+        }
+      ],
+      "practitioners_source": "https://canleyheightsdentalcare.com.au/about-us/",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 8:30am-4:30pm · Sun 8:30am-3:30pm",
+      "hours_source": "https://canleyheightsdentalcare.com.au/contact-us/",
+      "billing": "Range of no-gap general dental treatments for patients with private health cover (any Australian fund including dental cover); children eligible under the Child Dental Benefits Scheme (CDBS) are bulk billed; tailored repayment plans available without private health cover; accepts BUPA, GMF, GMBHA and CBHS.",
+      "billing_source": "https://canleyheightsdentalcare.com.au/about-us/",
+      "email": "canleyheightsdentalcare@gmail.com",
+      "email_source": "https://canleyheightsdentalcare.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress (Divi child theme)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Always Smiles Dental — Canley Heights": {
+      "website": "https://alwayssmiles.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9am-5pm · Tue 9am-5pm · Wed 9am-5pm · Thu 9am-5pm · Fri 9am-5pm · Sat 9am-5pm · Sun 9am-5pm",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/canley-heights-2166-nsw/always-smiles-dental-canley-heights/dentists/36047212-e23e-fd0e-e6d0-b6fa717bc952",
+      "billing": "Healthdirect: Fees apply",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/canley-heights-2166-nsw/always-smiles-dental-canley-heights/dentists/36047212-e23e-fd0e-e6d0-b6fa717bc952",
+      "email": null,
+      "email_source": null,
+      "notes": "Browser page-text read was permission-denied for alwayssmiles.com.au, so no practitioner names or enquiry email were collected (retry needed); web_check was done via robots/llms/wp-json fetches only. Hours and billing are from the Healthdirect profile.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Fairfield Dentists": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Joseph Petranovic",
+          "qualification": "Dentist",
+          "notes": "Listed as the practice's dentist; HealthEngine says 'over 25 years of experience'"
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/canley-heights/dr-joseph-petranovic-fairfield-dentists/s36889",
+      "hours": "Mon 9:00am-5:30pm · Tue 9:00am-5:30pm · Wed 9:00am-5:30pm · Thu 9:00am-1:30pm · Fri 9:00am-5:30pm · Sat 9:00am-1:00pm · Sun not listed",
+      "hours_source": "https://healthengine.com.au/dentist/nsw/canley-heights/dr-joseph-petranovic-fairfield-dentists/s36889",
+      "billing": "Healthdirect: Fees apply; HealthEngine: free quotations for major dental work",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/canley-heights-2166-nsw/dr-joseph-petranovic-dental-surgery/dentists/e2aee0a4-a7c6-f676-94aa-758ed0e236ec",
+      "email": null,
+      "email_source": null,
+      "notes": "Hours conflict. Healthdirect: Mon 8:30am-5:30pm, Tue 8:30am-5:30pm, Wed 8:30am-5:30pm, Thu 8:30am-1pm, Sat 8:30am-1pm, Fri/Sun not listed. HealthEngine: Mon-Wed and Fri 9:00am-5:30pm, Thu 9:00am-1:30pm, Sat 9:00am-1:00pm, Sun not listed. HealthEngine lists fairfielddentists.com.au as the website but it (and www) shows a browser error page, so website is null.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      }
+    },
+    "Medoptix Medical Centre — dental directory listing": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "Healthdirect profile read was permission-denied in the browser on this attempt; nothing collected. Retry.",
+      "web_check": null
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+ "researched_at": "2026-11-20",
+ "clinics": {
+  "Green Square Dental": {
+   "website": "https://greensquaredental.com.au/",
+   "practitioners": [
+    {
+     "name": "Dr Dion Shapiro",
+     "qualification": null,
+     "notes": "Dentist (HealthEngine profile; clinic site has a Dr Dion Shapiro page)"
+    },
+    {
+     "name": "Tom",
+     "qualification": null,
+     "notes": "Oral Hygienist (first name only, as shown on HealthEngine practice description)"
+    }
+   ],
+   "practitioners_source": "https://healthengine.com.au/dentist/nsw/alexandria/green-square-dental/s36573",
+   "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-5:00pm · Sat not listed · Sun not listed",
+   "hours_source": "https://healthengine.com.au/dentist/nsw/alexandria/green-square-dental/s36573",
+   "billing": null,
+   "billing_source": null,
+   "email": null,
+   "email_source": null,
+   "notes": "The clinic website shows a browser privacy/certificate error on both https://greensquaredental.com.au and www, and http contact-us also errored; the error was not bypassed, so no site pages could be read and web_check was not run (retry later). Site is listed by Google (http://greensquaredental.com.au/). HealthEngine lists the address as 394 Botany Road, Alexandria NSW 2015 and the practice description refers to its Beaconsfield clinic; Source md says Mon-Thu 9-6, Fri 9-5, consistent with HealthEngine. Email withheld: seen only in a search snippet.",
+   "web_check": {
+    "checked_at": "2026-11-20",
+    "cms": null,
+    "robots_txt": null,
+    "blocked_agents": [],
+    "llms_txt": null,
+    "bot_challenge": null,
+    "reachable": false
+   }
+  }
+ }
+}

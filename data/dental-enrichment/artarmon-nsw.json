@@ -1,0 +1,63 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "No Gaps Dental - Artarmon": {
+      "website": "https://www.nogapsdental.com/location/dentist-artarmon/",
+      "practitioners": [
+        {
+          "name": "Dr Bandana Shakya",
+          "qualification": null,
+          "notes": "Listed as Dentist on clinic location page"
+        },
+        {
+          "name": "Dr William Machida",
+          "qualification": null,
+          "notes": "Listed as Dentist on clinic location page; crowns and implants; speaks English, Japanese"
+        }
+      ],
+      "practitioners_source": "https://www.nogapsdental.com/location/dentist-artarmon/",
+      "hours": "Mon 8am-6pm · Tue 8am-6pm · Wed 8am-6pm · Thu 8am-6pm · Fri 8am-6pm · Sat 8am-6pm · Sun not listed",
+      "hours_source": "https://www.nogapsdental.com/location/dentist-artarmon/",
+      "billing": "Clinic page: accepts all major private health insurances; 'No Gaps Guarantee' for many general and preventive treatments; HICAPS available for instant fund claiming; Payment Plans page linked in site menu.",
+      "billing_source": "https://www.nogapsdental.com/location/dentist-artarmon/",
+      "email": null,
+      "email_source": null,
+      "notes": "Contact page offers a support request form only; no enquiry email printed. Other names in the existing md (Garg, Myint, Xu) come from Dentist.com.au and were not on the clinic page text read.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Artarmon Fine Dental": {
+      "website": "https://artarmonfinedental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Mark Chung",
+          "qualification": null,
+          "notes": "Listed as Dentist; in practice since 2003; took over the practice in 2015"
+        }
+      ],
+      "practitioners_source": "https://artarmonfinedental.com.au/about-us/",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-5:00pm · Fri not listed · Sat 8:00am-2:00pm (site notes Saturday opens on the 1st and 3rd of each month) · Sun not listed",
+      "hours_source": "https://artarmonfinedental.com.au/",
+      "billing": "About page: accepts health funds, HICAPS machine on-site (claim rebate and pay only the gap); payment plan options available if no cover.",
+      "billing_source": "https://artarmonfinedental.com.au/about-us/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

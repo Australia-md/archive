@@ -1,0 +1,57 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Hawkesbury Orthodontics": {
+      "website": "https://hbortho.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Priyanka Ponna",
+          "qualification": null,
+          "notes": "Listed as one of the orthodontists on The Orthodontists page; bio says she completed dental studies at the University of Sydney (Doctor of Dental Medicine)"
+        },
+        {
+          "name": "Dr Shanya Hammond",
+          "qualification": null,
+          "notes": "Listed on The Orthodontists page"
+        },
+        {
+          "name": "Dr Leigh Jones",
+          "qualification": null,
+          "notes": "Listed on The Orthodontists page"
+        },
+        {
+          "name": "Dr David Stuhmcke",
+          "qualification": null,
+          "notes": "Listed on The Orthodontists page"
+        },
+        {
+          "name": "Courtney Smith",
+          "qualification": "Bachelor of Oral Health, University of Sydney (2009)",
+          "notes": "Oral Health Therapist (Meet The Team page)"
+        },
+        {
+          "name": "Ali Sawari",
+          "qualification": null,
+          "notes": "Oral Health Therapist (named on Meet The Team page)"
+        }
+      ],
+      "practitioners_source": "https://hbortho.com.au/the-orthodontists/ ; https://hbortho.com.au/meet-the-team/",
+      "hours": "Mon-Fri 8:00am-6:00pm (header of About Us page); Sat/Sun not listed",
+      "hours_source": "https://hbortho.com.au/about-us/ (site header)",
+      "billing": "Homepage: '0% Payment Plans'; metal braces from $94 per week, $0 deposit; ceramic braces from $100 per week, $0 deposit; Invisalign from $117 per week, $0 deposit; free consultations until end of November 2026. No Medicare/CDBS/HICAPS claims found on pages read.",
+      "billing_source": "https://hbortho.com.au/",
+      "email": "reception@hbortho.com.au",
+      "email_source": "https://hbortho.com.au/contact-us/ (printed in an embedded social post on the Contact page)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours conflict within the site: the site header on the homepage/About/Contact pages reads 'Monday to Friday 8:00 - 6:00 PM' while the footer on The Orthodontists page reads 'Monday to Thursday 8:00 - 6:00 PM' (the source .md says Mon-Thu). Meta generator 'Mash Media v.1.0.0'; /wp-content/ present, so WordPress. robots.txt only disallows /wp-admin/. /llms.txt returned HTML 404."
+    }
+  }
+}

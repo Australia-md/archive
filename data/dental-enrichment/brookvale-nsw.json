@@ -1,0 +1,412 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Brookvale Dental Surgery": {
+      "website": "https://www.brookvaledental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Allan Lam",
+          "qualification": "BDS (University of Adelaide); BE (Hons) Software Engineering (UNSW)",
+          "notes": "Principal of Brookvale Dental; the only dentist shown on the team page (other staff: Karen Thompson, Senior Clinical Coordinator; Liana Latu, Dental Nurse)"
+        }
+      ],
+      "practitioners_source": "https://www.brookvaledental.com.au/our-team/",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 9:00am-6:00pm · Thu 8:00am-5:00pm · Fri 8:00am-5:00pm · Sat By appointment · Sun Closed",
+      "hours_source": "https://www.brookvaledental.com.au/our-team/",
+      "billing": "Payment page: cash, Eftpos (Mastercard and Visa), HICAPS on-the-spot health fund claiming ('we accept all private health fund cards'), interest-free flexible dental payment plans for treatment from $500 and up.",
+      "billing_source": "https://www.brookvaledental.com.au/financial/",
+      "email": "bookings@brookvaledental.com.au",
+      "email_source": "https://www.brookvaledental.com.au/our-team/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress (Divi theme)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site brookvaledental.com.au matched to this listing by identical address (11/650 Pittwater Rd) and phone (02) 9905 3038. Search-result snippet for Dentist.com.au listed 'Dr Steven Tran and Dr Nigel Rock' for this address; that page was not opened and the clinic's own site names only Dr Allan Lam, so not included."
+    },
+    "Bupa Dental — Warringah Mall": {
+      "website": "https://www.bupadental.com.au/find-a-dentist/nsw-brookvale-2100-au/bupa-dental-warringah-mall",
+      "practitioners": [
+        {
+          "name": "Dr Kevin Lim",
+          "qualification": "BDS University of Sydney (1993)",
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        },
+        {
+          "name": "Dr Lelia Sarram",
+          "qualification": "BSc and Bachelor of Dentistry, University of Sydney",
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        },
+        {
+          "name": "Dr Lydia Lee",
+          "qualification": "BDS University of Adelaide (2018)",
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        },
+        {
+          "name": "Dr Maria Cristina Caciulatu",
+          "qualification": "Associate dentist, graduated 2003",
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        },
+        {
+          "name": "Dr Nathan Abrahams",
+          "qualification": null,
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        },
+        {
+          "name": "Dr Maryam Varzeshi",
+          "qualification": null,
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        },
+        {
+          "name": "Dr Gus Zamora",
+          "qualification": "Bachelor of Dental Surgery (Venezuela, 2013)",
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        },
+        {
+          "name": "Dr Kenon Chan",
+          "qualification": "BDS University of Dundee (2010); MFDS RCPS Glasgow (2011)",
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        },
+        {
+          "name": "Dr Nasrin Roshan",
+          "qualification": "Bachelor of Dental Science (2018); Postgraduate Diploma in Aesthetic and Restorative Dentistry",
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        },
+        {
+          "name": "Dr Natasha Koelmeyer",
+          "qualification": "Associate dentist",
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        },
+        {
+          "name": "Dr Bettina Maia Tran",
+          "qualification": "Doctor of Dental Medicine, University of Sydney; BMedSc UTS",
+          "notes": "Listed under 'Meet our staff' on the clinic page"
+        }
+      ],
+      "practitioners_source": "https://www.bupadental.com.au/find-a-dentist/nsw-brookvale-2100-au/bupa-dental-warringah-mall",
+      "hours": "Mon 8:30am-5:30pm · Tue 8:30am-5:30pm · Wed 8:30am-5:30pm · Thu 8:30am-5:30pm · Fri 8:30am-5:30pm · Sat 8:30am-5:30pm · Sun Closed",
+      "hours_source": "https://www.bupadental.com.au/find-a-dentist/nsw-brookvale-2100-au/bupa-dental-warringah-mall",
+      "billing": "Members First Ultimate practice (Bupa members may get 100% back on up to two 6-monthly check-up and cleans and on General Dental fillings, up to yearly limits; waiting periods and policy rules apply). Preferred health fund provider: Bupa Australia Pty Ltd. 'Payment options may be available with participating clinicians at this practice' (payment plans; confirm with team before booking).",
+      "billing_source": "https://www.bupadental.com.au/find-a-dentist/nsw-brookvale-2100-au/bupa-dental-warringah-mall",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Website is the clinic's page on the Bupa Dental corporate site (bupadental.com.au); web_check refers to that domain. robots.txt has Disallow: / only for old scraper bots (none of the AI agents in the list). No enquiry email printed on the page (online enquiry form / Concierge phone 1300 553 691 only). The page spells the dentist 'Dr Lelia Sarram' in the heading and 'Dr Leila' in the body."
+    },
+    "No Gaps Dental Brookvale": {
+      "website": "https://www.nogapsdental.com/location/dentist-brookvale/",
+      "practitioners": [
+        {
+          "name": "Dr Thiago De Araujo",
+          "qualification": null,
+          "notes": "Emergency dentist; root canal therapy; former University of Sydney educator (as stated)"
+        },
+        {
+          "name": "Dr Than Lwin Ye Myint",
+          "qualification": null,
+          "notes": "Emergency dentist; dental implants"
+        },
+        {
+          "name": "Dr Rebecca Amerena-Cowie",
+          "qualification": null,
+          "notes": "Dental check-ups; teeth whitening"
+        },
+        {
+          "name": "Dr Malcolm Cotton",
+          "qualification": null,
+          "notes": "Veneers, dental crowns; 'more than 40 years in dentistry' (as stated)"
+        },
+        {
+          "name": "Dr Ana Ramos",
+          "qualification": null,
+          "notes": "Kids dental; teeth whitening"
+        },
+        {
+          "name": "Dr Jasleen Taluja",
+          "qualification": null,
+          "notes": "Kids dental; tooth fillings; root canal therapy"
+        }
+      ],
+      "practitioners_source": "https://www.nogapsdental.com/location/dentist-brookvale/",
+      "hours": "Mon 8:00am-6:00pm · Tue 8:00am-6:00pm · Wed 8:00am-6:00pm · Thu 8:00am-6:00pm · Fri 8:00am-6:00pm · Sat 8:00am-6:00pm · Sun not stated (site says 'open Monday through Saturday')",
+      "hours_source": "https://www.nogapsdental.com/location/dentist-brookvale/",
+      "billing": "'We accept all Australian owned health insurances at No Gaps Dental in Brookvale.' Site navigation lists a 'No Gaps Guarantee' and 'Payment Plans' pages (not opened). Brand name is No Gaps / 'Gap-Free Dental'.",
+      "billing_source": "https://www.nogapsdental.com/location/dentist-brookvale/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Domain is the No Gaps Dental group site (18 clinics); web_check refers to nogapsdental.com. llms.txt is a real 200 text/plain file (about 87 KB). No mailto/enquiry email printed on the clinic page; online booking and phone (02) 8007 6706 only. Page's multilingual note: Portuguese, Spanish, Burmese, Punjabi, Hindi."
+    },
+    "Northern Beaches Family Dental": {
+      "website": "https://northernbeachesfamilydental.com/",
+      "practitioners": [
+        {
+          "name": "Dr Samantha Lai Sing",
+          "qualification": null,
+          "notes": "Dentist (as listed on clinic team page)"
+        },
+        {
+          "name": "Dr Laura Siebels",
+          "qualification": null,
+          "notes": "Dentist (as listed on clinic team page)"
+        },
+        {
+          "name": "Dr Jack Hodgkinson",
+          "qualification": null,
+          "notes": "Dentist (as listed on clinic team page)"
+        },
+        {
+          "name": "Dr Kenneth Ho",
+          "qualification": null,
+          "notes": "Dentist (as listed on clinic team page)"
+        },
+        {
+          "name": "Rachel Klauzer",
+          "qualification": null,
+          "notes": "Oral Health Therapist (as listed on clinic team page)"
+        },
+        {
+          "name": "Dr Matthew Foo",
+          "qualification": null,
+          "notes": "Orthodontist (listed under Specialists) (as listed on clinic team page)"
+        },
+        {
+          "name": "Dr Thomas Giblin",
+          "qualification": null,
+          "notes": "Prosthodontist (listed under Specialists) (as listed on clinic team page)"
+        },
+        {
+          "name": "Dr Yvonne Chow",
+          "qualification": null,
+          "notes": "Sedationist (listed under Specialists) (as listed on clinic team page)"
+        }
+      ],
+      "practitioners_source": "https://northernbeachesfamilydental.com/our-team",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-6:30pm · Wed 9:00am-5:00pm · Thu 9:00am-8:00pm · Fri 9:00am-5:00pm · Sat 9:00am-3:00pm (please ring for appointment) · Sun Closed",
+      "hours_source": "https://northernbeachesfamilydental.com/contact-us",
+      "billing": "'For Your Convenience' page: 'easy, immediate claiming for patients who are members of private health funds'; Orthodontics page has a 'Payment Plans' section (details not captured). No bulk billing, CDBS or HICAPS wording found.",
+      "billing_source": "https://northernbeachesfamilydental.com/for-your-convenience",
+      "email": "info@northernbeachesfamilydental.com",
+      "email_source": "https://northernbeachesfamilydental.com/contact-us",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "GPTBot",
+          "ClaudeBot",
+          "anthropic-ai",
+          "CCBot",
+          "Google-Extended",
+          "Bytespider",
+          "Amazonbot",
+          "Applebot-Extended"
+        ],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Squarespace default robots.txt (Disallow: / for a list of AI crawlers; ChatGPT-User, OAI-SearchBot, PerplexityBot, Claude-Web not listed). Dental nurses also named on team page (first names only) and omitted. Orthodontics page says payment plans exist; no details recorded."
+    },
+    "Pacific Smiles Dental — Brookvale": {
+      "website": "https://pacificsmilesdental.com.au/locations/brookvale/",
+      "practitioners": [
+        {
+          "name": "Dr Udit Bhatnagar",
+          "qualification": null,
+          "notes": "Paediatric Dentist (listed under Specialist dentists)"
+        },
+        {
+          "name": "Dr Mark Atkinson",
+          "qualification": null,
+          "notes": "Oral Surgeon (listed under Specialist dentists)"
+        },
+        {
+          "name": "Dr Soojin Choi",
+          "qualification": null,
+          "notes": "General dentist; named in a 'Brookvale News' headline on the clinic page"
+        },
+        {
+          "name": "Dr Maryam Karbasi",
+          "qualification": null,
+          "notes": "General dentist; named in a 'Brookvale News' headline on the clinic page"
+        },
+        {
+          "name": "Dr Rujuta Gyani",
+          "qualification": null,
+          "notes": "General dentist; named in a 'Brookvale News' headline on the clinic page"
+        },
+        {
+          "name": "Dr Karen Mandujano",
+          "qualification": null,
+          "notes": "General dentist; named in a 'Brookvale News' headline on the clinic page"
+        },
+        {
+          "name": "Dr Faris Nobari",
+          "qualification": null,
+          "notes": "General dentist; named in a 'Brookvale News' headline on the clinic page"
+        },
+        {
+          "name": "Dr Camilo Rios",
+          "qualification": null,
+          "notes": "General dentist; named in a 'Brookvale News' headline on the clinic page"
+        }
+      ],
+      "practitioners_source": "https://pacificsmilesdental.com.au/locations/brookvale/",
+      "hours": "Mon 8:30am-6:00pm · Tue 8:30am-6:00pm · Wed 8:30am-6:00pm · Thu 8:30am-7:30pm · Fri 8:30am-6:00pm · Sat 9:00am-5:00pm · Sun 8:30am-5:00pm (public holiday hours may differ)",
+      "hours_source": "https://pacificsmilesdental.com.au/locations/brookvale/",
+      "billing": "Page promotes '41 days to use your dental extras' (reset dates and rollover rules vary by health fund and policy). No bulk billing, CDBS, HICAPS or payment-plan wording on the location page.",
+      "billing_source": "https://pacificsmilesdental.com.au/locations/brookvale/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Website is the clinic's location page on the Pacific Smiles Dental corporate site; web_check refers to pacificsmilesdental.com.au. /llms.txt returned 200 but as text/html (soft-404), so llms_txt=false. General dentists are taken from news headlines on the page (a full team page was not opened); the roster may be incomplete. The .md mentions NIB/Medibank preferred provider; that is not stated on this page."
+    },
+    "Primary Dental Brookvale (Warringah Medical & Dental Centre)": {
+      "website": "https://www.primarydental.com.au/dental-centre/brookvale/",
+      "practitioners": [
+        {
+          "name": "Dr Kevin Rhee",
+          "qualification": null,
+          "notes": "Clear aligners & orthodontics; dental implants; cosmetic dentistry (listed under 'Meet the Dentists at Brookvale'; described as independent dentists)"
+        },
+        {
+          "name": "Dr Lindsay Chen",
+          "qualification": null,
+          "notes": "Cosmetic dentistry; dental implants; clear aligners (listed under 'Meet the Dentists at Brookvale'; described as independent dentists)"
+        },
+        {
+          "name": "Dr Maral Amiri",
+          "qualification": null,
+          "notes": "Wisdom teeth; complex extractions & oral surgery; clear aligners & orthodontics; root canal (listed under 'Meet the Dentists at Brookvale'; described as independent dentists)"
+        },
+        {
+          "name": "Dr Mark Makram",
+          "qualification": null,
+          "notes": "Children's dentistry; root canal; teeth whitening (listed under 'Meet the Dentists at Brookvale'; described as independent dentists)"
+        },
+        {
+          "name": "Dr Neville Segall",
+          "qualification": null,
+          "notes": "Cosmetic dentistry; children's dentistry; preventive & general (listed under 'Meet the Dentists at Brookvale'; described as independent dentists)"
+        }
+      ],
+      "practitioners_source": "https://www.primarydental.com.au/dental-centre/brookvale/",
+      "hours": "Mon 8:00am-6:00pm · Tue 8:00am-6:00pm · Wed 8:00am-6:00pm · Thu 8:00am-6:00pm · Fri 8:00am-6:00pm · Sat 8:00am-6:00pm · Sun 8:00am-6:00pm · Public holidays 9:00am-5:00pm",
+      "hours_source": "https://www.primarydental.com.au/dental-centre/brookvale/",
+      "billing": "'Our Brookvale clinic accepts all health funds as well as Afterpay'; 'We accept most health funds' and 'Every Primary Dental location has a preferred provider of one or more major health funds'; Medicare Child Dental Benefit Schedule (CDBS) available at the centre (independent dentists also offer services under CDBS, accept government vouchers and DVA card holders); new patient check and clean offer from $249 (dental benefits may apply); payment plans available with Afterpay.",
+      "billing_source": "https://www.primarydental.com.au/dental-centre/brookvale/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "HOURS CONFLICT with the source .md (Mon 8:30am-6:30pm, Tue 8:00am-6:00pm, Wed-Sat 8:00am-6:00pm, Sun 8:00am-6:30pm): the clinic page now shows 8:00am-6:00pm all seven days. Site calls the premises 'Brookvale Medical & Dental Centre' (10 Dale Street), the .md says 'Warringah Medical & Dental Centre'. Page has an 'Email Us' button but no email address printed, so email is null. Site is the Primary Dental (ForHealth Group) corporate domain; web_check refers to primarydental.com.au (generator WordPress)."
+    },
+    "HCF Dental Centre Brookvale": {
+      "website": "https://www.hcf.com.au/locations/hcf-centres/hcf-dental-centre",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon-Fri 8:00am-5:00pm (excluding public holidays) · Sat Not stated · Sun Not stated",
+      "hours_source": "https://www.hcf.com.au/overseas-health-cover/locations/hcf-centres/hcf-dental-centres",
+      "billing": "HCF page: members with eligible extras cover can get no-gap 1-2 surface direct fillings (offer until 31 December 2026) and 100% back on 1 or 2 check-ups and scale and cleans per year (selected covers, waiting periods and annual limits apply); centres are part of a 'No-Gap provider network of over 10,000 dentists'; gap payments accepted by Mastercard, Visa and Amex.",
+      "billing_source": "https://www.hcf.com.au/locations/hcf-centres/hcf-dental-centre",
+      "email": "hcfdentalbrookvale@hcf.com.au",
+      "email_source": "https://www.hcf.com.au/overseas-health-cover/locations/hcf-centres/hcf-dental-centres",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Adobe Experience Manager (inferred from /etc.clientlibs and /content/dam asset paths)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Listing on hcf.com.au (corporate site, not a clinic-specific site); web_check refers to hcf.com.au. Centre listed as 'Brookvale Dental Centre, Level 2 Rooftop, Westfield Warringah Mall, Condamine Street', phone (02) 9907 5600 (matches .md). No Brookvale-specific practitioner names are published on the pages opened (HCF videos name dentists Dr Chris Ho and Dr Frank Tan but not as Brookvale staff; Dr Frank Tan's orthodontics is stated as only at the Sydney CBD centre), so practitioners is empty. The .md lists hours Mon-Fri 8:00am-5:00pm, consistent. /wp-json/ not applicable (request failed / not WordPress)."
+    },
+    "The Dentists": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": null,
+      "notes": "Retry candidate. Search results for '\"The Dentists\" 680 Pittwater Road Brookvale' (Bing) surfaced only directory listings (MapQuest, chamberofcommerce, Healthengine, Cylex, AltairGuide, Yellow Pages), no official clinic website. Healthengine listing (opened) is an unclaimed profile with address 680 Pittwater Road and two phone numbers only: no hours, practitioners, billing or email. Healthdirect and Dentist.com.au profiles not opened; no web_check run because no official domain was found."
+    },
+    "Vale Dental Practice": {
+      "website": "https://www.valedental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Oleg Chepurin",
+          "qualification": "BA BDS MFDS",
+          "notes": "Described as principal dentist"
+        },
+        {
+          "name": "Dr Ashish Gohil",
+          "qualification": "BDS Hons (Cardiff), MFDS RCS (Eng), MJDF, MCGDent (UK), GradDipClinDent (Oral Implants) (Sydney)",
+          "notes": "Associate dentist ('Dr Ash')"
+        },
+        {
+          "name": "Dr Aoife McDonnell",
+          "qualification": null,
+          "notes": "Dentist at Vale Dental (as stated on team page)"
+        }
+      ],
+      "practitioners_source": "https://www.valedental.com.au/our-team",
+      "hours": "Mon 8:00am-6:30pm · Tue 8:00am-6:30pm · Wed 8:00am-6:30pm · Thu 8:00am-6:30pm · Fri 8:30am-5:30pm · Sat/Sun Upon request (site: 'opening hours are subject to change; please call to confirm')",
+      "hours_source": "https://www.valedental.com.au/contact",
+      "billing": "Payment Options page: 'we welcome patients with all Private Health Funds' with 'on-the-spot claims'; 'in-house or third-party financing depending on treatment' (payment plans).",
+      "billing_source": "https://www.valedental.com.au/payment-plans",
+      "email": "reception@valedental.com.au",
+      "email_source": "https://www.valedental.com.au/contact (mailto link)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Phone on site (02) 8021 2999 differs from the .md listing (02) 9938 4433. Site address is 'Level 2, 1A Cross St' (matches .md). Squarespace robots.txt lists AI crawler user-agents but no 'Disallow: /' was present for any of them (no blocks)."
+    }
+  }
+}

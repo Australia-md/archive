@@ -1,0 +1,79 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bright On Bay Dental": {
+      "website": "https://brightonbaydental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Janice Lau",
+          "qualification": "BDS (Hons)",
+          "notes": "Principal dentist and owner"
+        },
+        {
+          "name": "Dr Alan Trinh",
+          "qualification": null,
+          "notes": "Implants, wisdom teeth removal and surgical extractions"
+        },
+        {
+          "name": "Dr Mei Lai",
+          "qualification": "Described as both a qualified dentist and dental hygienist",
+          "notes": null
+        },
+        {
+          "name": "Rehab Osman",
+          "qualification": "Bachelor of Oral Health, University of Sydney, 2013 (as stated)",
+          "notes": "Oral health therapist / dental hygienist"
+        },
+        {
+          "name": "Vano Ravendiran",
+          "qualification": null,
+          "notes": "Oral health therapist"
+        }
+      ],
+      "practitioners_source": "https://brightonbaydental.com.au/",
+      "hours": "Mon 9am-5:30pm · Tue 9am-5:30pm · Wed Closed · Thu 9am-5:30pm · Fri 9am-5:30pm · Sat 9am-1pm · Sun Closed",
+      "hours_source": "https://brightonbaydental.com.au/",
+      "billing": "Homepage: Child Dental Benefits Schedule available for eligible children (confirm eligibility before booking); promotional offers (free Invisalign/orthodontic consult, whitening specials) with terms and conditions. Payment-method FAQ not expanded.",
+      "billing_source": "https://brightonbaydental.com.au/",
+      "email": "brightonbaydental@live.com.au",
+      "email_source": "https://brightonbaydental.com.au/",
+      "notes": "Hours match the existing directory entry (Mon-Tue split-session times in the directory entry are not shown on the site).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Family Dental Practice": {
+      "website": "https://familydentalpractice.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Fiona Gallagher",
+          "qualification": "Practising since 1987; RACDS general practice fellowship 1992 (as stated)",
+          "notes": "Referred to as Dr Gallagher / Dr Fiona on the site"
+        }
+      ],
+      "practitioners_source": "https://familydentalpractice.com.au/",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:30am-5:00pm · Thu Closed · Fri 8:30am-5:00pm · Sat 8:00am-12:00pm · Sun Closed",
+      "hours_source": "https://familydentalpractice.com.au/contact/",
+      "billing": "Payment policy: payment required at time of treatment; accepts Cash, Eftpos, Amex, Mastercard, Visa, Afterpay, ZipPay and Veteran Affairs.",
+      "billing_source": "https://familydentalpractice.com.au/contact/",
+      "email": "toothfairy@familydentalpractice.com.au",
+      "email_source": "https://familydentalpractice.com.au/",
+      "notes": "Source conflict: existing directory entry shows Mon-Wed 8-5, Thu Closed, Fri 8-4, Sat 8-12; clinic contact page shows Mon, Tue, Wed, Fri 8:30am-5pm, Thu Closed, Sat 8am-12pm.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

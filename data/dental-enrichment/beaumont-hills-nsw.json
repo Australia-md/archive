@@ -1,0 +1,42 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Precise Dental Surgery - Beaumont Hills": {
+      "website": "https://www.precisedentalsurgery.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Payam Poursoltan",
+          "qualification": "B.D.Sc (Melb), FRACDS, Grad Cert. Pros (Syd), M.Sc (Orthodontics)",
+          "notes": "Principal Dentist & Owner (group-wide team page)"
+        },
+        {
+          "name": "Dr Catreen Abbas",
+          "qualification": "B.Dent",
+          "notes": "Group-wide team page; location not specified"
+        },
+        {
+          "name": "Dr Richard Oh",
+          "qualification": "B.Dent (Syd), B.Eng (Biomed)(Hons)(Syd)",
+          "notes": "Group-wide team page; location not specified"
+        }
+      ],
+      "practitioners_source": "https://www.precisedentalsurgery.com.au/our-team/",
+      "hours": "Mon 9:00am-6:00pm · Tue 9:00am-6:00pm · Wed 9:00am-6:00pm · Thu 9:00am-6:00pm · Fri 9:00am-6:00pm · Sat 9:00am-6:00pm · Sun not listed",
+      "hours_source": "https://www.precisedentalsurgery.com.au/",
+      "billing": "Home page: 'We accept ALL PRIVATE HEALTH INSURANCES and offer On-the-Spot claiming'; Bupa Members First Platinum provider and CBHS Preferred provider at the Kellyville and Beaumont Hills practices (Medibank and CBHS Preferred at Edgecliff).",
+      "billing_source": "https://www.precisedentalsurgery.com.au/",
+      "email": "info@precisedentalsurgery.com.au",
+      "email_source": "https://www.precisedentalsurgery.com.au/contact-us/ (listed under Beaumont Hills)",
+      "notes": "Hours are the group-wide home-page statement (9AM-6PM, Monday-Saturday), not Beaumont Hills specific; the source md says Mon-Fri 9-6 with Sat-Sun unconfirmed. Team page covers the group's three practices (Beaumont Hills, Kellyville Village, Edgecliff), so Beaumont Hills roster is unconfirmed. wp-json returned 403 but wp-content assets present, so WordPress inferred.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

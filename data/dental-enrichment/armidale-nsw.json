@@ -1,0 +1,178 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Maven Dental Armidale": {
+      "website": "https://mavendental.com.au/dentists/maven-dental-armidale/",
+      "practitioners": [
+        {
+          "name": "Dr Den Sapkota",
+          "qualification": "Bachelor of Dental Surgery, Tribhuvan University (Nepal), 2008",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Oripa Waqa",
+          "qualification": "Bachelor of Dental Surgery (Fiji School of Medicine/USP); Post Graduate Diploma - Oral Surgery (Fiji National University); Doctorate Clinical Dentistry (University of Otago)",
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Dr Peter Norton",
+          "qualification": "Dental degree, University of Adelaide, 2004",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Aparna Ayyalasomayajula",
+          "qualification": "BDS (SRM Dental College, Chennai); MDS Periodontics (Sri Ramachandra Dental College & Hospital)",
+          "notes": "Associate Dentist"
+        }
+      ],
+      "practitioners_source": "https://mavendental.com.au/dentists/maven-dental-armidale/meet-the-team/",
+      "hours": "Mon 8:00am-5:00pm · Tue 8:00am-5:00pm · Wed 8:00am-5:00pm · Thu 8:00am-5:00pm · Fri 8:00am-4:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://mavendental.com.au/dentists/maven-dental-armidale/",
+      "billing": "Child Dental Benefits Schedule offered ('Your child may be eligible for up to $1,158 in basic dental services'); payment options listed: Afterpay (pay in 4), Zip, Humm interest-free dental ('at participating Maven Dental clinics').",
+      "billing_source": "https://mavendental.com.au/dentists/maven-dental-armidale/",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Maven Dental is a Dental Support Organisation; dentists operate independent practices from its clinics. Site states a practitioner's registration status in prose; deliberately not reproduced. No enquiry email printed on pages opened. /wp-json/ 404 and no generator meta."
+    },
+    "Henderson Dental": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9:00am-1:00pm · Tue 9:00am-3:30pm · Wed 9:00am-3:30pm · Thu 9:00am-3:30pm · Fri not listed · Sat not listed · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/armidale-2350-nsw/henderson-dental/dentists/c088509f-37eb-9f7b-956c-e6b558b73494",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official website found or listed on Healthdirect (only a Facebook page and directories surfaced). Healthdirect lists Mon-Thu only; Fri/Sat/Sun 'not listed' (not 'Closed'). web_check not applicable (no clinic domain). Retry candidate for practitioners/billing/email."
+    },
+    "Dewhurst Dental": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 8:00am-5:30pm · Tue 8:00am-5:30pm · Wed 8:00am-5:30pm · Thu 8:00am-5:30pm · Fri 8:00am-12:30pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/armidale-2350-nsw/dewhurst-dental/dentists/5df6153b-b7b6-1f83-af46-78851cd6d6ce",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@dewhurstdental.com.au",
+      "email_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/armidale-2350-nsw/dewhurst-dental/dentists/5df6153b-b7b6-1f83-af46-78851cd6d6ce",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "Healthdirect links www.dewhurstdental.com.au but both www and bare host returned a browser error page on 2026-11-20 (dead), so website=null, reachable=false. Friday hours taken from Healthdirect 'Today' row (checked on a Friday). Healthdirect notes 'Existing patients only'. Retry candidate for practitioners/billing."
+    },
+    "Armidale Minto Dental": {
+      "website": "https://www.armidalemintodental.net/",
+      "practitioners": [
+        {
+          "name": "Dr Halina Wojno",
+          "qualification": null,
+          "notes": "Dentist (named on homepage)"
+        },
+        {
+          "name": "Dr Tomasz Kucio",
+          "qualification": null,
+          "notes": "Dentist (listed on Dental Team page)"
+        }
+      ],
+      "practitioners_source": "https://www.armidalemintodental.net/ and https://www.armidalemintodental.net/dental-team.html",
+      "hours": "Mon 8:30am-1:00pm, 2:00pm-5:30pm · Tue 8:30am-1:00pm, 2:00pm-5:30pm · Wed 8:30am-1:00pm, 2:00pm-5:30pm · Thu 8:30am-1:00pm, 2:00pm-5:30pm · Fri 8:30am-1:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.armidalemintodental.net/contact-us.html",
+      "billing": "'We are a registered provider with the Child Dental Benefits Scheme (CDBS), and offer bulk billing to veterans. We welcome members of all private health funds ... We are a nib preferred provider.'",
+      "billing_source": "https://www.armidalemintodental.net/",
+      "email": "reception@armidaleminto.com.au",
+      "email_source": "https://www.armidalemintodental.net/contact-us.html",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Weebly",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "CMS inferred from Weebly-style /uploads/N/N/N/N asset paths and the 'Powered by ... customizable templates' footer (no generator meta). Email domain (armidaleminto.com.au) differs from the website domain (armidalemintodental.net); printed as shown on the contact page. Existing md hours Mon-Thu 8:30-5:30 (site shows a 1-2pm break) and Fri 8:30am-1pm."
+    },
+    "Markham Street Dental": {
+      "website": "https://www.markhamstdental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Joseph Nyepetsi",
+          "qualification": "BDS (Hons), Grad Dip Ortho, Cert Dental Implants, GCM",
+          "notes": "Dentist; practice principal as described on site"
+        }
+      ],
+      "practitioners_source": "https://www.markhamstdental.com.au/location/armidale/2352",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:30am-5:00pm · Thu 8:30am-5:00pm · Fri 8:30am-5:00pm · Sat Closed · Sun Closed",
+      "hours_source": "https://www.markhamstdental.com.au/location/armidale/2352",
+      "billing": "Financial info page: 'we accept all health funds'; HICAPS on-the-spot claims; Medibank preferred provider (gap-free periodic exams, cleans and fluoride applications); HCF More for Teeth Program (gap-free periodic cleans, exams, x-rays); Medicare bulk billing for children eligible for CDBS (no gap); online claiming for DVA patients; payment plans offered.",
+      "billing_source": "https://www.markhamstdental.com.au/financial-info",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "The Dental Site (dental website platform)",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "CCBot",
+          "Bytespider"
+        ],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "robots.txt explicitly Disallow: / for CCBot and Bytespider; explicitly Allow: / (with Crawl-delay 10) for GPTBot, OAI-SearchBot, Google-Extended, PerplexityBot, ClaudeBot and anthropic-ai. CMS inferred from the '/thedentalsitecontent' paths in robots.txt (no generator meta; /wp-json/ returned 403). /llms.txt is a real generated text file. No email printed (form only); mobile 0432 298 182 also listed. Existing md hours Fri 8am-5pm; site shows 8:30am-5pm."
+    },
+    "Armidale Dental Centre": {
+      "website": "https://www.armidaledentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Samuel Martin",
+          "qualification": null,
+          "notes": "Dentist; runs the practice founded by Harry Martin in 1986 (as stated on homepage)"
+        }
+      ],
+      "practitioners_source": "https://www.armidaledentalcare.com.au/",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-7:00pm · Wed 8:30am-5:00pm · Thu 8:30am-5:00pm · Fri 8:30am-5:00pm · Sat not listed · Sun not listed",
+      "hours_source": "https://www.armidaledentalcare.com.au/",
+      "billing": null,
+      "billing_source": null,
+      "email": "info@armidaledentalcare.com.au",
+      "email_source": "https://www.armidaledentalcare.com.au/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "The site trades as 'Armidale Dental Care' (same address 138 Marsh Street and phone (02) 6772 9386 as the 'Armidale Dental Centre' listing; Healthdirect uses 'Armidale Dental Centre'). Hours printed as 'Monday - Friday 8:30 AM - 5:00 PM; Tuesdays 8:30 AM - 7:00 PM'; existing md says Mon-Fri 8:30am-6pm. Site has a 'Meet Our Team' section that did not render any names. Wix-generated /llms.txt is a real text file."
+    }
+  }
+}

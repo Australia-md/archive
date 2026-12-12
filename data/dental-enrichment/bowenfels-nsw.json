@@ -1,0 +1,30 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Lithgow Community Private Day Surgery and Specialist Centre": {
+      "website": "https://lcprivate.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": null,
+      "hours_source": null,
+      "billing": null,
+      "billing_source": null,
+      "email": "admin@lcprivate.com.au",
+      "email_source": "https://lcprivate.com.au/Contact-Us.html",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "EverWeb",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "ClaudeBot",
+          "Amazonbot",
+          "GPTBot"
+        ],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site pages opened (Specialist Centre, Contact Us) list no dentists, no oral-surgery/dental service detail, no hours and no billing terms; the staff/service directory is a PDF (Service-Directory.pdf), not opened because downloads are not permitted. Phones on site: Specialist Centre 02 6350 2550, Day Surgery 02 6350 2560. Source .md hours (Mon-Fri 8:30am-5:00pm) are not confirmed by the clinic site. robots.txt disallows / for ClaudeBot, Barkrowler, Amazonbot, GPTBot, PetalBot. CMS from meta generator 'EverWeb 4.3.0'. /llms.txt and /wp-json/ returned HTML 404."
+    }
+  }
+}

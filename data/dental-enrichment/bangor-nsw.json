@@ -1,0 +1,59 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bangor Dental": {
+      "website": null,
+      "practitioners": [
+        {
+          "name": "Dr Stephen Peter Zorbas",
+          "qualification": null,
+          "notes": "Listed as Dentist on HealthEngine practice profile"
+        }
+      ],
+      "practitioners_source": "https://healthengine.com.au/dentist/nsw/bangor/bangor-dental/s83233",
+      "hours": "Mon 9:00am-5:00pm · Tue not listed · Wed 9:00am-5:00pm · Thu not listed · Fri 9:00am-5:00pm · Sat 9:00am-12:00pm · Sun not listed",
+      "hours_source": "https://healthengine.com.au/dentist/nsw/bangor/bangor-dental/s83233",
+      "billing": "HealthEngine profile: 'Bangor Dental is a private billing practice, payment is required at the time of consultation'; preferred provider for 3 health funds (names not read); supported schemes listed: Child Dental Benefits Schedule, Department of Veterans Affairs card holders, Oral Health Fee For Service Scheme (OHFFSS) provider.",
+      "billing_source": "https://healthengine.com.au/dentist/nsw/bangor/bangor-dental/s83233",
+      "email": null,
+      "email_source": null,
+      "notes": "Both candidate domains failed DNS or did not load: bangordental.com.au (DNS_PROBE_FINISHED_NXDOMAIN) and bangordentalsurgery.com.au (the domain printed on HealthEngine; error page). Website recorded null. HealthEngine hours omit Tue/Thu, consistent with md (closed) but recorded here as not listed.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      }
+    },
+    "Koudmani Dental Bangor": {
+      "website": "https://www.koudmanidental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Mouhamad Koudmani",
+          "qualification": "DDS Doctor of Dentistry; M.Sc. in Implantology and Dental Surgery (as stated on site)",
+          "notes": "Founder and principal dentist"
+        }
+      ],
+      "practitioners_source": "https://www.koudmanidental.com.au/about/",
+      "hours": "Mon 9:00am-5:30pm · Tue 9:00am-5:30pm · Wed 9:00am-5:30pm · Thu 9:00am-5:30pm · Fri 9:00am-5:30pm · Sat by appointment only · Sun Closed",
+      "hours_source": "https://www.koudmanidental.com.au/contact/",
+      "billing": null,
+      "billing_source": null,
+      "email": null,
+      "email_source": null,
+      "notes": "Contact page offers a booking request form only; no email printed. No billing statements found on home, about or contact pages. Existing md says Sat 10am-1pm; site says Saturday by appointment only.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

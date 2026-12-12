@@ -96,3 +96,6 @@ debugImage/
 /specs/002-rxai-premium-submission/
 /specs/003-rxai-premium-submission/
 openclaw-dental-cronjob-prompt.md
+# Python bytecode
+__pycache__/
+*.pyc

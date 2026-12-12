@@ -1,0 +1,37 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Local Dental Barham": {
+      "website": "https://localdentalclinics.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jimmi Patel",
+          "qualification": null,
+          "notes": "Listed as General Dentist (dentist.com.au); co-owner of the Local Dental group"
+        },
+        {
+          "name": "Dr Kritika Patel",
+          "qualification": null,
+          "notes": "Named with Dr Jimmi Patel as group dentists/owners on the group About page; Barham roster not confirmed"
+        }
+      ],
+      "practitioners_source": "https://www.dentist.com.au/dentist-detail/local-dental-barham/A22018065",
+      "hours": null,
+      "hours_source": null,
+      "billing": "Group site has a 'Payment Plans' page ('Money can wait, but your pain cannot') but the page text read gave no provider, HICAPS or CDBS detail; page is Deniliquin-branded.",
+      "billing_source": "https://localdentalclinics.com.au/payment-plans",
+      "email": null,
+      "email_source": null,
+      "notes": "Barham is one location on the multi-clinic Local Dental group site (Deniliquin, Hay, Finley, Barham). The only mailto on the site is admindeni@localdentalclinics.com.au (Deniliquin admin, group phone 03 5881 3468), not a Barham enquiry address, so email is null. No Barham-specific hours found on pages read (dentist.com.au profile gives address and phone (03) 5453-3365 only); retry via clinic contact/appointment page or Healthdirect. wp-json returned a soft 200 text/html, so CMS not identified.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Pristine Oral Health Clinic": {
+      "website": "https://www.pristineohc.com.au/",
+      "practitioners": [
+        {
+          "name": "Brianna Grace",
+          "qualification": "B.O.H (UON); Bachelor of Oral Health, University of Newcastle (2008)",
+          "notes": "Dental Hygienist, Owner & Operator"
+        },
+        {
+          "name": "Dr Barry Collins",
+          "qualification": "B.D.S. (JCU); Bachelor of Dental Surgery, James Cook University (2013)",
+          "notes": "Dental Surgeon; available for dental appointments on Fridays"
+        }
+      ],
+      "practitioners_source": "https://www.pristineohc.com.au/",
+      "hours": "Tue-Fri (times not published); Mon not listed; Sat not listed; Sun not listed",
+      "hours_source": "https://www.pristineohc.com.au/",
+      "billing": null,
+      "billing_source": null,
+      "email": "pristineohc@outlook.com",
+      "email_source": "https://www.pristineohc.com.au/ (mailto link on site)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Home page says the clinic operates Tuesday-Friday and gives phone 0422 226 014; no opening times. No billing, health fund or payment information found on the home page. Meta generator 'Wix.com Website Builder'. robots.txt blocks only PetalBot (Disallow: /) among named bots; User-agent * is allowed. /llms.txt is a real 200 text/plain file. Other Bulahdelah dental sites appeared in search results (bulahdelahdental.com.au, bulahdelahmedical.com.au listing) but were not opened. Retry candidates: billing, Tue-Fri hours."
+    }
+  }
+}

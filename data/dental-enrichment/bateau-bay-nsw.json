@@ -1,0 +1,74 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Pacific Smiles Dental - Bateau Bay": {
+      "website": "https://pacificsmilesdental.com.au/locations/bateau-bay/",
+      "practitioners": [
+        {
+          "name": "Iain Henderson",
+          "qualification": null,
+          "notes": "Listed as 'General Dentist with Special Interest in Implants' under Specialist dentists"
+        },
+        {
+          "name": "Nicholas Lototzky",
+          "qualification": null,
+          "notes": "Listed as 'Dental Prosthetist (Dentures)'"
+        },
+        {
+          "name": "Dr Mojtaba Dian",
+          "qualification": null,
+          "notes": "Named in clinic news post 'Trusted Family Dentist at Pacific Smiles Dental Bateau Bay'"
+        }
+      ],
+      "practitioners_source": "https://pacificsmilesdental.com.au/locations/bateau-bay/",
+      "hours": "Mon 8:30am-5:00pm · Tue 8:30am-5:00pm · Wed 8:00am-4:30pm · Thu 9:00am-6:00pm · Fri 9:00am-4:30pm · Sat 9:00am-4:30pm · Sun Closed (site: public holiday hours may differ)",
+      "hours_source": "https://pacificsmilesdental.com.au/locations/bateau-bay/",
+      "billing": "Payment options page: payment plans for treatments with out-of-pocket cost over $1000, direct debit payment plans, Afterpay and zipMoney ('interest-free dental payment plans' per site); participating centres only. Location page: 'Child Dental Care' service listed; no bulk billing or HICAPS statement read.",
+      "billing_source": "https://pacificsmilesdental.com.au/payment-options/",
+      "email": null,
+      "email_source": null,
+      "notes": "Hours on clinic page now differ from md: Mon-Tue 8:30-5:00 (md 5:30), Fri 8:30-5:00 in md vs 9:00-4:30 on site, Sat 9:00-4:30 (md 5:00). Languages spoken listed: Persian, German. llms.txt URL returned HTTP 200 text/html (soft 404), recorded false.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Gentle Dental Bateau Bay": {
+      "website": "https://gentledentalbb.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Manish Taneja",
+          "qualification": "Bachelor of Dental Surgery 1997; MBA in healthcare (as stated on site)",
+          "notes": "Special interest in prosthodontics"
+        },
+        {
+          "name": "Dr Shveta Taneja",
+          "qualification": "Bachelor of Dental Surgery 2000; Australian Dental Council certification examination completed (as stated on site)",
+          "notes": "General dentistry and orthodontics interest"
+        }
+      ],
+      "practitioners_source": "https://gentledentalbb.com.au/",
+      "hours": "Mon 9:00am-5:00pm · Tue 9:00am-5:00pm · Wed not listed · Thu 9:00am-5:00pm · Fri not listed · Sat not listed · Sun not listed (site prints 'Mon, Tues & Thu : 09:00 am - 05:00 pm' for Bateau Bay)",
+      "hours_source": "https://gentledentalbb.com.au/",
+      "billing": "Homepage Payment Options: gap-free preventive services for eligible members of HCF Extras, RT Health and CBHS Health Fund; interest-free payment plans through Humm; Afterpay accepted for eligible treatments; Medicare bulk billing for eligible children under 18 via the Child Dental Benefits Schedule (CDBS); cash, EFTPOS, Visa and Mastercard accepted.",
+      "billing_source": "https://gentledentalbb.com.au/",
+      "email": "reception@gentledentalbb.com.au",
+      "email_source": "https://gentledentalbb.com.au/ (Bateau Bay contact block; info@gentledentalbb.com.au is printed for the Budgewoi location)",
+      "notes": "Hours conflict with md (Mon, Wed, Thu 9:30-5:30; Tue by appointment; Fri closed). Site is a two-location page (Budgewoi and Bateau Bay).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

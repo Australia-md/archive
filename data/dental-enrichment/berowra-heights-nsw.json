@@ -1,0 +1,98 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Clear Dental - Berowra Heights": {
+      "website": "https://www.cleardental.com.au/berowra-dentist.html",
+      "practitioners": [
+        {
+          "name": "Dr Olivia Gao",
+          "qualification": null,
+          "notes": "Listed on Berowra Heights team (Berowra Heights & Chatswood)"
+        },
+        {
+          "name": "Dr Fiona Lo",
+          "qualification": null,
+          "notes": "Listed on Berowra Heights team (Chatswood & Berowra Heights)"
+        },
+        {
+          "name": "Dr Philip Mak",
+          "qualification": null,
+          "notes": "Listed on Berowra Heights team (Chatswood & Berowra Heights)"
+        },
+        {
+          "name": "Dr Johnson Huang",
+          "qualification": null,
+          "notes": "Listed as All Branches; llms.txt names him principal dentist"
+        },
+        {
+          "name": "Dr Sophia Ha",
+          "qualification": null,
+          "notes": "Listed on Berowra Heights team (Berowra Heights)"
+        },
+        {
+          "name": "Tiffany Yue",
+          "qualification": null,
+          "notes": "Listed as Therapist (Chatswood, Wentworth Point, Castle Hill & Berowra Heights)"
+        },
+        {
+          "name": "Dr Katrina Lowe",
+          "qualification": null,
+          "notes": "Listed on Berowra Heights team (Berowra Heights & Toronto)"
+        }
+      ],
+      "practitioners_source": "https://www.cleardental.com.au/berowra-dentist.html",
+      "hours": "Mon-Sat 9am-6pm · Sun not listed (page states Mon-Sat 9am-6pm; closed public holidays)",
+      "hours_source": "https://www.cleardental.com.au/berowra-dentist.html",
+      "billing": "Preferred provider for Bupa, nib and CBHS members; claim on the spot with any health fund card; written estimate before larger treatments; payment plans available for treatments such as implants and Invisalign.",
+      "billing_source": "https://www.cleardental.com.au/berowra-dentist.html",
+      "email": "info@cleardental.com.au",
+      "email_source": "https://www.cleardental.com.au/berowra-dentist.html (mailto link)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Berowra Dental Care": {
+      "website": "https://berowradental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Sherif Ibrahim",
+          "qualification": null,
+          "notes": "Individual profile page on clinic site; bio text not retrievable"
+        },
+        {
+          "name": "Dr Ashna Vora",
+          "qualification": null,
+          "notes": "Individual profile page on clinic site; bio text not retrievable"
+        },
+        {
+          "name": "Dr Shivani Rattan",
+          "qualification": null,
+          "notes": "Individual profile page on clinic site; bio text not retrievable"
+        }
+      ],
+      "practitioners_source": "https://berowradental.com.au/ (profile pages /dr-sherif-ibrahim/, /dr-ashna-vora/, /dr-shivani-rattan/)",
+      "hours": "Mon-Fri 8:15am-6:00pm · Sat 8:15am-12:00pm · Sun Closed (site footer); contact page lists Mon-Fri 8:00am-5:30pm · Sat 8:00am-12:00pm",
+      "hours_source": "https://berowradental.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "berowradental@outlook.com",
+      "email_source": "https://berowradental.com.au/contact-us/",
+      "notes": "Source conflict: footer on contact page shows Mon-Fri 8:15am-6pm, while the contact block on the same page shows Mon-Fri 8:00am-5:30pm. Site also has profile pages for Shaida Taghizadeh-Burkli and Anders Claesson (not linked in the earlier clinic list; role not shown).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

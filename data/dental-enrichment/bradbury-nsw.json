@@ -1,0 +1,57 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bradbury Dental Surgery": {
+      "website": "https://www.bradburydentalsurgery.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Gurinder Matharu (\"Dr Shelly\")",
+          "qualification": null,
+          "notes": "Listed in the team menu and on the homepage Campbelltown Dental Team"
+        },
+        {
+          "name": "Dr Ravi Inder Singh Rai",
+          "qualification": null,
+          "notes": "Listed on homepage team (as Dr Ravi Rai) and team menu"
+        },
+        {
+          "name": "Dr Sumita Sharma",
+          "qualification": null,
+          "notes": "Listed on homepage team and team menu"
+        },
+        {
+          "name": "Dr Ramandeep Kaur Bhullar",
+          "qualification": null,
+          "notes": "Listed in the site team menu (not on the homepage team strip)"
+        },
+        {
+          "name": "Dr Umayal Narayanan",
+          "qualification": null,
+          "notes": "Listed in the site team menu (not on the homepage team strip)"
+        },
+        {
+          "name": "Francois Benier-Alleaume",
+          "qualification": null,
+          "notes": "Listed in the homepage team strip and menu; role not shown on pages read"
+        }
+      ],
+      "practitioners_source": "https://www.bradburydentalsurgery.com.au/",
+      "hours": "Mon-Fri 9:00am-6:00pm \u00b7 Sat 9:00am-3:00pm \u00b7 Sun not listed",
+      "hours_source": "https://www.bradburydentalsurgery.com.au/ (site header and footer)",
+      "billing": "Homepage: 'we process all Australian health fund claims instantly on-the-spot with HICAPS, so you only pay the gap'; Preferred Provider for Medibank, Bupa and nib; flexible payment options ('Smile Now, Pay Later'); claims directly for HCF, ahm, Australian Unity, Defence Health, Teachers Health, CBHS, HBF, GMHBA, Health Partners, TUH, Westfund, Navy Health, Police Health, Nurses & Midwives Health, Peoplecare. Site says it is ADA accredited. No bulk billing or CDBS claim seen on the homepage.",
+      "billing_source": "https://www.bradburydentalsurgery.com.au/",
+      "email": "info@bradburydentalsurgery.com.au",
+      "email_source": "https://www.bradburydentalsurgery.com.au/ (printed in site header/footer)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Wix",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": true,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Hours: site lists Sat 9:00am-3:00pm and Mon-Fri 9:00am-6:00pm; source .md notes Healthdirect listed Mon-Fri 9:00am-5:30pm (conflict; Healthdirect not re-opened). Meta generator 'Wix.com Website Builder'. robots.txt disallows only /admin/, /backend/, /blog/tags/ for User-agent *. /llms.txt is a real 200 text/plain file. /wp-json/ returned HTML 404."
+    }
+  }
+}

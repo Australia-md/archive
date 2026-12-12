@@ -1,0 +1,169 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "The Dental Practice": {
+      "website": "https://www.dentalpractice.net.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jessica Bloomfield",
+          "qualification": null,
+          "notes": "Listed on team page (names only)"
+        },
+        {
+          "name": "Dr William Fitzpatrick",
+          "qualification": null,
+          "notes": "Listed on team page (names only)"
+        },
+        {
+          "name": "Dr Jake Ball",
+          "qualification": null,
+          "notes": "Listed on team page (names only)"
+        }
+      ],
+      "practitioners_source": "https://www.dentalpractice.net.au/our-team/",
+      "hours": "Mon 8.30am-6.30pm · Tue 8am-5pm · Wed 8am-5pm · Thu 8am-5pm · Fri 8am-2.30pm · Sat Closed · Sun Closed (closed weekends and public holidays)",
+      "hours_source": "https://www.dentalpractice.net.au/contact/",
+      "billing": "Homepage mentions 'Find the payment plan that's right for you'; no other billing claims found.",
+      "billing_source": "https://www.dentalpractice.net.au/",
+      "email": null,
+      "email_source": null,
+      "notes": "No enquiry email printed (contact form only). Team page lists Dr Jake Ball in addition to the two doctors in the source md. robots.txt has 'User-agent: * / Disallow: /*' (blanket disallow), recorded as blocked '*'.",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [
+          "*"
+        ],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Bowman Dental": {
+      "website": "https://www.bowmandental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Kathy Bowman",
+          "qualification": "BDSc Hons Qld, BDSt Qld",
+          "notes": null
+        },
+        {
+          "name": "Dr Theresa Cook",
+          "qualification": "BDS Hons Syd",
+          "notes": null
+        },
+        {
+          "name": "Dr Caleb Auhl",
+          "qualification": "BDSc CSU",
+          "notes": null
+        },
+        {
+          "name": "Dr Gabrielle Starr",
+          "qualification": "BDS Hons Qld",
+          "notes": null
+        },
+        {
+          "name": "Dr Emily Linn",
+          "qualification": "BDSc CSU",
+          "notes": null
+        },
+        {
+          "name": "Dr Patrick Bowman",
+          "qualification": "Bachelor of Dental Science (Honours), University of Queensland, 2016",
+          "notes": "Periodontal studies at Melbourne University"
+        }
+      ],
+      "practitioners_source": "https://www.bowmandental.com.au/about/our-team/",
+      "hours": "Mon 8.30am-5.30pm · Tue 7.30am-5.30pm · Wed 7.30am-5.30pm · Thu 7.30am-5.30pm · Fri 7.30am-5.00pm · Sat 8.00am-12.30pm · Sun Closed (treatment appointment times)",
+      "hours_source": "https://www.bowmandental.com.au/about/our-practice/",
+      "billing": "Payment required at time of appointment; EFTPOS, cash, all major credit cards and cheques accepted; on-the-spot health fund claims through HICAPS.",
+      "billing_source": "https://www.bowmandental.com.au/about/our-practice/",
+      "email": "info@bowmandental.com.au",
+      "email_source": "https://www.bowmandental.com.au/about/our-practice/",
+      "notes": "Site also lists reception hours: Mon-Thu 8.30am-5.30pm, Fri 8.30am-5.00pm, Sat 8.30am-12.30pm. Team page differs from md (Dr Gerrard Bowman not listed).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Centre For Dental Excellence": {
+      "website": "https://www.cdebathurst.com/",
+      "practitioners": [
+        {
+          "name": "Dr William Chua",
+          "qualification": "BDS (Sydney Uni), graduated 1988",
+          "notes": "Practising in Bathurst for over 30 years; aesthetic dentistry and full mouth rehabilitation"
+        }
+      ],
+      "practitioners_source": "https://www.cdebathurst.com/",
+      "hours": "Mon 9am-5pm · Tue 9am-5pm · Wed 9am-5pm · Thu 9am-5pm · Fri not listed · Sat not listed · Sun not listed",
+      "hours_source": "https://www.cdebathurst.com/",
+      "billing": "Homepage services list includes 'CDBS' (no further billing terms stated).",
+      "billing_source": "https://www.cdebathurst.com/",
+      "email": "cdebathurst@hotmail.com",
+      "email_source": "https://www.cdebathurst.com/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Squarespace",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    },
+    "Bathurst Dental Care": {
+      "website": "https://bathurstdentalcare.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Charles Wong",
+          "qualification": "BOHDS, GDipDent",
+          "notes": "Griffith University"
+        },
+        {
+          "name": "Dr Jun Han Yoon",
+          "qualification": "M.Dent, M.Sc (Oral Implantology), B.Med Sci, B.Sci (Hons), FICOI, DICOI",
+          "notes": null
+        },
+        {
+          "name": "Dr Lap Ip",
+          "qualification": null,
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Renita Tin",
+          "qualification": "Bachelor of Health Sciences in Dentistry and Masters of Dentistry (La Trobe University)",
+          "notes": "Dentist"
+        },
+        {
+          "name": "Dr Josh Chin",
+          "qualification": "Bachelor of Dental Science (Hons), University of Queensland",
+          "notes": "Dentist"
+        }
+      ],
+      "practitioners_source": "https://bathurstdentalcare.com.au/our-team/",
+      "hours": "Mon 8:30AM-6:30PM · Tue 8:30AM-6:30PM · Wed 8:30AM-6:30PM · Thu 8:30AM-6:30PM · Fri 8:30AM-6:30PM · Sat 8:00AM-4:00PM · Sun Closed",
+      "hours_source": "https://bathurstdentalcare.com.au/ (footer business hours)",
+      "billing": "Site menu has 'Afterpay' and 'Zipmoney' pages; no other billing claims found.",
+      "billing_source": "https://bathurstdentalcare.com.au/",
+      "email": "info@bathurstdentalcare.com.au",
+      "email_source": "https://bathurstdentalcare.com.au/",
+      "notes": "Team page lists three dentists not in the source md (Lap Ip, Renita Tin, Josh Chin).",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress (Elementor)",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}

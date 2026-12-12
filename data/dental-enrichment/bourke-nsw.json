@@ -1,0 +1,26 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Bourke Aboriginal Corporation Health Service (BACHS)": {
+      "website": "https://bachs.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon-Fri 9am-5pm (clinic hours); Sat/Sun not listed",
+      "hours_source": "https://bachs.com.au/contact/",
+      "billing": "Services page: 'Bourke Aboriginal Corporation Health Service Bulk Bills for all Medicare rebateable fees' (valid Medicare card needed); charges may apply for services outside Medicare scope or for patients not covered by Medicare; payment at time of appointment by credit card via eftpos (no cash); the GP service is stated as 'All services are bulk-billed'. The Dental Clinic section does not state its own billing terms, so dental bulk billing is not confirmed.",
+      "billing_source": "https://bachs.com.au/services/",
+      "email": "admin@bachs.com.au",
+      "email_source": "https://bachs.com.au/contact/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Dental Clinic described on services page (routine checkups, professional cleans, dental X-rays, fillings, extractions, oral health assessments) but no dentist names published on pages opened. Hours given are general clinic hours, not dental-specific. WordPress (Elementor 4.3.5 generator meta, /wp-content/ present); Yoast robots.txt allows all. /llms.txt returned HTML 404."
+    }
+  }
+}

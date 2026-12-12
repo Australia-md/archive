@@ -1,0 +1,173 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Today's Dental Auburn": {
+      "website": "https://todaysdental.au/locations/auburn-dentist/",
+      "practitioners": [
+        {
+          "name": "Dr Kenneth Lee",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Jonathan Low",
+          "qualification": null,
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Dr Kevin Shum",
+          "qualification": null,
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Dr Hanna Cho",
+          "qualification": null,
+          "notes": "Associate Dentist"
+        },
+        {
+          "name": "Michelle Long",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        },
+        {
+          "name": "Kaitlin Nguyen",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://todaysdental.au/locations/auburn-dentist/",
+      "hours": "Mon 10am-6pm · Tue 10am-6pm · Wed 10am-6pm · Thu 10am-6pm · Fri 10am-6pm · Sat 9am-2pm · Sun not listed",
+      "hours_source": "https://todaysdental.au/locations/auburn-dentist/",
+      "billing": "Site states: 'Enjoy on the spot health fund claims with HICAPS and all health fund companies. Additionally, we offer flexible payment plans with Afterpay.'",
+      "billing_source": "https://todaysdental.au/locations/auburn-dentist/",
+      "email": "auburn@todaysdental.au",
+      "email_source": "https://todaysdental.au/locations/auburn-dentist/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Source md hours Mon-Fri 9:30am-6pm differ from clinic site (Mon-Fri 10am-6pm). Healthdirect lists older email auburn@todaysdental.net.au and website todaysdental.net.au; current site is todaysdental.au. Sunday not listed on site."
+    },
+    "Auburn Dental Care": {
+      "website": "https://auburndentalcare.com.au/",
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9am-5pm · Tue 9am-5pm · Wed 9am-5pm · Thu 9am-5pm · Fri not listed by Healthdirect (clinic site states 'Monday to Friday') · Sat not listed · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/auburn-2144-nsw/auburn-dental-care/dentists/1de8cc4b-45ef-ada3-c967-0abaea9eace2",
+      "billing": "Healthdirect: 'Mixed billing - Bulk billing available with conditions, fees may apply.' Clinic site mentions flexible payment plans.",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/auburn-2144-nsw/auburn-dental-care/dentists/1de8cc4b-45ef-ada3-c967-0abaea9eace2",
+      "email": "info@auburndentalcare.com.au",
+      "email_source": "https://auburndentalcare.com.au/contact/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Clinic website prints address 1/27-29 Mary St, Auburn NSW 2144 (same phone 0296432862) whereas Healthdirect/source md give Level 1 Suite 1, 81 Auburn Road. Healthdirect lists a different email (a hotmail address). No practitioner names found on site or Healthdirect. Search also surfaced a separate Auburn Road Dental Surgery at the same Auburn Road address (not this clinic)."
+    },
+    "Master Dental - Auburn Shopping Centre": {
+      "website": null,
+      "practitioners": [],
+      "practitioners_source": null,
+      "hours": "Mon 9am-5pm · Tue 9am-5pm · Wed 9am-5pm · Thu 9am-5pm · Fri not listed · Sat 9am-5pm · Sun not listed",
+      "hours_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/auburn-2144-nsw/master-dental-auburn-shopping-centre/dentists/0f5ace7d-742d-a749-ae18-029df04ce1fa",
+      "billing": "Healthdirect: 'Fees apply for this service.'",
+      "billing_source": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/auburn-2144-nsw/master-dental-auburn-shopping-centre/dentists/0f5ace7d-742d-a749-ae18-029df04ce1fa",
+      "email": null,
+      "email_source": null,
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Not identified",
+        "robots_txt": "not found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": false
+      },
+      "notes": "No official website found in search results (Healthdirect profile lists none); web_check not run. Source md says Mon-Sat 9am-5pm; Healthdirect omits Friday."
+    },
+    "My Local Dentists Auburn": {
+      "website": "https://mylocaldentists.com.au/dentist-auburn",
+      "practitioners": [
+        {
+          "name": "Dr Kenneth Chan",
+          "qualification": null,
+          "notes": "Principal Dentist"
+        },
+        {
+          "name": "Dr Crystal Zhang",
+          "qualification": null,
+          "notes": "General Dentist"
+        },
+        {
+          "name": "Dr Scott Church",
+          "qualification": null,
+          "notes": "General Dentist"
+        },
+        {
+          "name": "Dr Cassandra Foo",
+          "qualification": null,
+          "notes": "General Dentist"
+        },
+        {
+          "name": "Dr Tina Guo",
+          "qualification": null,
+          "notes": "General Dentist"
+        }
+      ],
+      "practitioners_source": "https://mylocaldentists.com.au/dentist-auburn",
+      "hours": "Mon 9am-6pm · Tue 9am-6pm · Wed 9am-6pm · Thu 9am-6pm · Fri 9am-6pm · Sat 9am-1pm · Sun Closed",
+      "hours_source": "https://mylocaldentists.com.au/dentist-auburn",
+      "billing": "Site states: 'Check-Up and Clean without a health fund: $220 without X-rays, $280 with X-rays'; 'Gap-free options available'.",
+      "billing_source": "https://mylocaldentists.com.au/dentist-auburn",
+      "email": "auburn@mylocaldentists.com.au",
+      "email_source": "https://mylocaldentists.com.au/dentist-auburn",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "Astro",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Brand site (formerly Capstone Dental). robots.txt only disallows legacy WordPress paths and hidden landing pages (not a block). Free on-site parking first 2 hours per site."
+    },
+    "Elite Dental Surgery": {
+      "website": "https://www.elitedentalsurgeryauburn.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Shu-Fen Hsieh",
+          "qualification": "Graduated China Medical University dental school (Taiwan); passed Australian Dental Council exam 2008",
+          "notes": "General dentist (About page)"
+        }
+      ],
+      "practitioners_source": "https://www.elitedentalsurgeryauburn.com.au/about-us/",
+      "hours": "Mon 10:00am-5:30pm · Tue 10:00am-6:00pm · Wed 10:00am-5:30pm · Thu not listed · Fri 10:00am-5:30pm · Sat 9:30am-3:30pm · Sun not listed",
+      "hours_source": "https://www.elitedentalsurgeryauburn.com.au/contact-us/",
+      "billing": null,
+      "billing_source": null,
+      "email": "dentsfh@gmail.com",
+      "email_source": "https://www.elitedentalsurgeryauburn.com.au/contact-us/",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      },
+      "notes": "Site hours differ from source md (Mon-Fri 10am-5:30pm, Sat 9:30am-4pm): Sat ends 3:30pm and Thursday not printed on site. Site address 1st Floor, 92-94 South Pde. dentist.com.au snippet also names Dr Vincent Phung (not seen on clinic site, not recorded)."
+    }
+  }
+}

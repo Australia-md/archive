@@ -1,0 +1,46 @@
+{
+  "researched_at": "2026-11-20",
+  "clinics": {
+    "Balgownie Dental Surgery": {
+      "website": "https://balgowniedental.com.au/",
+      "practitioners": [
+        {
+          "name": "Dr Jason Huang",
+          "qualification": "BDS",
+          "notes": "Principal Dentist (leads practice from March 2025)"
+        },
+        {
+          "name": "Dr Kevin Casey",
+          "qualification": "BDS",
+          "notes": "Dentist; opened the practice in 1985"
+        },
+        {
+          "name": "Dr Lisa-Marie",
+          "qualification": "BDS",
+          "notes": "Dentist (surname not shown)"
+        },
+        {
+          "name": "Barsha Dallakoti",
+          "qualification": null,
+          "notes": "Oral Health Therapist"
+        }
+      ],
+      "practitioners_source": "https://balgowniedental.com.au/about-us/",
+      "hours": "Mon 8:15am-5:30pm · Tue 8:15am-5:30pm · Wed 8:15am-5:30pm · Thu 8:15am-5:30pm · Fri 8:15am-4:30pm · Sat Closed · Sun Closed",
+      "hours_source": "https://balgowniedental.com.au/",
+      "billing": "Site navigation lists dedicated 'SuperCare' and 'Zip Pay' payment pages (pages themselves not opened); no HICAPS/CDBS/bulk billing statement seen on pages read.",
+      "billing_source": "https://balgowniedental.com.au/",
+      "email": "reception@balgowniedental.com.au",
+      "email_source": "https://balgowniedental.com.au/ (footer mailto link)",
+      "web_check": {
+        "checked_at": "2026-11-20",
+        "cms": "WordPress",
+        "robots_txt": "found",
+        "blocked_agents": [],
+        "llms_txt": false,
+        "bot_challenge": false,
+        "reachable": true
+      }
+    }
+  }
+}
