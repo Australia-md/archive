@@ -346,6 +346,28 @@ for (const slug of slugs) {
   for (const name of Object.keys(approved)) if (!seen.has(name)) fail('17', where, `owner-approved clinic ${name} has no card on this page`);
 }
 
+// ── 18: dental meta description (HTML_template.md §2) ───────────────────────
+// Casino (Nov 2026) shipped "6 dental clinics in Casino NSW 2470." with no clinic name, because the
+// generator dropped every name when " and more." did not fit. The description must be ≤155 chars,
+// identical in description / og:description / twitter:description, and name at least one clinic.
+const ent = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+const metaOf = (html, attr, key) => (html.match(new RegExp(`<meta\\b(?=[^>]*\\b${attr}="${key}")[^>]*\\bcontent="([^"]*)"`)) || [])[1];
+for (const slug of slugs) {
+  const where = `medical/dental/${slug}`, html = read(join(DENTAL, slug, 'index.html'));
+  const d = metaOf(html, 'name', 'description'), og = metaOf(html, 'property', 'og:description'), tw = metaOf(html, 'name', 'twitter:description');
+  if (d === undefined) { fail('18', where, 'no meta description'); continue; }
+  if (og !== d || tw !== d) fail('18', where, 'description, og:description and twitter:description differ');
+  const text = ent(d);
+  if ([...text].length > 155) fail('18', where, `meta description is ${[...text].length} chars (max 155)`);
+  const names = [...html.matchAll(/<h2 class="clinic-name">([^<]*)<\/h2>/g)].map((m) => ent(m[1]).trim());
+  if (names.length && !names.some((n) => text.includes(n))) fail('18', where, 'meta description names no clinic from the page');
+  // Box Hill 3128 and Blackburn 3130 (VIC) shipped "… NSW 3128." because the generator hard-coded NSW.
+  const mdf = readdirSync(join(DOCS, 'medical/dental')).find((f) => new RegExp(`^${slug}-[a-z]{2,3}\\.md$`).test(f));
+  const fm = mdf ? (read(join(DOCS, 'medical/dental', mdf)).match(/^---\n([\s\S]*?)\n---/) || [, ''])[1] : '';
+  const st = (fm.match(/^state:\s*"?([a-z]{2,3})"?\s*$/mi) || [])[1], pc = (fm.match(/^postcode:\s*"?(\d{4})"?\s*$/m) || [])[1];
+  if (st && pc && !text.includes(` ${st.toUpperCase()} ${pc}`)) fail('18', where, `meta description does not say "${st.toUpperCase()} ${pc}" (source state/postcode)`);
+}
+
 // ── Report ──────────────────────────────────────────────────────────────────
 if (failures.length) {
   console.log(`seo:validate FAILED — ${failures.length} problem(s):`);
