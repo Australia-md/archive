@@ -1,0 +1,12 @@
+/* Sydney Metro 3D landing page. Tokens come from /style.css. */
+.smt-verified { color: var(--clr-on-surface-variant); font-size: 0.9rem; }
+.smt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1.25rem; }
+.smt-card { background: var(--clr-surface-container); border: 1px solid var(--clr-outline-variant); border-top: 3px solid var(--clr-primary); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; }
+.smt-card-warn { border-top-color: var(--clr-secondary-container); }
+.smt-card h3 { margin-top: 0; }
+.smt-model { color: var(--clr-on-surface); }
+.smt-play { display: inline-block; text-decoration: none; }
+.smt-play:focus-visible { outline: 2px solid var(--clr-secondary-container); outline-offset: 3px; }
+.smt-url code { color: var(--clr-tertiary); font-size: 0.8rem; overflow-wrap: anywhere; }
+.smt-card-mid { border-top-color: var(--clr-tertiary); }
+.smt-notice { border-left: 3px solid var(--clr-secondary-container); padding: 0.75rem 1rem; background: var(--clr-surface-container); border-radius: var(--radius-lg); }

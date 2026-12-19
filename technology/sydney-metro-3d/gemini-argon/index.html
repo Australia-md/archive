@@ -1,0 +1,2113 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sydney Metro M1 3D model by Gemini 4 Argon | Australia.md</title>
+  <!-- Official Three.js CDN (with built-in 3D WebGL/Canvas fallback engine if offline) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <style>
+    :root {
+      --metro-teal: #009B77;
+      --metro-teal-bright: #00D4A4;
+      --metro-teal-dark: #006850;
+      --opal-amber: #F59E0B;
+      --sydney-blue: #0EA5E9;
+      --bg-dark: #070D17;
+      --panel-bg: rgba(10, 19, 34, 0.86);
+      --panel-border: rgba(0, 212, 164, 0.28);
+      --text-main: #F1F5F9;
+      --text-muted: #94A3B8;
+      --danger: #EF4444;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+    }
+
+    body, html {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg-dark);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang TC", "Microsoft JhengHei", sans-serif;
+      color: var(--text-main);
+    }
+
+    #canvas-container {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      cursor: grab;
+    }
+    #canvas-container:active {
+      cursor: grabbing;
+    }
+
+    /* Top Header HUD */
+    .hud-header {
+      position: absolute;
+      top: 14px;
+      left: 16px;
+      right: 16px;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      pointer-events: none;
+    }
+
+    .brand-card {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--panel-bg);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--panel-border);
+      padding: 10px 16px;
+      border-radius: 14px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .metro-roundel {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #00B58B, #007A5E);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 22px;
+      color: #fff;
+      box-shadow: 0 0 16px rgba(0, 212, 164, 0.55);
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      flex-shrink: 0;
+    }
+
+    .brand-title h1 {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(0, 212, 164, 0.18);
+      color: var(--metro-teal-bright);
+      border: 1px solid rgba(0, 212, 164, 0.4);
+    }
+
+    .brand-title p {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Live PID (Passenger Information Display) Next Station Banner */
+    .pid-banner {
+      pointer-events: auto;
+      background: rgba(8, 15, 28, 0.92);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-top: 4px solid var(--metro-teal-bright);
+      border-radius: 14px;
+      padding: 8px 18px;
+      min-width: 390px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .pid-left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .pid-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--metro-teal-bright);
+      font-weight: 700;
+    }
+
+    .pid-station-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: 0.2px;
+    }
+
+    .pid-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .state-indicator {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+    }
+
+    .state-badge {
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .state-cruising {
+      background: rgba(14, 165, 233, 0.2);
+      color: #38BDF8;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+    }
+
+    .state-boarding {
+      background: rgba(245, 158, 11, 0.22);
+      color: #FBBF24;
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      animation: pulseGlow 1.1s infinite alternate;
+    }
+
+    .state-doors {
+      background: rgba(16, 185, 129, 0.22);
+      color: #34D399;
+      border: 1px solid rgba(52, 211, 153, 0.5);
+    }
+
+    @keyframes pulseGlow {
+      from { box-shadow: 0 0 4px rgba(245, 158, 11, 0.2); }
+      to { box-shadow: 0 0 16px rgba(245, 158, 11, 0.65); }
+    }
+
+    .door-bar-wrap {
+      width: 120px;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .door-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--metro-teal-bright), var(--opal-amber));
+      transition: width 0.1s linear;
+    }
+
+    /* Camera & Environment Controls Top Right */
+    .camera-bar {
+      pointer-events: auto;
+      display: flex;
+      gap: 6px;
+      background: var(--panel-bg);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--panel-border);
+      padding: 6px;
+      border-radius: 12px;
+    }
+
+    .cam-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text-main);
+      padding: 7px 11px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .cam-btn:hover {
+      background: rgba(0, 212, 164, 0.18);
+      border-color: rgba(0, 212, 164, 0.45);
+    }
+
+    .cam-btn.active {
+      background: var(--metro-teal);
+      border-color: var(--metro-teal-bright);
+      color: #fff;
+      box-shadow: 0 0 12px rgba(0, 212, 164, 0.4);
+    }
+
+    /* Left Sidebar: 31 Stations Directory */
+    .station-sidebar {
+      position: absolute;
+      top: 84px;
+      left: 16px;
+      bottom: 84px;
+      width: 290px;
+      z-index: 10;
+      background: var(--panel-bg);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .sidebar-header {
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .sidebar-header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .sidebar-header h2 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .search-input {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      padding: 6px 10px;
+      color: #fff;
+      font-size: 12px;
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--metro-teal-bright);
+    }
+
+    .station-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .station-list::-webkit-scrollbar {
+      width: 5px;
+    }
+    .station-list::-webkit-scrollbar-thumb {
+      background: rgba(0, 212, 164, 0.35);
+      border-radius: 999px;
+    }
+
+    .station-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      border: 1px solid transparent;
+      position: relative;
+    }
+
+    .station-item:hover {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .station-item.active {
+      background: rgba(0, 155, 119, 0.28);
+      border-color: var(--metro-teal-bright);
+      box-shadow: inset 0 0 12px rgba(0, 212, 164, 0.2);
+    }
+
+    .st-node {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2.5px solid var(--metro-teal-bright);
+      background: #070D17;
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .station-item.active .st-node {
+      background: var(--opal-amber);
+      border-color: #fff;
+      box-shadow: 0 0 8px var(--opal-amber);
+    }
+
+    .st-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .st-name-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+    }
+
+    .st-name {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .st-code {
+      font-size: 10px;
+      color: var(--metro-teal-bright);
+      font-family: monospace;
+      font-weight: 700;
+    }
+
+    .st-meta {
+      font-size: 10.5px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 1px;
+    }
+
+    .st-type-tag {
+      font-size: 9.5px;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #CBD5E1;
+    }
+
+    /* Right Telemetry & Passenger Boarding Panel */
+    .telemetry-panel {
+      position: absolute;
+      top: 84px;
+      right: 16px;
+      width: 310px;
+      z-index: 10;
+      background: var(--panel-bg);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .panel-section-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--metro-teal-bright);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 6px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .stat-card {
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 10px;
+      padding: 9px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .stat-label {
+      font-size: 10.5px;
+      color: var(--text-muted);
+    }
+
+    .stat-value {
+      font-size: 18px;
+      font-weight: 800;
+      color: #fff;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-value.teal { color: var(--metro-teal-bright); }
+    .stat-value.amber { color: var(--opal-amber); }
+    .stat-value.blue { color: #38BDF8; }
+
+    /* Live Passenger Flow Visualizer Bar */
+    .pax-flow-box {
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .pax-legend {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+    }
+
+    .legend-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      margin-right: 4px;
+    }
+
+    .action-btn {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--metro-teal-bright);
+      background: linear-gradient(135deg, rgba(0, 181, 139, 0.35), rgba(0, 122, 94, 0.55));
+      color: #fff;
+      font-weight: 700;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .action-btn:hover {
+      background: linear-gradient(135deg, rgba(0, 212, 164, 0.55), rgba(0, 155, 119, 0.75));
+      box-shadow: 0 0 14px rgba(0, 212, 164, 0.45);
+    }
+
+    .action-btn.amber-btn {
+      border-color: var(--opal-amber);
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.35), rgba(180, 83, 9, 0.55));
+    }
+    .action-btn.amber-btn:hover {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.55), rgba(217, 119, 6, 0.75));
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.45);
+    }
+
+    /* Bottom Timeline & Playback Controls */
+    .bottom-bar {
+      position: absolute;
+      bottom: 14px;
+      left: 16px;
+      right: 16px;
+      height: 58px;
+      z-index: 10;
+      background: var(--panel-bg);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .ctrl-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #fff;
+      padding: 7px 13px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+
+    .ctrl-btn:hover {
+      background: rgba(0, 212, 164, 0.25);
+      border-color: var(--metro-teal-bright);
+    }
+
+    .ctrl-btn.primary {
+      background: var(--metro-teal);
+      border-color: var(--metro-teal-bright);
+    }
+
+    .route-scrubber {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .scrubber-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .scrubber-slider {
+      width: 100%;
+      accent-color: var(--metro-teal-bright);
+      cursor: pointer;
+      height: 6px;
+    }
+
+    .speed-group {
+      display: flex;
+      gap: 4px;
+    }
+
+    .speed-chip {
+      padding: 5px 8px;
+      font-size: 11px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-muted);
+      cursor: pointer;
+      font-weight: 700;
+    }
+    .speed-chip.active {
+      background: rgba(0, 212, 164, 0.25);
+      border-color: var(--metro-teal-bright);
+      color: #fff;
+    }
+
+    /* Floating 3D Controls Hint */
+    .viewport-hint {
+      position: absolute;
+      bottom: 82px;
+      left: 320px;
+      z-index: 8;
+      background: rgba(7, 13, 23, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 11.5px;
+      color: #CBD5E1;
+      pointer-events: none;
+    }
+
+    @media (max-width: 1100px) {
+      .station-sidebar { width: 230px; }
+      .telemetry-panel { width: 260px; }
+      .pid-banner { min-width: 280px; }
+      .viewport-hint { left: 256px; }
+    }
+  </style>
+<meta name="description" content="An AI-generated 3D model of the Sydney Metro M1 line, built by Google Gemini 4 Argon. Unofficial demonstration; station data and status are explained on the Australia.md landing page." />
+<link rel="canonical" href="https://australia.md/technology/sydney-metro-3d/gemini-argon/" />
+<meta name="robots" content="noindex" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Australia.md" />
+<meta property="og:title" content="Sydney Metro M1 3D model by Gemini 4 Argon | Australia.md" />
+<meta property="og:description" content="An AI-generated 3D model of the Sydney Metro M1 line, built by Google Gemini 4 Argon. Unofficial demonstration; station data and status are explained on the Australia.md landing page." />
+<meta property="og:url" content="https://australia.md/technology/sydney-metro-3d/gemini-argon/" />
+<meta property="og:image" content="https://australia.md/og-default.png" />
+<style>
+.host-notice{position:fixed;left:50%;bottom:.5rem;transform:translateX(-50%);z-index:99999;max-width:min(46rem,calc(100% - 1rem));margin:0;padding:.4rem 2.2rem .4rem .8rem;background:#05110a;color:#f3f6f4;border:1px solid #fecc00;border-radius:.5rem;font:500 .74rem/1.4 Inter,system-ui,sans-serif;text-align:left;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+.host-notice a{color:#fecc00}
+.host-notice a:focus-visible,.host-notice button:focus-visible{outline:2px solid #fecc00;outline-offset:2px}
+.host-notice button{position:absolute;top:.25rem;right:.3rem;width:1.6rem;height:1.6rem;border:0;border-radius:.3rem;background:transparent;color:#f3f6f4;font:600 1rem/1 system-ui,sans-serif;cursor:pointer}
+</style>
+  <link rel="stylesheet" href="/assets/analytics-consent.css" />
+  <script defer src="/dist/analytics-consent.js"></script>
+</head>
+<body>
+<aside class="host-notice" role="note" id="host-notice" aria-label="About this model">AI-generated by <strong>Google Gemini 4 Argon</strong>. Unofficial demonstration, not affiliated with Sydney Metro or Transport for NSW. Since 30 October 2026 the M1 line carries passengers from Tallawong to Bankstown (31 stations). <a href="/technology/sydney-metro-3d/">Disclaimer, official links and what each AI got wrong</a><button type="button" aria-label="Close this notice" onclick="this.parentNode.hidden=true">×</button></aside>
+
+
+  <!-- 3D Viewport Container -->
+  <div id="canvas-container"></div>
+
+  <!-- Top Header HUD -->
+  <header class="hud-header">
+    <div class="brand-card">
+      <div class="metro-roundel">M</div>
+      <div class="brand-title">
+        <h1>
+          Sydney Metro 3D
+          <span class="badge-pill">M1 North West &amp; Bankstown Line</span>
+        </h1>
+        <p>Alstom Metropolis 6-Car 全自動無人駕駛列車 · 全線 31 站 · 月台幕門與乘客上下車實時 3D 模擬</p>
+      </div>
+    </div>
+
+    <!-- Live PID Station Banner -->
+    <div class="pid-banner">
+      <div class="pid-left">
+        <span class="pid-label" id="pid-direction-label">M1 往 BANKSTOWN 方向 · 當前車站</span>
+        <div class="pid-station-name" id="pid-station-title">Macquarie Park</div>
+        <div class="pid-sub" id="pid-station-meta">
+          <span>站號 M1-11</span> · <span>地下車站 (Underground)</span> · <span>下一站: North Ryde</span>
+        </div>
+      </div>
+      <div class="state-indicator">
+        <div class="state-badge state-boarding" id="sim-state-badge">🚶 乘客上下車中 (BOARDING)</div>
+        <div class="door-bar-wrap" title="車門與月台幕門開關狀態">
+          <div class="door-bar-fill" id="door-progress-bar" style="width: 100%;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Camera Mode Switcher -->
+    <div class="camera-bar">
+      <button class="cam-btn active" data-cam="platform" onclick="setCameraMode('platform')">
+        🚏 月台上下車特寫
+      </button>
+      <button class="cam-btn" data-cam="chase" onclick="setCameraMode('chase')">
+        🚆 列車跟隨視角
+      </button>
+      <button class="cam-btn" data-cam="interior" onclick="setCameraMode('interior')">
+        🪟 車廂內部與車門
+      </button>
+      <button class="cam-btn" data-cam="overview" onclick="setCameraMode('overview')">
+        🗺️ 全線 3D 鳥瞰
+      </button>
+      <button class="cam-btn" id="btn-daynight" onclick="toggleDayNight()">
+        🌙 夜間違景
+      </button>
+    </div>
+  </header>
+
+  <!-- Left Sidebar: Complete 31 Accurate Sydney Metro Stations -->
+  <aside class="station-sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-header-top">
+        <h2>雪梨地鐵 M1 全線 31 車站</h2>
+        <span class="badge-pill" id="station-count-pill">31 站全齊</span>
+      </div>
+      <input
+        type="text"
+        class="search-input"
+        id="station-search"
+        placeholder="搜尋站名 (例如 Macquarie Park, Central...)"
+        oninput="filterStations(this.value)"
+      />
+    </div>
+    <div class="station-list" id="station-list"></div>
+  </aside>
+
+  <!-- Right Telemetry & Passenger Boarding Control Panel -->
+  <aside class="telemetry-panel">
+    <div class="panel-section-title">
+      <span>👥 乘客上下車動態監控 (Passenger Flow)</span>
+      <span id="pax-phase-label" style="color:#FBBF24;">先下後上</span>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-label">車廂內載客 (Onboard)</span>
+        <span class="stat-value teal" id="stat-onboard">148 人</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">月台候車 (Waiting)</span>
+        <span class="stat-value blue" id="stat-waiting">14 人</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">本站下車 (Alighting)</span>
+        <span class="stat-value amber" id="stat-alighting">8 人</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">本站上車 (Boarding)</span>
+        <span class="stat-value teal" id="stat-boarding">14 人</span>
+      </div>
+    </div>
+
+    <div class="pax-flow-box">
+      <div class="pax-legend">
+        <span><i class="legend-dot" style="background:#F59E0B;"></i>下車乘客 (橘色標記)</span>
+        <span><i class="legend-dot" style="background:#00D4A4;"></i>上車乘客 (綠色標記)</span>
+      </div>
+      <div class="pax-legend" style="color:var(--text-muted); font-size:10.5px;">
+        <span>🚪 月台幕門 (PSD): <strong id="psd-status-text" style="color:#fff;">已開啟 (100%)</strong></span>
+        <span>🚄 車速: <strong id="train-speed-text" style="color:#38BDF8;">0 km/h</strong></span>
+      </div>
+    </div>
+
+    <button class="action-btn amber-btn" onclick="triggerImmediateBoardingDemo()">
+      ⚡ 立即在當前站演示「開門＋乘客上下車」
+    </button>
+
+    <button class="action-btn" onclick="jumpToStationByIndex(10)">
+      📍 快速跳轉至 Macquarie Park 站
+    </button>
+
+    <div class="panel-section-title" style="margin-top:2px;">
+      <span>🏗️ 當前車站建築與轉乘資訊</span>
+    </div>
+    <div id="station-detail-card" style="font-size:11.5px; color:#CBD5E1; line-height:1.5; background:rgba(0,0,0,0.3); padding:9px 10px; border-radius:8px; border:1px solid rgba(255,255,255,0.08);">
+      載入中...
+    </div>
+  </aside>
+
+  <!-- Viewport Controls Hint -->
+  <div class="viewport-hint">
+    🖱️ <strong>3D 視角操作：</strong>左鍵拖曳旋轉 360° 視角 · 滾輪縮放遠近 · 點擊左側任一車站可立即派車停靠並觀看乘客上下車
+  </div>
+
+  <!-- Bottom Playback & Route Progress Bar -->
+  <footer class="bottom-bar">
+    <button class="ctrl-btn primary" id="btn-playpause" onclick="togglePlayPause()">
+      ⏸ 暫停模擬
+    </button>
+    <button class="ctrl-btn" onclick="stepStation(-1)" title="上一站">
+      ⏮ 上一站
+    </button>
+    <button class="ctrl-btn" onclick="stepStation(1)" title="下一站">
+      下一站 ⏭
+    </button>
+    <button class="ctrl-btn" id="btn-direction" onclick="toggleDirection()">
+      🔄 方向: 往 Bankstown
+    </button>
+
+    <div class="route-scrubber">
+      <div class="scrubber-labels">
+        <span>Tallawong (西北端點)</span>
+        <span id="scrubber-mid-label">Chatswood · Sydney Harbour · Central · Sydenham</span>
+        <span>Bankstown (西南端點)</span>
+      </div>
+      <input
+        type="range"
+        min="0"
+        max="30"
+        step="0.01"
+        value="10"
+        class="scrubber-slider"
+        id="route-slider"
+        oninput="onSliderInput(this.value)"
+      />
+    </div>
+
+    <div class="speed-group">
+      <button class="speed-chip" data-spd="0.6" onclick="setSimSpeed(0.6)">0.6x</button>
+      <button class="speed-chip active" data-spd="1" onclick="setSimSpeed(1)">1x</button>
+      <button class="speed-chip" data-spd="2" onclick="setSimSpeed(2)">2x</button>
+      <button class="speed-chip" data-spd="4" onclick="setSimSpeed(4)">4x</button>
+    </div>
+  </footer>
+
+  <!-- Offline Fallback 3D Engine Shim (Activates ONLY if CDN Three.js is unreachable) -->
+  <script>
+    if (typeof window.THREE === "undefined") {
+      console.info("CDN Three.js not reachable; activating built-in 3D Perspective Canvas Engine shim.");
+      (function () {
+        class Vector3 {
+          constructor(x = 0, y = 0, z = 0) { this.x = x; this.y = y; this.z = z; }
+          set(x, y, z) { this.x = x; this.y = y; this.z = z; return this; }
+          copy(v) { this.x = v.x; this.y = v.y; this.z = v.z; return this; }
+          clone() { return new Vector3(this.x, this.y, this.z); }
+          add(v) { this.x += v.x; this.y += v.y; this.z += v.z; return this; }
+          sub(v) { this.x -= v.x; this.y -= v.y; this.z -= v.z; return this; }
+          multiplyScalar(s) { this.x *= s; this.y *= s; this.z *= s; return this; }
+          lerp(v, a) {
+            this.x += (v.x - this.x) * a;
+            this.y += (v.y - this.y) * a;
+            this.z += (v.z - this.z) * a;
+            return this;
+          }
+          distanceTo(v) {
+            const dx = this.x - v.x, dy = this.y - v.y, dz = this.z - v.z;
+            return Math.sqrt(dx * dx + dy * dy + dz * dz);
+          }
+        }
+        class Color {
+          constructor(c = 0xffffff) { this.set(c); }
+          set(c) {
+            if (typeof c === "number") {
+              this.r = ((c >> 16) & 255) / 255;
+              this.g = ((c >> 8) & 255) / 255;
+              this.b = (c & 255) / 255;
+              this.hex = "#" + c.toString(16).padStart(6, "0");
+            } else if (typeof c === "string") {
+              this.hex = c;
+              const m = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(c);
+              if (m) {
+                this.r = parseInt(m[1], 16) / 255;
+                this.g = parseInt(m[2], 16) / 255;
+                this.b = parseInt(m[3], 16) / 255;
+              } else { this.r = 0.5; this.g = 0.5; this.b = 0.5; }
+            }
+            return this;
+          }
+          getStyle() {
+            const r = Math.round(Math.min(1, Math.max(0, this.r)) * 255);
+            const g = Math.round(Math.min(1, Math.max(0, this.g)) * 255);
+            const b = Math.round(Math.min(1, Math.max(0, this.b)) * 255);
+            return `rgb(${r},${g},${b})`;
+          }
+        }
+        class Object3D {
+          constructor() {
+            this.position = new Vector3(0, 0, 0);
+            this.rotation = new Vector3(0, 0, 0);
+            this.scale = new Vector3(1, 1, 1);
+            this.children = [];
+            this.parent = null;
+            this.visible = true;
+            this.userData = {};
+            this.castShadow = false;
+            this.receiveShadow = false;
+          }
+          add(child) {
+            if (child && child !== this) {
+              child.parent = this;
+              this.children.push(child);
+            }
+            return this;
+          }
+          remove(child) {
+            const idx = this.children.indexOf(child);
+            if (idx >= 0) {
+              child.parent = null;
+              this.children.splice(idx, 1);
+            }
+          }
+          lookAt(x, y, z) {
+            if (x instanceof Vector3) { z = x.z; y = x.y; x = x.x; }
+            this._target = new Vector3(x, y, z);
+          }
+        }
+        class Scene extends Object3D {
+          constructor() { super(); this.background = new Color(0x070d17); this.fog = null; }
+        }
+        class Group extends Object3D {}
+        class PerspectiveCamera extends Object3D {
+          constructor(fov = 50, aspect = 1.7, near = 0.1, far = 2000) {
+            super();
+            this.fov = fov; this.aspect = aspect; this.near = near; this.far = far;
+            this._target = new Vector3(0, 0, 0);
+          }
+          updateProjectionMatrix() {}
+        }
+        class BoxGeometry {
+          constructor(w = 1, h = 1, d = 1) { this.type = "box"; this.w = w; this.h = h; this.d = d; }
+        }
+        class CylinderGeometry {
+          constructor(rt = 1, rb = 1, h = 1, seg = 12) {
+            this.type = "cyl"; this.w = Math.max(rt, rb) * 2; this.h = h; this.d = Math.max(rt, rb) * 2;
+          }
+        }
+        class SphereGeometry {
+          constructor(r = 1) { this.type = "sphere"; this.r = r; this.w = r * 2; this.h = r * 2; this.d = r * 2; }
+        }
+        class PlaneGeometry {
+          constructor(w = 1, h = 1) { this.type = "plane"; this.w = w; this.h = h; this.d = 0.05; }
+        }
+        class Material {
+          constructor(opts = {}) {
+            this.color = new Color(opts.color !== undefined ? opts.color : 0xffffff);
+            this.emissive = new Color(opts.emissive !== undefined ? opts.emissive : 0x000000);
+            this.opacity = opts.opacity !== undefined ? opts.opacity : 1;
+            this.transparent = !!opts.transparent;
+            this.map = opts.map || null;
+          }
+        }
+        class Mesh extends Object3D {
+          constructor(geometry, material) {
+            super();
+            this.geometry = geometry || new BoxGeometry(1, 1, 1);
+            this.material = material || new Material();
+          }
+        }
+        class Sprite extends Object3D {
+          constructor(material) { super(); this.material = material || new Material(); }
+        }
+        class CanvasTexture {
+          constructor(canvas) { this.image = canvas; this.needsUpdate = true; }
+        }
+        class FogExp2 { constructor(c, d) { this.color = new Color(c); this.density = d; } }
+
+        class WebGLRenderer {
+          constructor(opts = {}) {
+            this.domElement = document.createElement("canvas");
+            this.ctx = this.domElement.getContext("2d");
+            this.shadowMap = { enabled: false, type: 0 };
+          }
+          setSize(w, h) {
+            this.width = w; this.height = h;
+            this.domElement.width = w; this.domElement.height = h;
+          }
+          setPixelRatio(r) {}
+          render(scene, camera) {
+            const ctx = this.ctx;
+            const W = this.width || 1280, H = this.height || 720;
+            ctx.fillStyle = scene.background ? scene.background.getStyle() : "#070d17";
+            ctx.fillRect(0, 0, W, H);
+
+            // Camera basis vectors
+            const eye = camera.position;
+            const target = camera._target || new Vector3(0, 0, 0);
+            let fx = target.x - eye.x, fy = target.y - eye.y, fz = target.z - eye.z;
+            const fl = Math.hypot(fx, fy, fz) || 1;
+            fx /= fl; fy /= fl; fz /= fl;
+            // Right = normalize(cross(f, up(0,1,0)))
+            let rx = -fz, ry = 0, rz = fx;
+            const rl = Math.hypot(rx, ry, rz) || 1;
+            rx /= rl; ry /= rl; rz /= rl;
+            // Up = cross(r, f)
+            const ux = ry * fz - rz * fy;
+            const uy = rz * fx - rx * fz;
+            const uz = rx * fy - ry * fx;
+
+            const fovRad = ((camera.fov || 50) * Math.PI) / 180;
+            const focal = (H * 0.5) / Math.tan(fovRad * 0.5);
+
+            function projectPoint(wx, wy, wz) {
+              const dx = wx - eye.x, dy = wy - eye.y, dz = wz - eye.z;
+              const cz = dx * fx + dy * fy + dz * fz;
+              if (cz <= 0.2) return null;
+              const cx = dx * rx + dy * ry + dz * rz;
+              const cy = dx * ux + dy * uy + dz * uz;
+              return {
+                x: W * 0.5 + (cx / cz) * focal,
+                y: H * 0.5 - (cy / cz) * focal,
+                z: cz
+              };
+            }
+
+            const renderables = [];
+            function traverse(obj, px, py, pz, ryAcc) {
+              if (!obj || !obj.visible) return;
+              const cosY = Math.cos(ryAcc), sinY = Math.sin(ryAcc);
+              const ox = obj.position.x, oy = obj.position.y, oz = obj.position.z;
+              const wx = px + ox * cosY + oz * sinY;
+              const wy = py + oy;
+              const wz = pz - ox * sinY + oz * cosY;
+              const totalRy = ryAcc + (obj.rotation.y || 0);
+
+              if (obj instanceof Mesh || obj instanceof Sprite) {
+                const p = projectPoint(wx, wy, wz);
+                if (p && p.z < 650) {
+                  renderables.push({ obj, wx, wy, wz, totalRy, p });
+                }
+              }
+              for (let i = 0; i < obj.children.length; i++) {
+                traverse(obj.children[i], wx, wy, wz, totalRy);
+              }
+            }
+            traverse(scene, 0, 0, 0, 0);
+
+            renderables.sort((a, b) => b.p.z - a.p.z);
+
+            for (let i = 0; i < renderables.length; i++) {
+              const item = renderables[i];
+              const { obj, wx, wy, wz, totalRy, p } = item;
+              const mat = obj.material || {};
+              if (mat.opacity !== undefined && mat.opacity <= 0.02) continue;
+
+              ctx.save();
+              ctx.globalAlpha = mat.opacity !== undefined ? mat.opacity : 1;
+
+              if (obj instanceof Sprite || (mat.map && mat.map.image)) {
+                const img = mat.map.image;
+                const sw = Math.max(24, (obj.scale.x / p.z) * focal);
+                const sh = Math.max(10, (obj.scale.y / p.z) * focal);
+                ctx.drawImage(img, p.x - sw * 0.5, p.y - sh * 0.5, sw, sh);
+                ctx.restore();
+                continue;
+              }
+
+              const geo = obj.geometry;
+              if (geo.type === "sphere") {
+                const rad = Math.max(1.5, ((geo.r || 0.5) * obj.scale.x / p.z) * focal);
+                ctx.fillStyle = mat.color ? mat.color.getStyle() : "#fff";
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, rad, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+                continue;
+              }
+
+              // 3D Box / Cylinder / Plane 8-corner projection
+              const hw = ((geo.w || 1) * obj.scale.x) * 0.5;
+              const hh = ((geo.h || 1) * obj.scale.y) * 0.5;
+              const hd = ((geo.d || 1) * obj.scale.z) * 0.5;
+              const cY = Math.cos(totalRy), sY = Math.sin(totalRy);
+
+              function vProj(lx, ly, lz) {
+                return projectPoint(
+                  wx + lx * cY + lz * sY,
+                  wy + ly,
+                  wz - lx * sY + lz * cY
+                );
+              }
+
+              const v = [
+                vProj(-hw, -hh, -hd), vProj(hw, -hh, -hd),
+                vProj(hw,  hh, -hd), vProj(-hw,  hh, -hd),
+                vProj(-hw, -hh,  hd), vProj(hw, -hh,  hd),
+                vProj(hw,  hh,  hd), vProj(-hw,  hh,  hd)
+              ];
+              if (v.some(pt => !pt)) { ctx.restore(); continue; }
+
+              const baseCol = mat.color || new Color(0xffffff);
+              const emCol = mat.emissive || new Color(0x000000);
+              function shade(mult) {
+                const r = Math.min(255, Math.round((baseCol.r * mult + emCol.r) * 255));
+                const g = Math.min(255, Math.round((baseCol.g * mult + emCol.g) * 255));
+                const b = Math.min(255, Math.round((baseCol.b * mult + emCol.b) * 255));
+                return `rgb(${r},${g},${b})`;
+              }
+
+              const faces = [
+                { idx: [0, 1, 2, 3], mult: 0.78 }, // back
+                { idx: [4, 5, 6, 7], mult: 0.96 }, // front
+                { idx: [0, 4, 7, 3], mult: 0.72 }, // left
+                { idx: [1, 5, 6, 2], mult: 0.88 }, // right
+                { idx: [3, 2, 6, 7], mult: 1.08 }  // top
+              ];
+              faces.sort((fa, fb) => {
+                const za = (v[fa.idx[0]].z + v[fa.idx[2]].z) * 0.5;
+                const zb = (v[fb.idx[0]].z + v[fb.idx[2]].z) * 0.5;
+                return zb - za;
+              });
+
+              for (let f = 0; f < faces.length; f++) {
+                const fc = faces[f];
+                ctx.fillStyle = shade(fc.mult);
+                ctx.beginPath();
+                ctx.moveTo(v[fc.idx[0]].x, v[fc.idx[0]].y);
+                ctx.lineTo(v[fc.idx[1]].x, v[fc.idx[1]].y);
+                ctx.lineTo(v[fc.idx[2]].x, v[fc.idx[2]].y);
+                ctx.lineTo(v[fc.idx[3]].x, v[fc.idx[3]].y);
+                ctx.closePath();
+                ctx.fill();
+              }
+              ctx.restore();
+            }
+          }
+        }
+
+        window.THREE = {
+          Vector3, Color, Object3D, Scene, Group, PerspectiveCamera,
+          BoxGeometry, CylinderGeometry, SphereGeometry, PlaneGeometry,
+          MeshStandardMaterial: Material, MeshBasicMaterial: Material,
+          MeshPhongMaterial: Material, SpriteMaterial: Material,
+          Mesh, Sprite, CanvasTexture, FogExp2,
+          AmbientLight: Object3D, DirectionalLight: Object3D, PointLight: Object3D,
+          WebGLRenderer, PCFSoftShadowMap: 1, DoubleSide: 2
+        };
+      })();
+    }
+  </script>
+
+  <!-- Main 3D Sydney Metro Simulation Script -->
+  <script>
+    // ============================================================================
+    // 1. OFFICIAL SYDNEY METRO M1 LINE (NORTH WEST & BANKSTOWN) — ALL 31 STATIONS
+    // ============================================================================
+    const STATIONS = [
+      { code: "M1-01", name: "Tallawong", zh: "塔拉旺 (西北總站)", section: "Metro North West", type: "surface", y: 0, transfers: "巴士轉乘樞紐 · 列車基地", desc: "M1 線西北端終點站，設地面開放式月台及月台幕門。" },
+      { code: "M1-02", name: "Rouse Hill", zh: "勞斯山", section: "Metro North West", type: "elevated", y: 5.5, transfers: "T-Way 巴士轉乘", desc: "Skytrain 高架路段車站，毗鄰 Rouse Hill Town Centre。" },
+      { code: "M1-03", name: "Kellyville", zh: "凱利維爾", section: "Metro North West", type: "elevated", y: 5.5, transfers: "T-Way 巴士與停車轉乘", desc: "著名 Skytrain 高架橋車站，鄰近 Windsor Road 斜拉橋地標。" },
+      { code: "M1-04", name: "Bella Vista", zh: "貝拉維斯塔", section: "Metro North West", type: "opencut", y: -1.5, transfers: "商業園區巴士", desc: "半地下開放式路塹車站，服務 Norwest 商業走廊西端。" },
+      { code: "M1-05", name: "Norwest", zh: "諾威斯特", section: "Metro North West", type: "underground", y: -6.0, transfers: "商業區巴士", desc: "地下車站，位於 Norwest Business Park 核心地帶。" },
+      { code: "M1-06", name: "Hills Showground", zh: "希爾斯展覽場", section: "Metro North West", type: "underground", y: -6.0, transfers: "區域巴士", desc: "地下車站，配置大型弧形木質天幕入口與展覽場步道。" },
+      { code: "M1-07", name: "Castle Hill", zh: "卡斯爾山", section: "Metro North West", type: "underground", y: -6.5, transfers: "Castle Towers 巴士總站", desc: "深層地下車站，直通大型購物中心與西北巴士樞紐。" },
+      { code: "M1-08", name: "Cherrybrook", zh: "櫻桃溪", section: "Metro North West", type: "opencut", y: -1.5, transfers: "社區接駁巴士", desc: "開放式路塹月台，設標誌性流線型白色雨棚。" },
+      { code: "M1-09", name: "Epping", zh: "埃平", section: "Metro North West", type: "underground", y: -6.5, transfers: "轉乘 T9 北線及城際列車", desc: "重要地下轉乘樞紐，連接 T9 Northern Line 與 Central Coast 線。" },
+      { code: "M1-10", name: "Macquarie University", zh: "麥覺理大學", section: "Metro North West", type: "underground", y: -6.5, transfers: "校園及購物中心巴士", desc: "深層地下車站，服務麥覺理大學校區與 Macquarie Centre。" },
+      { code: "M1-11", name: "Macquarie Park", zh: "麥覺理公園", section: "Metro North West", type: "underground", y: -6.5, transfers: "科技園區巴士線", desc: "位於雪梨高科技產業園區核心的地下車站（您的所在地地標）。" },
+      { code: "M1-12", name: "North Ryde", zh: "北萊德", section: "Metro North West", type: "underground", y: -6.0, transfers: "M2 走廊巴士", desc: "服務北萊德商業及住宅新區的地下車站。" },
+      { code: "M1-13", name: "Chatswood", zh: "車士活", section: "City & Southwest", type: "surface", y: 2.5, transfers: "同月台對面轉乘 T1 北岸線 / T9", desc: "北岸核心交通樞紐，提供 Metro 與 Sydney Trains T1 跨月台無縫轉乘。" },
+      { code: "M1-14", name: "Crows Nest", zh: "烏鴉巢", section: "City & Southwest", type: "underground", y: -6.5, transfers: "Pacific Hwy 巴士走廊", desc: "2024 年啟用之全新地下車站，設雙入口連接 St Leonards 商圈。" },
+      { code: "M1-15", name: "Victoria Cross", zh: "維多利亞十字 (北雪梨)", section: "City & Southwest", type: "underground", y: -7.5, transfers: "北雪梨 CBD 巴士", desc: "位於 North Sydney 商業核心的大型地下岩洞車站，緊鄰過海隧道北口。" },
+      { code: "M1-16", name: "Barangaroo", zh: "巴蘭加魯", section: "City & Southwest", type: "underground", y: -8.5, transfers: "渡輪 (Ferry) 及海濱步道", desc: "列車穿越雪梨港海底隧道後進入市區的第一站，鄰近海港大橋南端。" },
+      { code: "M1-17", name: "Martin Place", zh: "馬丁廣場", section: "City & Southwest", type: "underground", y: -8.0, transfers: "轉乘 T4 東區及伊拉瓦拉線", desc: "雪梨 CBD 金融中心地標地下樞紐，與 T4 線實現地下通道轉乘。" },
+      { code: "M1-18", name: "Gadigal", zh: "加迪加爾 (Pitt St)", section: "City & Southwest", type: "underground", y: -7.5, transfers: "步行連通 Town Hall 及 L2/L3 輕軌", desc: "以原住民傳統土地命名之市中心車站，鄰近 Pitt Street 購物區。" },
+      { code: "M1-19", name: "Central", zh: "中央車站", section: "City & Southwest", type: "underground", y: -7.0, transfers: "轉乘全線郊區鐵路、城際列車、輕軌", desc: "全澳最大鐵路樞紐，新建 Central Walk 地下通道直達 Metro 月台。" },
+      { code: "M1-20", name: "Waterloo", zh: "滑鐵盧", section: "City & Southwest", type: "underground", y: -6.0, transfers: "內南區巴士", desc: "服務 Waterloo 都市更新區與內南區的現代化地下車站。" },
+      { code: "M1-21", name: "Sydenham", zh: "西德納姆", section: "City & Southwest", type: "surface", y: 0, transfers: "轉乘 T4 線及 T8 機場與南線", desc: "隧道出土後的地面大型轉乘樞紐，連接西南段 Metro 路網。" },
+      { code: "M1-22", name: "Marrickville", zh: "馬里克維爾", section: "Southwest Metro", type: "surface", y: 0, transfers: "內西區巴士", desc: "由原 T3 線升級改造之現代化地面無障礙 Metro 車站，配備全月台幕門。" },
+      { code: "M1-23", name: "Dulwich Hill", zh: "達利奇山", section: "Southwest Metro", type: "surface", y: 0, transfers: "轉乘 L1 Dulwich Hill 輕軌線", desc: "與 L1 內西區輕軌終點站無縫銜接的地面 Metro 車站。" },
+      { code: "M1-24", name: "Hurlstone Park", zh: "赫爾斯頓公園", section: "Southwest Metro", type: "surface", y: 0, transfers: "社區巴士", desc: "完成月台拉直、全自動防護門與無障礙電梯升級的西南段車站。" },
+      { code: "M1-25", name: "Canterbury", zh: "坎特伯雷", section: "Southwest Metro", type: "surface", y: 0, transfers: "Cooks River 巴士走廊", desc: "保留歷史車站建築並增設高頻次 Metro 自動化月台幕門。" },
+      { code: "M1-26", name: "Campsie", zh: "坎普西", section: "Southwest Metro", type: "surface", y: 0, transfers: "西南區主要巴士線", desc: "西南走廊高客流核心車站，配備雙向高密度上下車月台。" },
+      { code: "M1-27", name: "Belmore", zh: "貝爾莫爾", section: "Southwest Metro", type: "surface", y: 0, transfers: "區域巴士", desc: "升級為全無障礙月台並配備自動安全幕門系統。" },
+      { code: "M1-28", name: "Lakemba", zh: "拉켐巴", section: "Southwest Metro", type: "surface", y: 0, transfers: "西南區夜間及常規巴士", desc: "繁忙多元文化社區車站，提供尖峰每 4 分鐘一班 Metro 服務。" },
+      { code: "M1-29", name: "Wiley Park", zh: "威利公園", section: "Southwest Metro", type: "surface", y: 0, transfers: "跨橋巴士站", desc: "設跨線天橋入口與全新自動月台幕門的西南段車站。" },
+      { code: "M1-30", name: "Punchbowl", zh: "潘奇博爾", section: "Southwest Metro", type: "surface", y: 0, transfers: "The Boulevarde 巴士", desc: "完成全套數位化號誌與月台與車廂零高差改造之車站。" },
+      { code: "M1-31", name: "Bankstown", zh: "班克斯鎮 (西南總站)", section: "Southwest Metro", type: "surface", y: 0, transfers: "同站轉乘 T3 線往 Liverpool / Lidcombe", desc: "M1 西南端終點樞紐，新建跨時代 Metro 專屬月台與步行廣場。" }
+    ];
+
+    // Spacing between stations along the 3D X-axis
+    const STATION_SPACING = 90;
+
+    // ============================================================================
+    // 2. THREE.JS SCENE, CAMERA & LIGHTING INITIALIZATION
+    // ============================================================================
+    const container = document.getElementById("canvas-container");
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x070d17);
+    if (THREE.FogExp2) {
+      scene.fog = new THREE.FogExp2(0x070d17, 0.0018);
+    }
+
+    const camera = new THREE.PerspectiveCamera(48, window.innerWidth / window.innerHeight, 0.5, 2500);
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    if (renderer.setPixelRatio) renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    if (renderer.shadowMap) {
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    }
+    container.appendChild(renderer.domElement);
+
+    // Lighting setup
+    const ambientLight = new THREE.AmbientLight(0xdbeafe, 0.68);
+    scene.add(ambientLight);
+
+    const sunLight = new THREE.DirectionalLight(0xfffbeb, 0.95);
+    sunLight.position.set(120, 220, 140);
+    sunLight.castShadow = true;
+    scene.add(sunLight);
+
+    const fillLight = new THREE.DirectionalLight(0x00d4a4, 0.35);
+    fillLight.position.set(-100, 80, -120);
+    scene.add(fillLight);
+
+    // Helper to create crisp 3D Canvas Texture Signboards
+    function makeSignTexture(title, subtitle, code, badgeColor = "#009B77") {
+      const c = document.createElement("canvas");
+      c.width = 512;
+      c.height = 160;
+      const ctx = c.getContext("2d");
+
+      // Dark slate metro sign background
+      ctx.fillStyle = "#0F172A";
+      ctx.fillRect(0, 0, 512, 160);
+
+      // Top Sydney Metro teal bar
+      ctx.fillStyle = badgeColor;
+      ctx.fillRect(0, 0, 512, 18);
+
+      // Metro M Circle
+      ctx.fillStyle = badgeColor;
+      ctx.beginPath();
+      ctx.arc(54, 88, 34, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = "#FFFFFF";
+      ctx.stroke();
+
+      ctx.fillStyle = "#FFFFFF";
+      ctx.font = "900 38px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("M", 54, 90);
+
+      // Station Name
+      ctx.textAlign = "left";
+      ctx.fillStyle = "#FFFFFF";
+      ctx.font = "bold 36px sans-serif";
+      ctx.fillText(title, 106, 72);
+
+      // Subtitle & Code
+      ctx.fillStyle = "#94A3B8";
+      ctx.font = "600 22px sans-serif";
+      ctx.fillText(`${subtitle}  |  ${code}`, 106, 115);
+
+      return new THREE.CanvasTexture(c);
+    }
+
+    // ============================================================================
+    // 3. BUILD THE 3D WORLD: TRACK CORRIDOR, SYDNEY HARBOUR & 31 STATIONS
+    // ============================================================================
+    const worldGroup = new THREE.Group();
+    scene.add(worldGroup);
+
+    const totalRouteLength = (STATIONS.length - 1) * STATION_SPACING;
+
+    // Ground & Subterranean Cutaway Strata
+    const groundGeo = new THREE.BoxGeometry(totalRouteLength + 400, 2, 180);
+    const groundMat = new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.9 });
+    const groundMesh = new THREE.Mesh(groundGeo, groundMat);
+    groundMesh.position.set(totalRouteLength * 0.5, -10.5, 0);
+    worldGroup.add(groundMesh);
+
+    // Continuous Dual Metro Track Bed & Rails
+    const trackBedGeo = new THREE.BoxGeometry(totalRouteLength + 120, 0.6, 9.5);
+    const trackBedMat = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.8 });
+    const trackBed = new THREE.Mesh(trackBedGeo, trackBedMat);
+    trackBed.position.set(totalRouteLength * 0.5, -0.4, 0);
+    worldGroup.add(trackBed);
+
+    // Glowing Teal Metro Alignment Guide Strip along the track
+    const guideGeo = new THREE.BoxGeometry(totalRouteLength + 120, 0.12, 0.45);
+    const guideMat = new THREE.MeshBasicMaterial({ color: 0x00d4a4 });
+    const guideStrip = new THREE.Mesh(guideGeo, guideMat);
+    guideStrip.position.set(totalRouteLength * 0.5, 0.02, 2.2);
+    worldGroup.add(guideStrip);
+
+    // Steel Rails
+    [-1.4, -0.2, 1.5, 2.9].forEach(zOff => {
+      const railGeo = new THREE.BoxGeometry(totalRouteLength + 120, 0.18, 0.14);
+      const railMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.8, roughness: 0.3 });
+      const rail = new THREE.Mesh(railGeo, railMat);
+      rail.position.set(totalRouteLength * 0.5, 0.0, zOff);
+      worldGroup.add(rail);
+    });
+
+    // Build Sydney Landmarks (Skytrain Bridge near Kellyville, Macquarie Park Towers, Sydney Harbour Bridge between Victoria Cross #14 & Barangaroo #15)
+    function buildSydneyLandmarks() {
+      // 1. North West Skytrain Cable-Stayed Bridge (Between Rouse Hill idx=1 & Kellyville idx=2)
+      const skytrainX = 1.5 * STATION_SPACING;
+      const pylonMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, roughness: 0.4 });
+      [-35, 35].forEach(dx => {
+        const pylon = new THREE.Mesh(new THREE.BoxGeometry(2.2, 34, 2.2), pylonMat);
+        pylon.position.set(skytrainX + dx, 7, -6);
+        worldGroup.add(pylon);
+      });
+
+      // 2. Macquarie Park Innovation Precinct High-Rises (Around idx=10)
+      const mqX = 10 * STATION_SPACING;
+      const glassMat = new THREE.MeshStandardMaterial({ color: 0x0284c7, transparent: true, opacity: 0.55 });
+      for (let i = -2; i <= 2; i++) {
+        const h = 18 + Math.abs(i) * 6;
+        const bldg = new THREE.Mesh(new THREE.BoxGeometry(12, h, 12), glassMat);
+        bldg.position.set(mqX + i * 22, h * 0.5, -26 - (i % 2) * 8);
+        worldGroup.add(bldg);
+      }
+
+      // 3. Sydney Harbour Water & Harbour Bridge + Opera House (Between Victoria Cross idx=14 & Barangaroo idx=15)
+      const harbourX = 14.5 * STATION_SPACING;
+      const waterMat = new THREE.MeshBasicMaterial({ color: 0x0369a1, transparent: true, opacity: 0.72 });
+      const water = new THREE.Mesh(new THREE.BoxGeometry(74, 0.5, 160), waterMat);
+      water.position.set(harbourX, 3.5, 0);
+      worldGroup.add(water);
+
+      // Harbour Bridge Arch & Pylons above the water
+      const bridgeSteelMat = new THREE.MeshStandardMaterial({ color: 0x64748b, metalness: 0.7 });
+      const deck = new THREE.Mesh(new THREE.BoxGeometry(66, 1.2, 8), bridgeSteelMat);
+      deck.position.set(harbourX, 14, -22);
+      worldGroup.add(deck);
+
+      for (let a = -30; a <= 30; a += 6) {
+        const archY = 15 + Math.cos((a / 32) * (Math.PI * 0.5)) * 18;
+        const seg = new THREE.Mesh(new THREE.BoxGeometry(5.5, 1.4, 8), bridgeSteelMat);
+        seg.position.set(harbourX + a, archY, -22);
+        worldGroup.add(seg);
+      }
+      const hbSign = new THREE.Sprite(new THREE.SpriteMaterial({
+        map: makeSignTexture("Sydney Harbour Crossing", "雪梨港海底隧道段 (水深 40m)", "HARBOUR", "#0284C7")
+      }));
+      hbSign.position.set(harbourX, 38, -22);
+      hbSign.scale.set(26, 8, 1);
+      worldGroup.add(hbSign);
+    }
+    buildSydneyLandmarks();
+
+    // ============================================================================
+    // 4. BUILD ALL 31 STATIONS WITH ANIMATED PLATFORM SCREEN DOORS (PSD)
+    // ============================================================================
+    const stationObjects = [];
+    const psdGlassMat = new THREE.MeshStandardMaterial({
+      color: 0x38bdf8,
+      transparent: true,
+      opacity: 0.45,
+      roughness: 0.1
+    });
+    const psdFrameMat = new THREE.MeshStandardMaterial({ color: 0x0f172a, metalness: 0.6 });
+    const psdSlideMat = new THREE.MeshStandardMaterial({
+      color: 0x00d4a4,
+      transparent: true,
+      opacity: 0.72
+    });
+    const platformMat = new THREE.MeshStandardMaterial({ color: 0x475569, roughness: 0.7 });
+    const tactileMat = new THREE.MeshBasicMaterial({ color: 0xfacc15 });
+
+    // Door bays along the 36-unit-long platform (6 cars, 2 double doors per car = 12 door bays)
+    const DOOR_BAY_X_OFFSETS = [-15, -12, -9, -6, -3, 0, 3, 6, 9, 12, 15];
+
+    STATIONS.forEach((st, idx) => {
+      const stGroup = new THREE.Group();
+      const stX = idx * STATION_SPACING;
+      stGroup.position.set(stX, 0, 0);
+      worldGroup.add(stGroup);
+
+      // Platform Base Slab (Z = -5.5, width = 44, depth = 6)
+      const platSlab = new THREE.Mesh(new THREE.BoxGeometry(44, 1.2, 6.5), platformMat);
+      platSlab.position.set(0, 0.3, -4.5);
+      stGroup.add(platSlab);
+
+      // Yellow Tactile Safety Line along platform edge
+      const tactile = new THREE.Mesh(new THREE.BoxGeometry(42, 0.08, 0.35), tactileMat);
+      tactile.position.set(0, 0.94, -1.65);
+      stGroup.add(tactile);
+
+      // Station Architectural Canopy / Underground Cavern Frame
+      const roofColor = st.type === "underground" ? 0x1e293b : (st.type === "elevated" ? 0x0284c7 : 0x009b77);
+      const roofMat = new THREE.MeshStandardMaterial({
+        color: roofColor,
+        transparent: true,
+        opacity: st.type === "underground" ? 0.55 : 0.75
+      });
+      const canopy = new THREE.Mesh(new THREE.BoxGeometry(44, 0.5, 9.5), roofMat);
+      canopy.position.set(0, 6.2, -3.5);
+      stGroup.add(canopy);
+
+      // Support Columns & Back Concourse Wall
+      const pillarMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.5 });
+      [-18, -9, 0, 9, 18].forEach(px => {
+        const pillar = new THREE.Mesh(new THREE.BoxGeometry(0.6, 5.4, 0.6), pillarMat);
+        pillar.position.set(px, 3.5, -7.2);
+        stGroup.add(pillar);
+      });
+
+      // If elevated (Rouse Hill / Kellyville / Chatswood), add viaduct piers underneath
+      if (st.type === "elevated") {
+        [-14, 0, 14].forEach(px => {
+          const pier = new THREE.Mesh(new THREE.BoxGeometry(2.4, 10, 3.2), pillarMat);
+          pier.position.set(px, -5.2, -2);
+          stGroup.add(pier);
+        });
+      }
+
+      // Synchronized Platform Screen Doors (PSD / 月台幕門) along platform edge (z = -1.35)
+      const psdHeader = new THREE.Mesh(new THREE.BoxGeometry(38, 0.38, 0.22), psdFrameMat);
+      psdHeader.position.set(0, 3.35, -1.35);
+      stGroup.add(psdHeader);
+
+      const psdDoors = [];
+      DOOR_BAY_X_OFFSETS.forEach(bx => {
+        // Fixed glass panel next to door bay
+        const fixedPanel = new THREE.Mesh(new THREE.BoxGeometry(1.1, 2.3, 0.12), psdGlassMat);
+        fixedPanel.position.set(bx + 1.5, 2.05, -1.35);
+        stGroup.add(fixedPanel);
+
+        // Sliding Left & Right PSD Leaves
+        const leftLeaf = new THREE.Mesh(new THREE.BoxGeometry(0.75, 2.2, 0.14), psdSlideMat);
+        leftLeaf.position.set(bx - 0.38, 2.0, -1.32);
+        stGroup.add(leftLeaf);
+
+        const rightLeaf = new THREE.Mesh(new THREE.BoxGeometry(0.75, 2.2, 0.14), psdSlideMat);
+        rightLeaf.position.set(bx + 0.38, 2.0, -1.32);
+        stGroup.add(rightLeaf);
+
+        psdDoors.push({ baseX: bx, leftLeaf, rightLeaf });
+      });
+
+      // 3D Station Name Signboard floating above canopy + platform sign
+      const signTex = makeSignTexture(st.name, st.zh, st.code);
+      const signSprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: signTex }));
+      signSprite.position.set(0, 9.4, -3.5);
+      signSprite.scale.set(18, 5.6, 1);
+      stGroup.add(signSprite);
+
+      // Platform-level Nameboard on back wall
+      const wallSign = new THREE.Mesh(
+        new THREE.BoxGeometry(9.5, 2.2, 0.2),
+        new THREE.MeshBasicMaterial({ map: signTex })
+      );
+      wallSign.position.set(0, 3.8, -7.4);
+      stGroup.add(wallSign);
+
+      stationObjects.push({
+        data: st,
+        index: idx,
+        x: stX,
+        group: stGroup,
+        psdDoors
+      });
+    });
+
+    // ============================================================================
+    // 5. BUILD 3D ALSTOM METROPOLIS 6-CAR AUTOMATED TRAIN WITH SLIDING DOORS
+    // ============================================================================
+    const trainGroup = new THREE.Group();
+    trainGroup.position.set(10 * STATION_SPACING, 0, 2.2); // Start at Macquarie Park (M1-11)
+    worldGroup.add(trainGroup);
+
+    const trainBodyMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.45, roughness: 0.25 });
+    const metroTealMat = new THREE.MeshStandardMaterial({ color: 0x009b77, roughness: 0.3 });
+    const metroBrightTealMat = new THREE.MeshBasicMaterial({ color: 0x00d4a4 });
+    const darkRoofMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.6 });
+    const floorMat = new THREE.MeshStandardMaterial({ color: 0x334155 });
+    const seatMat = new THREE.MeshStandardMaterial({ color: 0x0284c7 });
+    const trainDoorMat = new THREE.MeshStandardMaterial({
+      color: 0x00d4a4,
+      transparent: true,
+      opacity: 0.85
+    });
+
+    const trainSlidingDoors = [];
+
+    // Build 6 articulated metro cars spanning X from -16.5 to +16.5
+    const CAR_POSITIONS = [-15, -9, -3, 3, 9, 15];
+    CAR_POSITIONS.forEach((carX, cIdx) => {
+      const car = new THREE.Group();
+      car.position.set(carX, 0, 0);
+      trainGroup.add(car);
+
+      // Car Floor Chassis
+      const chassis = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.35, 2.6), floorMat);
+      chassis.position.set(0, 0.95, 0);
+      car.add(chassis);
+
+      // Lower Side Skirt (Platform-side at z = -1.25 has open door cutouts so you see inside!)
+      const backWall = new THREE.Mesh(new THREE.BoxGeometry(5.6, 2.3, 0.14), trainBodyMat);
+      backWall.position.set(0, 2.2, 1.25);
+      car.add(backWall);
+
+      // Teal Livery Stripe on Back Wall
+      const stripe = new THREE.Mesh(new THREE.BoxGeometry(5.65, 0.42, 0.18), metroTealMat);
+      stripe.position.set(0, 1.45, 1.25);
+      car.add(stripe);
+
+      // Interior Longitudinal Metro Seats
+      const seatBench = new THREE.Mesh(new THREE.BoxGeometry(4.8, 0.42, 0.55), seatMat);
+      seatBench.position.set(0, 1.32, 0.85);
+      car.add(seatBench);
+
+      // Roof with Translucent Strip so Camera can see passengers walking inside the train
+      const roofBeamBack = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.28, 1.1), darkRoofMat);
+      roofBeamBack.position.set(0, 3.4, 0.75);
+      car.add(roofBeamBack);
+
+      const roofFrontLip = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.25, 0.22), metroTealMat);
+      roofFrontLip.position.set(0, 3.4, -1.22);
+      car.add(roofFrontLip);
+
+      // Platform-facing Side Pillars (at z = -1.22) framing the two sliding door bays per car
+      [-2.5, 0, 2.5].forEach(pillarX => {
+        const sidePanel = new THREE.Mesh(new THREE.BoxGeometry(0.75, 2.25, 0.14), trainBodyMat);
+        sidePanel.position.set(pillarX, 2.2, -1.22);
+        car.add(sidePanel);
+
+        const tealBand = new THREE.Mesh(new THREE.BoxGeometry(0.77, 0.45, 0.16), metroTealMat);
+        tealBand.position.set(pillarX, 1.42, -1.22);
+        car.add(tealBand);
+      });
+
+      // Animated Train Sliding Doors (matching station PSD bay positions!)
+      [-1.5, 1.5].forEach(doorLocalX => {
+        if (Math.abs(carX + doorLocalX) <= 15.5) {
+          const tLeft = new THREE.Mesh(new THREE.BoxGeometry(0.72, 2.15, 0.12), trainDoorMat);
+          tLeft.position.set(doorLocalX - 0.36, 2.15, -1.2);
+          car.add(tLeft);
+
+          const tRight = new THREE.Mesh(new THREE.BoxGeometry(0.72, 2.15, 0.12), trainDoorMat);
+          tRight.position.set(doorLocalX + 0.36, 2.15, -1.2);
+          car.add(tRight);
+
+          trainSlidingDoors.push({ baseX: doorLocalX, tLeft, tRight });
+        }
+      });
+
+      // Aerodynamic Driverless Nose Cones at both ends (cIdx === 0 and cIdx === 5)
+      if (cIdx === 0 || cIdx === 5) {
+        const dir = cIdx === 5 ? 1 : -1;
+        const nose = new THREE.Mesh(new THREE.BoxGeometry(1.4, 2.2, 2.55), metroTealMat);
+        nose.position.set(dir * 3.3, 2.05, 0);
+        car.add(nose);
+
+        const headlight = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.35, 1.9), metroBrightTealMat);
+        headlight.position.set(dir * 4.02, 1.5, 0);
+        car.add(headlight);
+      }
+    });
+
+    // ============================================================================
+    // 6. 3D ARTICULATED PASSENGER MODELS & BOARDING / ALIGHTING STATE MACHINE
+    // ============================================================================
+    const PAX_COLORS = [0x00d4a4, 0x38bdf8, 0xf59e0b, 0xf43f5e, 0xa855f7, 0x22c55e, 0xfacc15];
+    const SKIN_COLORS = [0xfde047, 0xfed7aa, 0xfdba74, 0xd6d3d1];
+
+    function createPassengerMesh(role = "boarding", shirtHex = 0x00d4a4) {
+      const pax = new THREE.Group();
+
+      // Role indicator ring above head (Amber = Alighting 下車, Teal = Boarding 上車)
+      const badgeColor = role === "alighting" ? 0xf59e0b : 0x00d4a4;
+      const halo = new THREE.Mesh(
+        new THREE.BoxGeometry(0.32, 0.08, 0.32),
+        new THREE.MeshBasicMaterial({ color: badgeColor })
+      );
+      halo.position.set(0, 1.82, 0);
+      pax.add(halo);
+
+      // Head
+      const skinColor = SKIN_COLORS[Math.floor(Math.random() * SKIN_COLORS.length)];
+      const head = new THREE.Mesh(
+        new THREE.SphereGeometry(0.18, 10, 10),
+        new THREE.MeshStandardMaterial({ color: skinColor })
+      );
+      head.position.set(0, 1.48, 0);
+      pax.add(head);
+
+      // Torso / Jacket
+      const torso = new THREE.Mesh(
+        new THREE.BoxGeometry(0.36, 0.56, 0.24),
+        new THREE.MeshStandardMaterial({ color: shirtHex })
+      );
+      torso.position.set(0, 1.04, 0);
+      pax.add(torso);
+
+      // Backpack
+      const pack = new THREE.Mesh(
+        new THREE.BoxGeometry(0.26, 0.38, 0.14),
+        new THREE.MeshStandardMaterial({ color: 0x1e293b })
+      );
+      pack.position.set(0, 1.06, -0.16);
+      pax.add(pack);
+
+      // Articulated Left & Right Legs for Walking Animation
+      const legMat = new THREE.MeshStandardMaterial({ color: 0x1e293b });
+      const leftLeg = new THREE.Mesh(new THREE.BoxGeometry(0.13, 0.56, 0.14), legMat);
+      leftLeg.position.set(-0.09, 0.48, 0);
+      pax.add(leftLeg);
+
+      const rightLeg = new THREE.Mesh(new THREE.BoxGeometry(0.13, 0.56, 0.14), legMat);
+      rightLeg.position.set(0.09, 0.48, 0);
+      pax.add(rightLeg);
+
+      pax.userData = { leftLeg, rightLeg, halo, walkPhase: Math.random() * Math.PI * 2 };
+      return pax;
+    }
+
+    // Active passengers group anchored at the currently active station
+    const activePassengersGroup = new THREE.Group();
+    worldGroup.add(activePassengersGroup);
+
+    let activePassengers = [];
+    let onboardCount = 142;
+    let currentStationIdx = 10; // Default start at Macquarie Park (M1-11)
+    let routeProgress = 10.0;   // Continuous index 0.0 -> 30.0
+    let direction = 1;          // +1: Tallawong -> Bankstown, -1: Bankstown -> Tallawong
+    let simSpeed = 1.0;
+    let isPlaying = true;
+
+    // Station Dwell & Boarding State Machine
+    // Phases: "DWELL_OPENING" -> "DWELL_ALIGHTING" -> "DWELL_BOARDING" -> "DWELL_CLOSING" -> "CRUISING"
+    let simState = "DWELL_OPENING";
+    let stateTimer = 0;
+    let doorOpenRatio = 0;
+    let stationAlightingTotal = 10;
+    let stationBoardingTotal = 14;
+
+    function spawnStationExchangePassengers(stIdx) {
+      // Clear previous station passenger meshes
+      while (activePassengersGroup.children.length > 0) {
+        activePassengersGroup.remove(activePassengersGroup.children[0]);
+      }
+      activePassengers = [];
+
+      const stX = stIdx * STATION_SPACING;
+      activePassengersGroup.position.set(stX, 0.9, 0);
+
+      // Choose 6 active door bays across the 6-car train for vivid crowd action
+      const activeBays = [-12, -6, -3, 0, 3, 9];
+      stationAlightingTotal = 0;
+      stationBoardingTotal = 0;
+
+      activeBays.forEach((bayX, bIdx) => {
+        // 1) Spawn 2 Alighting Passengers inside the train carriage (z = +2.3) who will walk OUT onto the platform (z = -5.8)
+        for (let a = 0; a < 2; a++) {
+          const mesh = createPassengerMesh("alighting", 0xf59e0b);
+          const startX = bayX + (a === 0 ? -0.22 : 0.22);
+          const startZ = 2.15 + a * 0.45;
+          const targetX = bayX - 1.2 + (a * 0.6);
+          const targetZ = -5.8 - (bIdx % 2) * 0.8;
+          mesh.position.set(startX, 0, startZ);
+          activePassengersGroup.add(mesh);
+          activePassengers.push({
+            role: "alighting",
+            mesh,
+            startX, startZ,
+            doorX: bayX, doorZ: -1.3,
+            targetX, targetZ,
+            progress: 0,
+            delay: a * 0.18 + (bIdx % 3) * 0.08,
+            done: false
+          });
+          stationAlightingTotal++;
+        }
+
+        // 2) Spawn 2–3 Boarding Passengers waiting on the platform (z = -3.4) who will walk IN through the PSDs into the train (z = +2.3)
+        const numBoard = (bIdx % 2 === 0) ? 3 : 2;
+        for (let b = 0; b < numBoard; b++) {
+          const col = PAX_COLORS[(bIdx + b) % PAX_COLORS.length];
+          const mesh = createPassengerMesh("boarding", col);
+          // Waiting politely to the side of the PSD opening behind the yellow safety line
+          const startX = bayX + 0.85 + (b % 2) * 0.45;
+          const startZ = -2.4 - b * 0.65;
+          const targetX = bayX + (b - 1) * 0.55;
+          const targetZ = 2.0 + (b % 2) * 0.55;
+          mesh.position.set(startX, 0, startZ);
+          activePassengersGroup.add(mesh);
+          activePassengers.push({
+            role: "boarding",
+            mesh,
+            startX, startZ,
+            doorX: bayX, doorZ: -1.2,
+            targetX, targetZ,
+            progress: 0,
+            delay: b * 0.16 + (bIdx % 2) * 0.07,
+            done: false
+          });
+          stationBoardingTotal++;
+        }
+      });
+
+      updateTelemetryUI();
+    }
+
+    // Animate a passenger walking along a 2-segment path (Start -> Door Threshold -> Destination)
+    function updatePassengerWalk(pax, dt, speed) {
+      if (pax.done) return;
+      if (pax.delay > 0) {
+        pax.delay -= dt;
+        return;
+      }
+      pax.progress = Math.min(1, pax.progress + dt * speed);
+      const t = pax.progress;
+
+      let cx, cz;
+      if (t < 0.5) {
+        const u = t * 2;
+        cx = pax.startX + (pax.doorX - pax.startX) * u;
+        cz = pax.startZ + (pax.doorZ - pax.startZ) * u;
+      } else {
+        const u = (t - 0.5) * 2;
+        cx = pax.doorX + (pax.targetX - pax.doorX) * u;
+        cz = pax.doorZ + (pax.targetZ - pax.doorZ) * u;
+      }
+
+      pax.mesh.position.x = cx;
+      pax.mesh.position.z = cz;
+
+      // Subtle walking bounce & leg swing
+      pax.mesh.userData.walkPhase += dt * 14;
+      const swing = Math.sin(pax.mesh.userData.walkPhase) * 0.35;
+      pax.mesh.position.y = Math.abs(Math.sin(pax.mesh.userData.walkPhase)) * 0.08;
+      pax.mesh.userData.leftLeg.position.z = swing * 0.25;
+      pax.mesh.userData.rightLeg.position.z = -swing * 0.25;
+
+      if (pax.progress >= 1) {
+        pax.done = true;
+        pax.mesh.position.y = 0;
+        pax.mesh.userData.leftLeg.position.z = 0;
+        pax.mesh.userData.rightLeg.position.z = 0;
+      }
+    }
+
+    // Apply Door Opening Ratio (0 = closed, 1 = fully slid open) to both Train Doors & Station PSDs
+    function applyDoorPositions(stIdx, ratio) {
+      const slideDist = ratio * 0.68;
+
+      // Update Train Sliding Doors
+      trainSlidingDoors.forEach(d => {
+        d.tLeft.position.x = d.baseX - 0.36 - slideDist;
+        d.tRight.position.x = d.baseX + 0.36 + slideDist;
+      });
+
+      // Update Active Station Platform Screen Doors (PSD)
+      stationObjects.forEach((stObj, i) => {
+        const r = i === stIdx ? slideDist : 0;
+        stObj.psdDoors.forEach(psd => {
+          psd.leftLeaf.position.x = psd.baseX - 0.38 - r;
+          psd.rightLeaf.position.x = psd.baseX + 0.38 + r;
+        });
+      });
+
+      document.getElementById("door-progress-bar").style.width = `${Math.round(ratio * 100)}%`;
+      document.getElementById("psd-status-text").textContent =
+        ratio > 0.85 ? "已開啟 (100%)" : (ratio > 0.05 ? `開關門中 (${Math.round(ratio * 100)}%)` : "安全鎖定關閉");
+    }
+
+    // ============================================================================
+    // 7. CAMERA ORBIT & VIEWPORT MODE CONTROLLER
+    // ============================================================================
+    let cameraMode = "platform"; // "platform" | "chase" | "interior" | "overview"
+    let camYaw = 0.35;
+    let camPitch = 0.28;
+    let camDist = 26;
+    let isDragging = false;
+    let prevMouse = { x: 0, y: 0 };
+
+    container.addEventListener("mousedown", e => {
+      isDragging = true;
+      prevMouse = { x: e.clientX, y: e.clientY };
+    });
+    window.addEventListener("mousemove", e => {
+      if (!isDragging) return;
+      const dx = e.clientX - prevMouse.x;
+      const dy = e.clientY - prevMouse.y;
+      prevMouse = { x: e.clientX, y: e.clientY };
+      camYaw -= dx * 0.0065;
+      camPitch = Math.max(0.06, Math.min(1.35, camPitch + dy * 0.0055));
+    });
+    window.addEventListener("mouseup", () => { isDragging = false; });
+    container.addEventListener("wheel", e => {
+      e.preventDefault();
+      camDist = Math.max(8, Math.min(260, camDist + e.deltaY * 0.035));
+    }, { passive: false });
+
+    function setCameraMode(mode) {
+      cameraMode = mode;
+      document.querySelectorAll(".cam-btn[data-cam]").forEach(btn => {
+        btn.classList.toggle("active", btn.getAttribute("data-cam") === mode);
+      });
+      if (mode === "platform") {
+        camYaw = 0.32; camPitch = 0.24; camDist = 22;
+      } else if (mode === "chase") {
+        camYaw = -0.85; camPitch = 0.32; camDist = 38;
+      } else if (mode === "interior") {
+        camYaw = 0.08; camPitch = 0.16; camDist = 11;
+      } else if (mode === "overview") {
+        camYaw = 0.0; camPitch = 0.75; camDist = 175;
+      }
+    }
+
+    function updateCameraPosition() {
+      const trainX = trainGroup.position.x;
+      let focusX = trainX;
+      let focusY = 2.4;
+      let focusZ = -1.2;
+
+      if (cameraMode === "platform") {
+        focusX = currentStationIdx * STATION_SPACING;
+        focusY = 2.3;
+        focusZ = -1.5;
+      } else if (cameraMode === "interior") {
+        focusX = trainX;
+        focusY = 2.1;
+        focusZ = 0.2;
+      }
+
+      const targetPos = new THREE.Vector3(
+        focusX + Math.sin(camYaw) * Math.cos(camPitch) * camDist,
+        focusY + Math.sin(camPitch) * camDist,
+        focusZ - Math.cos(camYaw) * Math.cos(camPitch) * camDist
+      );
+
+      camera.position.lerp(targetPos, 0.12);
+      camera.lookAt(focusX, focusY, focusZ);
+    }
+
+    // ============================================================================
+    // 8. UI RENDERING, STATION DIRECTORY & INTERACTIVE CONTROLS
+    // ============================================================================
+    function renderStationDirectory(filterText = "") {
+      const listEl = document.getElementById("station-list");
+      listEl.innerHTML = "";
+      const q = filterText.trim().toLowerCase();
+
+      STATIONS.forEach((st, idx) => {
+        if (q && !st.name.toLowerCase().includes(q) && !st.zh.includes(q) && !st.code.toLowerCase().includes(q)) {
+          return;
+        }
+        const item = document.createElement("div");
+        item.className = "station-item" + (idx === currentStationIdx ? " active" : "");
+        item.id = `st-item-${idx}`;
+        item.onclick = () => jumpToStationByIndex(idx);
+
+        const typeLabel = st.type === "underground" ? "地下" : (st.type === "elevated" ? "高架 Skytrain" : "地面/路塹");
+        item.innerHTML = `
+          <div class="st-node"></div>
+          <div class="st-info">
+            <div class="st-name-row">
+              <span class="st-name">${idx + 1}. ${st.name}</span>
+              <span class="st-code">${st.code}</span>
+            </div>
+            <div class="st-meta">
+              <span>${st.zh}</span>
+              <span class="st-type-tag">${typeLabel}</span>
+            </div>
+          </div>
+        `;
+        listEl.appendChild(item);
+      });
+    }
+
+    function filterStations(val) {
+      renderStationDirectory(val);
+    }
+
+    function updateTelemetryUI() {
+      const st = STATIONS[currentStationIdx];
+      const nextIdx = Math.max(0, Math.min(STATIONS.length - 1, currentStationIdx + direction));
+      const nextSt = STATIONS[nextIdx];
+
+      document.getElementById("pid-direction-label").textContent =
+        direction === 1 ? "M1 往 BANKSTOWN 方向 · 當前車站" : "M1 往 TALLAWONG 方向 · 當前車站";
+      document.getElementById("pid-station-title").textContent = `${st.name} (${st.zh.split(" ")[0]})`;
+
+      const typeStr = st.type === "underground" ? "地下岩洞月台 (Underground)" :
+                      (st.type === "elevated" ? "Skytrain 高架月台 (Elevated)" : "地面月台 (Surface)");
+      document.getElementById("pid-station-meta").innerHTML =
+        `<span>站號 ${st.code}</span> · <span>${typeStr}</span> · <span>下一站: ${nextSt.name}</span>`;
+
+      const alightedDone = activePassengers.filter(p => p.role === "alighting" && p.done).length;
+      const boardedDone = activePassengers.filter(p => p.role === "boarding" && p.done).length;
+      const waitingLeft = Math.max(0, stationBoardingTotal - boardedDone);
+
+      document.getElementById("stat-onboard").textContent = `${onboardCount - alightedDone + boardedDone} 人`;
+      document.getElementById("stat-waiting").textContent = `${waitingLeft} 人`;
+      document.getElementById("stat-alighting").textContent = `${alightedDone} / ${stationAlightingTotal} 人`;
+      document.getElementById("stat-boarding").textContent = `${boardedDone} / ${stationBoardingTotal} 人`;
+
+      document.getElementById("station-detail-card").innerHTML = `
+        <div style="font-weight:700; color:#fff; margin-bottom:3px;">📍 ${st.name} Station (${st.code})</div>
+        <div><strong>路段：</strong>${st.section}</div>
+        <div><strong>轉乘：</strong><span style="color:#00D4A4;">${st.transfers}</span></div>
+        <div style="margin-top:4px; color:#94A3B8;">${st.desc}</div>
+      `;
+
+      // Highlight active item in sidebar
+      document.querySelectorAll(".station-item").forEach(el => el.classList.remove("active"));
+      const activeEl = document.getElementById(`st-item-${currentStationIdx}`);
+      if (activeEl) {
+        activeEl.classList.add("active");
+      }
+    }
+
+    function jumpToStationByIndex(idx) {
+      currentStationIdx = Math.max(0, Math.min(STATIONS.length - 1, idx));
+      routeProgress = currentStationIdx;
+      trainGroup.position.x = currentStationIdx * STATION_SPACING;
+      document.getElementById("route-slider").value = currentStationIdx;
+
+      simState = "DWELL_OPENING";
+      stateTimer = 0;
+      doorOpenRatio = 0;
+      spawnStationExchangePassengers(currentStationIdx);
+
+      const activeEl = document.getElementById(`st-item-${currentStationIdx}`);
+      if (activeEl) activeEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function triggerImmediateBoardingDemo() {
+      jumpToStationByIndex(currentStationIdx);
+      setCameraMode("platform");
+    }
+
+    function stepStation(delta) {
+      let target = currentStationIdx + delta;
+      if (target < 0) target = 0;
+      if (target >= STATIONS.length) target = STATIONS.length - 1;
+      jumpToStationByIndex(target);
+    }
+
+    function togglePlayPause() {
+      isPlaying = !isPlaying;
+      document.getElementById("btn-playpause").textContent = isPlaying ? "⏸ 暫停模擬" : "▶ 繼續模擬";
+    }
+
+    function toggleDirection() {
+      direction *= -1;
+      document.getElementById("btn-direction").textContent =
+        direction === 1 ? "🔄 方向: 往 Bankstown" : "🔄 方向: 往 Tallawong";
+      updateTelemetryUI();
+    }
+
+    function setSimSpeed(spd) {
+      simSpeed = spd;
+      document.querySelectorAll(".speed-chip").forEach(c => {
+        c.classList.toggle("active", parseFloat(c.getAttribute("data-spd")) === spd);
+      });
+    }
+
+    function onSliderInput(val) {
+      const idx = Math.round(parseFloat(val));
+      jumpToStationByIndex(idx);
+    }
+
+    let isNightMode = true;
+    function toggleDayNight() {
+      isNightMode = !isNightMode;
+      scene.background.set(isNightMode ? 0x070d17 : 0xbae6fd);
+      ambientLight.intensity = isNightMode ? 0.68 : 1.05;
+      document.getElementById("btn-daynight").textContent = isNightMode ? "🌙 夜間違景" : "☀️ 日間模式";
+    }
+
+    // ============================================================================
+    // 9. MAIN 60FPS SIMULATION LOOP (TRAIN MOTION + DOORS + PASSENGERS)
+    // ============================================================================
+    let lastTime = performance.now();
+
+    function animate(now) {
+      requestAnimationFrame(animate);
+      const rawDt = Math.min(0.05, (now - lastTime) / 1000);
+      lastTime = now;
+      const dt = isPlaying ? rawDt * simSpeed : 0;
+
+      const badgeEl = document.getElementById("sim-state-badge");
+      const phaseLabel = document.getElementById("pax-phase-label");
+      const speedText = document.getElementById("train-speed-text");
+
+      if (simState === "DWELL_OPENING") {
+        stateTimer += dt;
+        doorOpenRatio = Math.min(1, stateTimer / 0.9);
+        applyDoorPositions(currentStationIdx, doorOpenRatio);
+        speedText.textContent = "0 km/h (停靠對位)";
+        badgeEl.className = "state-badge state-doors";
+        badgeEl.textContent = "🚪 月台幕門與車門開啟中";
+        phaseLabel.textContent = "準備上下車";
+
+        if (doorOpenRatio >= 1) {
+          simState = "DWELL_ALIGHTING";
+          stateTimer = 0;
+        }
+      } else if (simState === "DWELL_ALIGHTING") {
+        // Phase 1: Alighting passengers walk out of the train onto the platform first
+        let allAlighted = true;
+        activePassengers.forEach(p => {
+          if (p.role === "alighting") {
+            updatePassengerWalk(p, dt, 0.68);
+            if (!p.done) allAlighted = false;
+          }
+        });
+        badgeEl.className = "state-badge state-boarding";
+        badgeEl.textContent = "🚶 乘客下車中 (ALIGHTING)";
+        phaseLabel.textContent = "階段 1：車內乘客下車";
+        updateTelemetryUI();
+
+        if (allAlighted) {
+          simState = "DWELL_BOARDING";
+          stateTimer = 0;
+        }
+      } else if (simState === "DWELL_BOARDING") {
+        // Phase 2: Boarding passengers waiting on the platform walk through the PSDs into the train
+        let allBoarded = true;
+        activePassengers.forEach(p => {
+          if (p.role === "boarding") {
+            updatePassengerWalk(p, dt, 0.68);
+            if (!p.done) allBoarded = false;
+          }
+        });
+        badgeEl.className = "state-badge state-boarding";
+        badgeEl.textContent = "🚶 乘客上車中 (BOARDING)";
+        phaseLabel.textContent = "階段 2：月台乘客上車";
+        updateTelemetryUI();
+
+        if (allBoarded) {
+          onboardCount = onboardCount - stationAlightingTotal + stationBoardingTotal;
+          simState = "DWELL_CLOSING";
+          stateTimer = 0;
+        }
+      } else if (simState === "DWELL_CLOSING") {
+        stateTimer += dt;
+        doorOpenRatio = Math.max(0, 1 - stateTimer / 0.9);
+        applyDoorPositions(currentStationIdx, doorOpenRatio);
+        badgeEl.className = "state-badge state-doors";
+        badgeEl.textContent = "🔔 幕門關閉 · 準備發車";
+        phaseLabel.textContent = "車門安全鎖定";
+
+        if (doorOpenRatio <= 0) {
+          // Check if at terminus, reverse direction automatically
+          if (currentStationIdx === STATIONS.length - 1 && direction === 1) direction = -1;
+          else if (currentStationIdx === 0 && direction === -1) direction = 1;
+          document.getElementById("btn-direction").textContent =
+            direction === 1 ? "🔄 方向: 往 Bankstown" : "🔄 方向: 往 Tallawong";
+
+          // Hide boarded passengers into the moving train during transit
+          activePassengers.forEach(p => {
+            if (p.role === "boarding") p.mesh.visible = false;
+          });
+          simState = "CRUISING";
+          stateTimer = 0;
+        }
+      } else if (simState === "CRUISING") {
+        const nextIdx = currentStationIdx + direction;
+        const step = dt * 0.42 * direction;
+        routeProgress += step;
+
+        // Smooth acceleration / deceleration profile
+        const frac = Math.abs(routeProgress - currentStationIdx);
+        const currentSpeedKmh = Math.round(Math.sin(Math.min(1, frac) * Math.PI) * 100);
+        speedText.textContent = `${ Math.max(18, currentSpeedKmh) } km/h`;
+
+        badgeEl.className = "state-badge state-cruising";
+        badgeEl.textContent = `🚄 巡航行駛往 ${STATIONS[nextIdx].name}`;
+        phaseLabel.textContent = "全自動無人駕駛巡航";
+
+        trainGroup.position.x = routeProgress * STATION_SPACING;
+        document.getElementById("route-slider").value = routeProgress.toFixed(2);
+
+        if ((direction === 1 && routeProgress >= nextIdx) || (direction === -1 && routeProgress <= nextIdx)) {
+          currentStationIdx = nextIdx;
+          routeProgress = currentStationIdx;
+          trainGroup.position.x = currentStationIdx * STATION_SPACING;
+          simState = "DWELL_OPENING";
+          stateTimer = 0;
+          doorOpenRatio = 0;
+          spawnStationExchangePassengers(currentStationIdx);
+
+          const activeEl = document.getElementById(`st-item-${currentStationIdx}`);
+          if (activeEl) activeEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      }
+
+      updateCameraPosition();
+      renderer.render(scene, camera);
+    }
+
+    // Initialize UI & Start at Macquarie Park (M1-11)
+    renderStationDirectory();
+    jumpToStationByIndex(10);
+    requestAnimationFrame(animate);
+
+    window.addEventListener("resize", () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+  </script>
+  <section id="analytics-consent" aria-labelledby="analytics-consent-title" data-nosnippet hidden>
+    <h2 id="analytics-consent-title">Analytics cookies</h2>
+    <p>With your permission, we use Google Analytics to measure how visitors use Australia.md. You can change your choice in Cookie settings.</p>
+    <div class="analytics-consent-actions">
+      <button type="button" id="analytics-reject">Reject analytics</button>
+      <button type="button" id="analytics-accept">Accept analytics</button>
+    </div>
+  </section>
+  <span data-nosnippet><button type="button" id="analytics-settings" aria-controls="analytics-consent" hidden>Cookie settings</button></span>
+</body>
+</html>
