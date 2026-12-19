@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sydney bus route numbers explained in 3D: what 1xx to 9xx mean, an interactive schematic map, and official Transport for NSW links for routes and timetables." />
+  <link rel="canonical" href="https://australia.md/technology/sydney-bus-3d/" />
+  <title>Sydney Bus Route Numbers 3D Map (1xx–9xx) | Australia.md</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="../../category.css" />
+  <link rel="stylesheet" href="landing.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Australia.md" />
+  <meta property="og:title" content="Sydney Bus Route Numbers 3D Map (1xx–9xx) | Australia.md" />
+  <meta property="og:description" content="Sydney bus route numbers explained in 3D: what 1xx to 9xx mean, an interactive schematic map, and official Transport for NSW links for routes and timetables." />
+  <meta property="og:url" content="https://australia.md/technology/sydney-bus-3d/" />
+  <meta property="og:image" content="https://australia.md/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sydney Bus Route Numbers 3D Map (1xx–9xx) | Australia.md" />
+  <meta name="twitter:description" content="Sydney bus route numbers explained in 3D: what 1xx to 9xx mean, an interactive schematic map, and official Transport for NSW links for routes and timetables." />
+  <meta name="twitter:image" content="https://australia.md/og-default.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://australia.md/technology/sydney-bus-3d/",
+        "name": "Sydney Bus Route Numbers 3D Map (1xx–9xx) | Australia.md",
+        "description": "Sydney bus route numbers explained in 3D: what 1xx to 9xx mean, an interactive schematic map, and official Transport for NSW links for routes and timetables.",
+        "url": "https://australia.md/technology/sydney-bus-3d/",
+        "inLanguage": "en-AU",
+        "dateModified": "2026-12-19",
+        "isPartOf": {"@id": "https://australia.md/"},
+        "mainEntity": {"@id": "https://australia.md/technology/sydney-bus-3d/#map"},
+        "citation": [
+          "https://en.wikipedia.org/wiki/Buses_in_Sydney",
+          "https://opendata.transport.nsw.gov.au/dataset/timetables-complete-gtfs",
+          "https://transportnsw.info/routes/bus"
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://australia.md/technology/sydney-bus-3d/#map",
+        "name": "Sydney bus route numbers 3D map",
+        "url": "https://australia.md/technology/sydney-bus-3d/map/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web browser with WebGL",
+        "isAccessibleForFree": true,
+        "inLanguage": "zh-Hant"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Australia.md", "item": "https://australia.md/"},
+          {"@type": "ListItem", "position": 2, "name": "Technology", "item": "https://australia.md/technology/"},
+          {"@type": "ListItem", "position": 3, "name": "Sydney Bus 3D", "item": "https://australia.md/technology/sydney-bus-3d/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/analytics-consent.css" />
+  <script defer src="/dist/analytics-consent.js"></script>
+</head>
+<body class="category-page">
+
+  <div class="nosnippet-wrap" data-nosnippet><header class="nav-bar" id="main-header">
+    <nav class="nav-inner" role="navigation" aria-label="Main navigation">
+      <a href="/" class="nav-logo" aria-label="Australia.md Home">
+        <span class="logo-mark">AU</span>
+        <span class="logo-text">Australia<span class="logo-dot">.md</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/#categories" class="nav-link">Directory</a></li>
+        <li><a href="/submit/" class="nav-link">Contribute</a></li>
+      </ul>
+      <div class="nav-actions">
+        <span class="nav-badge">v2.1.0</span>
+        <a href="https://github.com/Australia-md/archive" class="btn-github" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub">
+          <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+          </svg>
+          GitHub
+        </a>
+        <button class="nav-mobile-toggle" id="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header></div>
+
+  <main class="category-container" id="main-content">
+
+    <div class="nosnippet-wrap" data-nosnippet><nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Australia.md</a>
+      <span class="breadcrumb-sep">/</span>
+      <a href="/technology/">Technology &amp; AI</a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="breadcrumb-current">Sydney Bus 3D</span>
+    </nav></div>
+
+    <header class="category-header">
+      <div class="category-eyebrow">Sovereign Archive · Technology · Experiment</div>
+      <h1 class="category-title">Sydney Bus Route Numbers in 3D</h1>
+      <p class="category-intro">
+        Most Sydney bus routes carry a three-digit number, and the first digit points to the part of the city the route serves. This interactive 3D map shows the nine number groups, 1xx to 9xx, as circles on a schematic map of Sydney. It is an AI-assisted educational prototype, not an official map, timetable or boundary.
+      </p>
+      <p class="smt-verified">Last Verified: <time datetime="2026-12-19">19 December 2026</time> (number groups, data sources and links stated on this page)</p>
+      <p><a class="btn-primary smt-play" href="/technology/sydney-bus-3d/map/">Open the 3D bus route number map</a></p>
+    </header>
+
+    <section class="content-section" id="numbering" aria-labelledby="num-h">
+      <h2 id="num-h">What does the first digit of a Sydney bus route mean?</h2>
+      <p>The first digit gives a broad area. The table compares the map's labels with the series list in Wikipedia's <a href="https://en.wikipedia.org/wiki/Buses_in_Sydney" target="_blank" rel="noopener noreferrer">Buses in Sydney</a> article. Transport for NSW does not publish this scheme as a boundary map, and many routes cross into neighbouring areas.</p>
+      <div class="data-table-wrap">
+        <table class="data-table" aria-label="Sydney bus route number series">
+          <thead>
+            <tr><th scope="col">Series</th><th scope="col">Area (Wikipedia, read 19 December 2026)</th><th scope="col">Label used on the 3D map</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">1xx</th><td>Northern Beaches</td><td lang="zh-Hant">北部海灘</td></tr>
+            <tr><th scope="row">2xx</th><td>Northern Districts and North Shore</td><td lang="zh-Hant">北岸及北區</td></tr>
+            <tr><th scope="row">3xx</th><td>Eastern Suburbs</td><td lang="zh-Hant">東區</td></tr>
+            <tr><th scope="row">4xx</th><td>Inner West and Southern Suburbs</td><td lang="zh-Hant">內西及內南區</td></tr>
+            <tr><th scope="row">5xx</th><td>North West</td><td lang="zh-Hant">內西北區</td></tr>
+            <tr><th scope="row">6xx</th><td>Western Suburbs and Hills District, including T-way services</td><td lang="zh-Hant">Hills / 西北區</td></tr>
+            <tr><th scope="row">7xx</th><td>Outer Western Suburbs and Hills District, including T-way services</td><td lang="zh-Hant">西區</td></tr>
+            <tr><th scope="row">8xx</th><td>Outer South-Western Suburbs</td><td lang="zh-Hant">外西南區</td></tr>
+            <tr><th scope="row">9xx</th><td>St George, Sutherland and South West, plus free shuttles</td><td lang="zh-Hant">南區及西南區</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Routes whose numbers include letters, such as the B1 or night routes beginning with N, sit outside these groups. For the stops and timetable of a real route, use the <a href="https://transportnsw.info/routes/bus" target="_blank" rel="noopener noreferrer">transportnsw.info bus route list</a>.</p>
+    </section>
+
+    <section class="content-section" id="map" aria-labelledby="map-h">
+      <h2 id="map-h">What does the 3D map show?</h2>
+      <ul>
+        <li>Nine coloured circles mark the approximate area of each number group. They are not route lines and not administrative boundaries.</li>
+        <li>Reference points for the CBD, Manly, Hornsby, Chatswood, Ryde, Parramatta, Blacktown, Penrith, Liverpool, Campbelltown, Hurstville, Sutherland, Bondi and Castle Hill.</li>
+        <li>A "play" button reveals the groups one by one; each group can be switched on or off. Drag to rotate, scroll to zoom, right-drag to pan.</li>
+        <li>Optional: import the Transport for NSW GTFS timetable ZIP to draw real route shapes. The file is read in your browser. The <a href="https://opendata.transport.nsw.gov.au/dataset/timetables-complete-gtfs" target="_blank" rel="noopener noreferrer">Timetables Complete GTFS</a> dataset needs a free Open Data Hub login to download and is a large file.</li>
+        <li>Interface in Traditional Chinese. The map loads three.js and fflate from public CDNs.</li>
+      </ul>
+      <p>The map shows no live bus positions, timetables or fares.</p>
+    </section>
+
+    <section class="content-section" id="disclaimer" aria-labelledby="disc-h">
+      <h2 id="disc-h">Disclaimer</h2>
+      <p class="smt-notice">
+        This is an <strong>AI-assisted demonstration</strong>, not an official Transport for NSW product, and Australia.md is not affiliated with Transport for NSW or any bus operator. Area circles and reference points are approximate. For routes, timetables, disruptions and accessibility, use <a href="https://transportnsw.info/" target="_blank" rel="noopener noreferrer">transportnsw.info</a> or phone Transport Info on <a href="tel:131500">131 500</a>. Australia.md and RxAI accept no liability for travel decisions made from this map.
+      </p>
+    </section>
+
+    <section class="content-section" id="official" aria-labelledby="off-h">
+      <h2 id="off-h">Where do I check official bus information?</h2>
+      <div class="data-table-wrap">
+        <table class="data-table" aria-label="Official Transport for NSW bus sources">
+          <thead>
+            <tr><th scope="col">What you need</th><th scope="col">Official source</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Bus routes, stops and timetables</th><td><a href="https://transportnsw.info/routes/bus" target="_blank" rel="noopener noreferrer">transportnsw.info — bus routes</a></td></tr>
+            <tr><th scope="row">How Sydney buses work (Opal, boarding)</th><td><a href="https://transportnsw.info/travel-info/ways-to-get-around/bus" target="_blank" rel="noopener noreferrer">transportnsw.info — travelling by bus</a></td></tr>
+            <tr><th scope="row">Trip planning and live service</th><td><a href="https://transportnsw.info/trip" target="_blank" rel="noopener noreferrer">transportnsw.info trip planner</a> · Transport Info <a href="tel:131500">131 500</a> · <a href="https://transportnsw.info/help-contact" target="_blank" rel="noopener noreferrer">help and contact</a></td></tr>
+            <tr><th scope="row">GTFS timetable and route-shape data</th><td><a href="https://opendata.transport.nsw.gov.au/dataset/timetables-complete-gtfs" target="_blank" rel="noopener noreferrer">TfNSW Open Data Hub — Timetables Complete GTFS</a> (Creative Commons Attribution; login to download)</td></tr>
+            <tr><th scope="row">Developer documentation</th><td><a href="https://opendata.transport.nsw.gov.au/developers/documentation" target="_blank" rel="noopener noreferrer">TfNSW Open Data — developer documentation</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Each source was opened on <time datetime="2026-12-19">19 December 2026</time>. History of the numbering scheme: <a href="https://sydneybusroutes.com/route-numbering-history/" target="_blank" rel="noopener noreferrer">sydneybusroutes.com — route numbering history</a> (independent site).</p>
+    </section>
+
+    <section class="content-section" id="changes" aria-labelledby="chg-h">
+      <h2 id="chg-h">What was changed for hosting?</h2>
+      <ul>
+        <li>The 26 November 2026 prototype is published at <code>/technology/sydney-bus-3d/map/</code> with a page title, description, canonical link, <code>noindex</code> tag, the site's opt-in analytics and a closable notice that links to this page.</li>
+        <li>External links in the prototype now open with <code>rel="noopener noreferrer"</code>. Scene code, labels and the GTFS import are unchanged.</li>
+      </ul>
+      <p>See also the <a href="/technology/sydney-metro-3d/">Sydney Metro M1 3D models</a>.</p>
+    </section>
+
+    <section class="content-section" id="zh-hant" lang="zh-Hant" aria-labelledby="zh-h">
+      <h2 id="zh-h">繁體中文說明</h2>
+      <p>雪梨大部分公車路線是三位數編號，第一個數字代表路線大致服務的區域。<a href="/technology/sydney-bus-3d/map/">「雪梨公車的地理密碼」3D 示意圖</a>把 1xx 到 9xx 九個編號群組畫成地圖上的圓圈，可以依序展示、單獨開關，也可以匯入 Transport for NSW 的 GTFS 時刻表 ZIP，畫出真實路線形狀。GTFS 資料要先登入 TfNSW Open Data Hub 才能下載。</p>
+      <p><strong>免責聲明：</strong>這是 AI 輔助製作的示意原型，不是 Transport for NSW 的官方產品，也沒有即時公車位置。圓圈只標示編號的大致區域，不是實際路線或行政區界。路線、時刻表與停駛資訊請查 <a href="https://transportnsw.info/routes/bus" target="_blank" rel="noopener noreferrer">transportnsw.info 公車路線</a>，或撥 Transport Info <a href="tel:131500">131 500</a>。</p>
+    </section>
+
+  </main>
+
+
+  <div class="nosnippet-wrap" data-nosnippet><footer class="footer" id="main-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="nav-logo footer-logo">
+          <span class="logo-mark">AU</span>
+          <span class="logo-text">Australia<span class="logo-dot">.md</span></span>
+        </a>
+        <p class="footer-tagline">The official digital sovereign archive. Curating the continent's data for future generations with integrity and precision.</p>
+      </div>
+      <div class="footer-cols">
+        <nav class="footer-col" aria-label="Archive links">
+          <div class="footer-col-title">Archive</div>
+          <ul class="footer-list">
+            <li><a href="/medical/" class="footer-link">Medical Directory</a></li>
+            <li><a href="/culture/" class="footer-link">Culture &amp; Arts</a></li>
+            <li><a href="/flora-fauna/" class="footer-link">Flora &amp; Fauna</a></li>
+            <li><a href="/geography/" class="footer-link">Geography</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Connect links">
+          <div class="footer-col-title">Connect</div>
+          <ul class="footer-list">
+            <li><a href="#" class="footer-link">Tourism</a></li>
+            <li><a href="#" class="footer-link">Economy</a></li>
+            <li><a href="https://github.com/Australia-md/archive" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Legal links">
+          <div class="footer-col-title">Legal</div>
+          <ul class="footer-list">
+            <li><a href="#" class="footer-link">Privacy</a></li>
+            <li><a href="#" class="footer-link">Terms</a></li>
+            <li><a href="#" class="footer-link">Licences</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; <span id="current-year"></span> Australia.md — Open-Source Sovereign Archive.</span>
+      <span class="footer-built-by">Built by <a href="https://www.rxai.com.au" class="footer-rxai-link" target="_blank" rel="nofollow noopener noreferrer">RxAI</a></span>
+      <div class="footer-accents" aria-hidden="true">
+        <span class="footer-accent-green"></span>
+        <span class="footer-accent-gold"></span>
+      </div>
+    </div>
+  </footer></div>
+
+  <script src="../../main.js" type="module"></script>
+  <section id="analytics-consent" aria-labelledby="analytics-consent-title" data-nosnippet hidden>
+    <h2 id="analytics-consent-title">Analytics cookies</h2>
+    <p>With your permission, we use Google Analytics to measure how visitors use Australia.md. You can change your choice in Cookie settings.</p>
+    <div class="analytics-consent-actions">
+      <button type="button" id="analytics-reject">Reject analytics</button>
+      <button type="button" id="analytics-accept">Accept analytics</button>
+    </div>
+  </section>
+  <span data-nosnippet><button type="button" id="analytics-settings" aria-controls="analytics-consent" hidden>Cookie settings</button></span>
+</body>
+</html>
