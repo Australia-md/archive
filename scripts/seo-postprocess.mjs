@@ -28,6 +28,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, statSync, mkdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { verificationDate } from './okf-frontmatter.mjs';
+import { isGitIgnored } from './git-ignored.mjs';
 
 const ROOT = process.cwd();
 const ORIGIN = 'https://australia.md';
@@ -512,7 +513,7 @@ const EXCLUDE = /^(node_modules|dist|_to_delete|australia\.md-audit|debugImage|w
 function walk(dir, out = []) {
   for (const n of readdirSync(dir)) {
     const p = join(dir, n), rel = relative(ROOT, p);
-    if (n.startsWith('.') || EXCLUDE.test(rel)) continue;
+    if (n.startsWith('.') || EXCLUDE.test(rel) || isGitIgnored(rel)) continue;
     if (statSync(p).isDirectory()) walk(p, out); else if (n === 'index.html') out.push(p);
   }
   return out;

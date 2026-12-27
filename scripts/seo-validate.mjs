@@ -41,6 +41,7 @@
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { SITEMAP_SKIP } from './sitemap-policy.mjs';
+import { isGitIgnored } from './git-ignored.mjs';
 
 const ROOT = process.cwd();
 const ORIGIN = 'https://australia.md';
@@ -58,7 +59,7 @@ const EXCLUDE = /^(node_modules|dist|_to_delete|australia\.md-audit|debugImage|w
 function pages(dir = ROOT, out = []) {
   for (const n of readdirSync(dir)) {
     const p = join(dir, n), rel = relative(ROOT, p);
-    if (n.startsWith('.') || EXCLUDE.test(rel)) continue;
+    if (n.startsWith('.') || EXCLUDE.test(rel) || isGitIgnored(rel)) continue;
     if (statSync(p).isDirectory()) pages(p, out); else if (n === 'index.html') out.push(rel);
   }
   return out;

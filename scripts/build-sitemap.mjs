@@ -18,6 +18,7 @@ import { join, relative, dirname } from 'node:path';
 import { execSync } from 'node:child_process';
 import { frontmatterBlock, verificationDate } from './okf-frontmatter.mjs';
 import { SITEMAP_SKIP } from './sitemap-policy.mjs';
+import { isGitIgnored } from './git-ignored.mjs';
 
 const ROOT = process.cwd();
 const ORIGIN = 'https://australia.md';
@@ -27,7 +28,7 @@ const MAX_URLS = 50000, MAX_BYTES = 50 * 1024 * 1024;
 function walk(dir, out = []) {
   for (const name of readdirSync(dir)) {
     const p = join(dir, name), rel = relative(ROOT, p);
-    if (EXCLUDE.test(rel) || name.startsWith('.')) continue;
+    if (EXCLUDE.test(rel) || name.startsWith('.') || isGitIgnored(rel)) continue;
     const st = statSync(p);
     if (st.isDirectory()) walk(p, out);
     else if (name === 'index.html') out.push(rel);
