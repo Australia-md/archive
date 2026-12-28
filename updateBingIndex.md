@@ -30,7 +30,7 @@ This file records URLs submitted to Bing and IndexNow so unchanged URLs are not 
 | https://australia.md/culture/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/flora-fauna/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/geography/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
-| https://australia.md/technology/ | 2026-12-21 | 2026-12-27T08:46:55Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
+| https://australia.md/technology/ | 2026-12-19 | 2026-12-28T08:27:39Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/history/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/tourism/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/economy/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
@@ -38,7 +38,7 @@ This file records URLs submitted to Bing and IndexNow so unchanged URLs are not 
 | https://australia.md/environment/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/government/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/education/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
-| https://australia.md/medical/dental/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
+| https://australia.md/medical/dental/ | 2026-12-28 | 2026-12-28T08:27:39Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/medical/endocrinology/ | 2026-11-30 | 2026-12-12T12:19:20Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/medical/dental/aberdare/ | 2026-04-02 | 2026-10-28T10:29:26Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/medical/dental/adamstown/ | 2026-04-17 | 2026-10-28T10:29:26Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
@@ -185,8 +185,11 @@ This file records URLs submitted to Bing and IndexNow so unchanged URLs are not 
 | https://australia.md/medical/dental/castle-cove/ | 2026-11-16 | 2026-11-20T07:27:50Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/medical/dental/castle-hill/ | 2026-11-17 | 2026-11-20T07:27:50Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 | https://australia.md/medical/dental/cecil-hills/ | 2026-11-20 | 2026-11-20T07:27:50Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
-| https://australia.md/technology/sydney-metro-3d/ | 2026-12-21 | 2026-12-27T08:46:55Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
-| https://australia.md/technology/sydney-bus-3d/ | 2026-12-21 | 2026-12-27T08:46:55Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
+| https://australia.md/technology/sydney-metro-3d/ | 2026-12-19 | 2026-12-28T08:27:39Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
+| https://australia.md/technology/sydney-bus-3d/ | 2026-12-19 | 2026-12-28T08:27:39Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
+| https://australia.md/medical/dental/charles-sturt-university/ | 2026-11-25 | 2026-12-28T08:27:39Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
+| https://australia.md/medical/dental/charlestown/ | 2026-12-27 | 2026-12-28T08:27:39Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
+| https://australia.md/medical/dental/charmhaven/ | 2026-12-28 | 2026-12-28T08:27:39Z | Bulk POST to api.indexnow.org/IndexNow | HTTP 200 OK | Page content, canonical URL, HTTP status, metadata, or sitemap lastmod changes |
 
 ## Additional Verification Submissions
 
