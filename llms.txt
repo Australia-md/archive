@@ -120,6 +120,7 @@
 - [Canley Vale, NSW — Dental Clinics](https://australia.md/docs/medical/dental/canley-vale-nsw.md): 2 clinic(s), checked 2026-10-28 · HTML: https://australia.md/medical/dental/canley-vale/
 - [Canterbury, NSW — Dental Clinics](https://australia.md/docs/medical/dental/canterbury-nsw.md): 6 clinic(s), checked 2026-10-29 · HTML: https://australia.md/medical/dental/canterbury/
 - [Cardiff, NSW — Dental Clinics](https://australia.md/docs/medical/dental/cardiff-nsw.md): 3 clinic(s), checked 2026-11-03 · HTML: https://australia.md/medical/dental/cardiff/
+- [Carlingford, NSW — Dental Clinics](https://australia.md/docs/medical/dental/carlingford-nsw.md): 12 clinic(s), checked 2027-01-01 · HTML: https://australia.md/medical/dental/carlingford/
 - [Carlton, NSW — Dental Clinics](https://australia.md/docs/medical/dental/carlton-nsw.md): 3 clinic(s), checked 2026-11-07 · HTML: https://australia.md/medical/dental/carlton/
 - [Carnes Hill, NSW — Dental Clinics](https://australia.md/docs/medical/dental/carnes-hill-nsw.md): 1 clinic(s), checked 2026-11-09 · HTML: https://australia.md/medical/dental/carnes-hill/
 - [Casino, NSW — Dental Clinics](https://australia.md/docs/medical/dental/casino-nsw.md): 6 clinic(s), checked 2026-11-15 · HTML: https://australia.md/medical/dental/casino/
