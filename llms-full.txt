@@ -23,7 +23,7 @@
 - [Albion Park, NSW — Dental Clinics](https://australia.md/docs/medical/dental/albion-park-nsw.md): 2 clinic(s), checked 2026-11-06 · HTML: https://australia.md/medical/dental/albion-park/
 - [Albury, NSW — Dental Clinics](https://australia.md/docs/medical/dental/albury-nsw.md): 11 clinic(s), checked 2026-11-08 · HTML: https://australia.md/medical/dental/albury/
 - [Alexandria, NSW — Dental Clinics](https://australia.md/docs/medical/dental/alexandria-nsw.md): 7 clinic(s), checked 2026-12-31 · HTML: https://australia.md/medical/dental/alexandria/
-- [Allambie Heights, NSW — Dental Clinics](https://australia.md/docs/medical/dental/allambie-heights-nsw.md): 1 clinic(s), checked 2026-04-14 · HTML: https://australia.md/medical/dental/allambie-heights/
+- [Allambie Heights, NSW — Dental Clinics](https://australia.md/docs/medical/dental/allambie-heights-nsw.md): 2 clinic(s), checked 2027-01-02 · HTML: https://australia.md/medical/dental/allambie-heights/
 - [Alstonville, NSW — Dental Clinics](https://australia.md/docs/medical/dental/alstonville-nsw.md): 3 clinic(s), checked 2026-04-24 · HTML: https://australia.md/medical/dental/alstonville/
 - [Annandale, NSW — Dental Clinics](https://australia.md/docs/medical/dental/annandale-nsw.md): 2 clinic(s), checked 2026-04-27 · HTML: https://australia.md/medical/dental/annandale/
 - [Armidale, NSW — Dental Clinics](https://australia.md/docs/medical/dental/armidale-nsw.md): 6 clinic(s), checked 2026-05-03 · HTML: https://australia.md/medical/dental/armidale/
@@ -1917,13 +1917,13 @@ Re-verified 2026-12-31; previous verification 2026-04-10.
 **Parent:** [Australia.md](https://australia.md/Australia.md) → [Medical & Healthcare](https://australia.md/docs/medical.md) → Dental · NSW
 **Suburb:** Allambie Heights · Postcode 2100 · Council: Northern Beaches Council
 **Authoritative registration source:** [Dental Board of Australia](https://www.dentalboard.gov.au) · Click "Look up practitioners" to search the register
-**Last Verified:** 2026-04-14
+**Last Verified:** 2027-01-02
 
 ---
 
 ## Overview
 
-**Allambie Heights** (postcode 2100) is a residential suburb in the Northern Beaches Council local government area, approximately 17.5 km north-east of the Sydney CBD. It forms part of Sydney's Northern Beaches region and had a population of 7,317 at the 2021 Census. The suburb's main business area is centred near the local community centre and primary school, while Manly Dam Reserve and Garigal National Park sit on its southern and western edges. These local services support residents of Allambie Heights as well as nearby Northern Beaches suburbs.
+**Allambie Heights** (postcode 2100) is a residential suburb in the Northern Beaches Council local government area, approximately 17.5 km north-east of the Sydney CBD. It had a population of 7,317 at the 2021 Census. The suburb's main business area is next to the local community centre and primary school, and Manly Dam Reserve and Garigal National Park lie on its southern and western edges.
 
 All dental practitioners listed below are required to hold current registration with the **Dental Board of Australia** under the Health Practitioner Regulation National Law. Registration status for any individual practitioner can be verified at [Dental Board of Australia](https://www.dentalboard.gov.au) by clicking "Look up practitioners".
 
@@ -1937,17 +1937,47 @@ All dental practitioners listed below are required to hold current registration 
 |---|---|
 | **Address** | Unit 4, 44 Kentwell Road, Allambie Heights NSW 2100 |
 | **Phone** | (02) 9905 0639 |
+| **Email** | info@allambiedental.com.au |
+| **Website** | https://www.allambiedental.com.au/ |
+| **Website check** | CMS not identified · robots.txt does not block AI crawlers · llms.txt not found (checked 2027-01-02) |
 | **Hours** | Mon–Fri 9:00am–5:00pm · Sat 8:30am–12:30pm · Sun Closed |
+| **Billing** | Not confirmed from public sources at time of verification |
 | **AHPRA Registration** | [Dental Board of Australia](https://www.dentalboard.gov.au) — Click "Look up practitioners" |
 
 **Registered Practitioners (sourced from practice profile and public directories):**
 
 | Practitioner | Qualification | Notes |
 |---|---|---|
-| Dr Dennis Law | BDS (Hons), University of Sydney, 1996 | Principal dentist; practice profile states experience in general dentistry, orthodontics, dental implants and cosmetic dentistry; consultations available in English, Cantonese and Mandarin. |
-| Dr Wai Leng Phoon | BDSc, University of Melbourne | Practice profile states registration with the Australia and Singapore Dental Boards; experience described in general dentistry and treating children including patients with special needs; consultations available in English, Cantonese and Mandarin. |
+| Dr Dennis Law | BDS (Hons), University of Sydney, 1996 | Principal Dentist; English, Cantonese, Mandarin |
+| Dr Wai Leng Phoon | BDSc, University of Melbourne | Dentist; English, Cantonese, Mandarin |
 
-**Services:** Sleep dentistry (IV sedation), dental implants, orthodontics, wisdom teeth removal, mouthguards, general dentistry.
+Source: https://www.allambiedental.com.au/about.php
+
+**Services:** General dentistry, sleep dentistry (IV sedation), dental implants, orthodontics, wisdom teeth, mouthguards
+
+---
+
+### 2. Allambie Heights Denture Clinic
+
+| Field | Detail |
+|---|---|
+| **Address** | 1 Flers Street, Allambie Heights NSW 2100 |
+| **Phone** | (02) 9452 2818 |
+| **Email** | Not confirmed from public sources at time of verification |
+| **Website** | Not confirmed from public sources at time of verification |
+| **Hours** | Not confirmed from public sources at time of verification |
+| **Billing** | Not confirmed from public sources at time of verification |
+| **AHPRA Registration** | [Dental Board of Australia](https://www.dentalboard.gov.au) — Click "Look up practitioners" |
+
+**Registered Practitioners (sourced from practice profile and public directories):**
+
+| Practitioner | Qualification | Notes |
+|---|---|---|
+| Mr Anthony FQF Chen | Adv.Dip.DP, Adv.Dip DT (Syd) | Dental Prosthetist |
+
+Source: https://www.dentist.com.au/general-dentist/mr-anthony-chen/C11015550
+
+**Services:** Denture clinic (dental prosthetist)
 
 ---
 
@@ -1966,14 +1996,23 @@ All dental practitioners in Australia must hold current registration with the **
 
 | Source | URL |
 |---|---|
+| Allambie Dental Centre | https://www.allambiedental.com.au/ |
+| Allambie Dental Centre | https://www.allambiedental.com.au/contact.php |
+| Allambie Dental Centre | https://www.allambiedental.com.au/services.php |
+| Allambie Dental Centre | https://www.allambiedental.com.au/about.php |
+| Allambie Dental Centre | https://smilesearch.com.au/clinics/allambie-dental-centre-376 |
+| Allambie Dental Centre | https://www.dentist.com.au/general-dentist/dr-dennis-law/C11008866 |
+| Allambie Heights Denture Clinic | https://www.dentist.com.au/dentist-detail/allambie-heights-denture-clinic/A14012273 |
+| Allambie Heights Denture Clinic | https://www.dentist.com.au/general-dentist/mr-anthony-chen/C11015550 |
+| Allambie Heights suburb — Wikipedia | https://en.wikipedia.org/wiki/Allambie_Heights |
 | Healthdirect Australia | https://www.healthdirect.gov.au |
 | HealthEngine | https://healthengine.com.au |
-| Yellow Pages Australia | https://www.yellowpages.com.au |
-| Word of Mouth | https://www.wordofmouth.com.au |
 | Dental Board of Australia | https://www.dentalboard.gov.au |
 | AHPRA Practitioner Register | https://practitioners.ahpra.gov.au |
 
-**Data limitations:** Practitioner rosters and hours are sourced from publicly available directories and clinic websites as at 2026-04-14. Rosters change; always verify current practitioners and hours directly with the clinic.
+Re-verified 2027-01-02; previous verification 2026-04-14.
+
+**Data limitations:** Practitioner rosters and hours are sourced from publicly available directories and clinic websites as at 2027-01-02. Healthdirect pages returned no readable details and HealthEngine refused automated access in this run. The email address for Allambie Dental Centre comes from its SmileSearch listing. The details for Allambie Heights Denture Clinic come from undated Dentist.com.au listings, and no website of its own was found, so call before visiting. Rosters change; always verify current practitioners and hours directly with the clinic.
 
 ---
 
